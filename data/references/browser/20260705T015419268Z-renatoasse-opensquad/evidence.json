@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T01:54:19.268Z",
+  "requested_url": "https://github.com/renatoasse/opensquad",
+  "final_url": "https://github.com/renatoasse/opensquad",
+  "status_code": 200,
+  "title": "GitHub - renatoasse/opensquad · GitHub",
+  "description": "Contribute to renatoasse/opensquad development by creating an account on GitHub.",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 169,
+    "console_entries": 0,
+    "network_entries": 162,
+    "text_characters": 14756
+  },
+  "content_sha256": "e3f44486cfd1a034c0b6fc3c5407f7064d2bf12e4c8ce6b4aebaa72f6addb959",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

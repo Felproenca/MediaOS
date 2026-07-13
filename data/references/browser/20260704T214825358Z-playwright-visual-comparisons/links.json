@@ -1,0 +1,487 @@
+[
+  {
+    "text": "Skip to main content",
+    "href": "https://playwright.dev/docs/test-snapshots#__docusaurus_skipToContent_fallback",
+    "external": false
+  },
+  {
+    "text": "Playwright",
+    "href": "https://playwright.dev/",
+    "external": false
+  },
+  {
+    "text": "Docs",
+    "href": "https://playwright.dev/docs/intro",
+    "external": false
+  },
+  {
+    "text": "MCP",
+    "href": "https://playwright.dev/mcp/introduction",
+    "external": false
+  },
+  {
+    "text": "CLI",
+    "href": "https://playwright.dev/agent-cli/introduction",
+    "external": false
+  },
+  {
+    "text": "API",
+    "href": "https://playwright.dev/docs/api/class-playwright",
+    "external": false
+  },
+  {
+    "text": "Node.js",
+    "href": "https://playwright.dev/docs/test-snapshots#",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://playwright.dev/docs/test-snapshots",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://playwright.dev/python/docs/test-runners",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://playwright.dev/java/docs/test-runners",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://playwright.dev/dotnet/docs/test-runners",
+    "external": false
+  },
+  {
+    "text": "GitHub repository",
+    "href": "https://github.com/microsoft/playwright",
+    "external": true
+  },
+  {
+    "text": "Discord server",
+    "href": "https://aka.ms/playwright/discord",
+    "external": true
+  },
+  {
+    "text": "Writing tests",
+    "href": "https://playwright.dev/docs/writing-tests",
+    "external": false
+  },
+  {
+    "text": "Generating tests",
+    "href": "https://playwright.dev/docs/codegen-intro",
+    "external": false
+  },
+  {
+    "text": "Running and debugging tests",
+    "href": "https://playwright.dev/docs/running-tests",
+    "external": false
+  },
+  {
+    "text": "Trace viewer",
+    "href": "https://playwright.dev/docs/trace-viewer-intro",
+    "external": false
+  },
+  {
+    "text": "Setting up CI",
+    "href": "https://playwright.dev/docs/ci-intro",
+    "external": false
+  },
+  {
+    "text": "VS Code",
+    "href": "https://playwright.dev/docs/getting-started-vscode",
+    "external": false
+  },
+  {
+    "text": "Release notes",
+    "href": "https://playwright.dev/docs/release-notes",
+    "external": false
+  },
+  {
+    "text": "Canary releases",
+    "href": "https://playwright.dev/docs/canary-releases",
+    "external": false
+  },
+  {
+    "text": "Agents",
+    "href": "https://playwright.dev/docs/test-agents",
+    "external": false
+  },
+  {
+    "text": "Annotations",
+    "href": "https://playwright.dev/docs/test-annotations",
+    "external": false
+  },
+  {
+    "text": "Command line",
+    "href": "https://playwright.dev/docs/test-cli",
+    "external": false
+  },
+  {
+    "text": "Configuration",
+    "href": "https://playwright.dev/docs/test-configuration",
+    "external": false
+  },
+  {
+    "text": "Configuration (use)",
+    "href": "https://playwright.dev/docs/test-use-options",
+    "external": false
+  },
+  {
+    "text": "Emulation",
+    "href": "https://playwright.dev/docs/emulation",
+    "external": false
+  },
+  {
+    "text": "Fixtures",
+    "href": "https://playwright.dev/docs/test-fixtures",
+    "external": false
+  },
+  {
+    "text": "Global setup and teardown",
+    "href": "https://playwright.dev/docs/test-global-setup-teardown",
+    "external": false
+  },
+  {
+    "text": "Parallelism",
+    "href": "https://playwright.dev/docs/test-parallel",
+    "external": false
+  },
+  {
+    "text": "Parameterize tests",
+    "href": "https://playwright.dev/docs/test-parameterize",
+    "external": false
+  },
+  {
+    "text": "Projects",
+    "href": "https://playwright.dev/docs/test-projects",
+    "external": false
+  },
+  {
+    "text": "Reporters",
+    "href": "https://playwright.dev/docs/test-reporters",
+    "external": false
+  },
+  {
+    "text": "Retries",
+    "href": "https://playwright.dev/docs/test-retries",
+    "external": false
+  },
+  {
+    "text": "Sharding",
+    "href": "https://playwright.dev/docs/test-sharding",
+    "external": false
+  },
+  {
+    "text": "Timeouts",
+    "href": "https://playwright.dev/docs/test-timeouts",
+    "external": false
+  },
+  {
+    "text": "TypeScript",
+    "href": "https://playwright.dev/docs/test-typescript",
+    "external": false
+  },
+  {
+    "text": "UI Mode",
+    "href": "https://playwright.dev/docs/test-ui-mode",
+    "external": false
+  },
+  {
+    "text": "Web server",
+    "href": "https://playwright.dev/docs/test-webserver",
+    "external": false
+  },
+  {
+    "text": "Library",
+    "href": "https://playwright.dev/docs/library",
+    "external": false
+  },
+  {
+    "text": "Accessibility testing",
+    "href": "https://playwright.dev/docs/accessibility-testing",
+    "external": false
+  },
+  {
+    "text": "Actions",
+    "href": "https://playwright.dev/docs/input",
+    "external": false
+  },
+  {
+    "text": "Assertions",
+    "href": "https://playwright.dev/docs/test-assertions",
+    "external": false
+  },
+  {
+    "text": "API testing",
+    "href": "https://playwright.dev/docs/api-testing",
+    "external": false
+  },
+  {
+    "text": "Authentication",
+    "href": "https://playwright.dev/docs/auth",
+    "external": false
+  },
+  {
+    "text": "Auto-waiting",
+    "href": "https://playwright.dev/docs/actionability",
+    "external": false
+  },
+  {
+    "text": "Best Practices",
+    "href": "https://playwright.dev/docs/best-practices",
+    "external": false
+  },
+  {
+    "text": "Browsers",
+    "href": "https://playwright.dev/docs/browsers",
+    "external": false
+  },
+  {
+    "text": "Chrome extensions",
+    "href": "https://playwright.dev/docs/chrome-extensions",
+    "external": false
+  },
+  {
+    "text": "Clock",
+    "href": "https://playwright.dev/docs/clock",
+    "external": false
+  },
+  {
+    "text": "Components (experimental)",
+    "href": "https://playwright.dev/docs/test-components",
+    "external": false
+  },
+  {
+    "text": "Debugging Tests",
+    "href": "https://playwright.dev/docs/debug",
+    "external": false
+  },
+  {
+    "text": "Dialogs",
+    "href": "https://playwright.dev/docs/dialogs",
+    "external": false
+  },
+  {
+    "text": "Downloads",
+    "href": "https://playwright.dev/docs/downloads",
+    "external": false
+  },
+  {
+    "text": "Evaluating JavaScript",
+    "href": "https://playwright.dev/docs/evaluating",
+    "external": false
+  },
+  {
+    "text": "Events",
+    "href": "https://playwright.dev/docs/events",
+    "external": false
+  },
+  {
+    "text": "Extensibility",
+    "href": "https://playwright.dev/docs/extensibility",
+    "external": false
+  },
+  {
+    "text": "Frames",
+    "href": "https://playwright.dev/docs/frames",
+    "external": false
+  },
+  {
+    "text": "Handles",
+    "href": "https://playwright.dev/docs/handles",
+    "external": false
+  },
+  {
+    "text": "Isolation",
+    "href": "https://playwright.dev/docs/browser-contexts",
+    "external": false
+  },
+  {
+    "text": "Locators",
+    "href": "https://playwright.dev/docs/locators",
+    "external": false
+  },
+  {
+    "text": "Mock APIs",
+    "href": "https://playwright.dev/docs/mock",
+    "external": false
+  },
+  {
+    "text": "Mock browser APIs",
+    "href": "https://playwright.dev/docs/mock-browser-apis",
+    "external": false
+  },
+  {
+    "text": "Navigations",
+    "href": "https://playwright.dev/docs/navigations",
+    "external": false
+  },
+  {
+    "text": "Network",
+    "href": "https://playwright.dev/docs/network",
+    "external": false
+  },
+  {
+    "text": "Other locators",
+    "href": "https://playwright.dev/docs/other-locators",
+    "external": false
+  },
+  {
+    "text": "Pages",
+    "href": "https://playwright.dev/docs/pages",
+    "external": false
+  },
+  {
+    "text": "Page object models",
+    "href": "https://playwright.dev/docs/pom",
+    "external": false
+  },
+  {
+    "text": "Screenshots",
+    "href": "https://playwright.dev/docs/screenshots",
+    "external": false
+  },
+  {
+    "text": "Service Workers",
+    "href": "https://playwright.dev/docs/service-workers",
+    "external": false
+  },
+  {
+    "text": "Snapshot testing",
+    "href": "https://playwright.dev/docs/aria-snapshots",
+    "external": false
+  },
+  {
+    "text": "Test generator",
+    "href": "https://playwright.dev/docs/codegen",
+    "external": false
+  },
+  {
+    "text": "Touch events (legacy)",
+    "href": "https://playwright.dev/docs/touch-events",
+    "external": false
+  },
+  {
+    "text": "Trace viewer",
+    "href": "https://playwright.dev/docs/trace-viewer",
+    "external": false
+  },
+  {
+    "text": "Videos",
+    "href": "https://playwright.dev/docs/videos",
+    "external": false
+  },
+  {
+    "text": "WebView2",
+    "href": "https://playwright.dev/docs/webview2",
+    "external": false
+  },
+  {
+    "text": "Supported languages",
+    "href": "https://playwright.dev/docs/languages",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#introduction",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#generating-screenshots",
+    "external": false
+  },
+  {
+    "text": "testConfig.snapshotPathTemplate",
+    "href": "https://playwright.dev/docs/api/class-testconfig#test-config-snapshot-path-template",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#updating-screenshots",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#options",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#maxdiffpixels",
+    "external": false
+  },
+  {
+    "text": "pixelmatch",
+    "href": "https://github.com/mapbox/pixelmatch",
+    "external": true
+  },
+  {
+    "text": "pass various options",
+    "href": "https://playwright.dev/docs/api/class-pageassertions#page-assertions-to-have-screenshot-1",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#stylepath",
+    "external": false
+  },
+  {
+    "text": "​",
+    "href": "https://playwright.dev/docs/test-snapshots#non-image-snapshots",
+    "external": false
+  },
+  {
+    "text": "Playwright Training",
+    "href": "https://learn.microsoft.com/en-us/training/modules/build-with-playwright/",
+    "external": true
+  },
+  {
+    "text": "Learn Videos",
+    "href": "https://playwright.dev/community/learn-videos",
+    "external": false
+  },
+  {
+    "text": "Feature Videos",
+    "href": "https://playwright.dev/community/feature-videos",
+    "external": false
+  },
+  {
+    "text": "Stack Overflow",
+    "href": "https://stackoverflow.com/questions/tagged/playwright",
+    "external": true
+  },
+  {
+    "text": "X",
+    "href": "https://x.com/playwrightweb",
+    "external": true
+  },
+  {
+    "text": "LinkedIn",
+    "href": "https://www.linkedin.com/company/playwrightweb",
+    "external": true
+  },
+  {
+    "text": "YouTube",
+    "href": "https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg",
+    "external": true
+  },
+  {
+    "text": "Blog",
+    "href": "https://dev.to/playwright",
+    "external": true
+  },
+  {
+    "text": "Ambassadors",
+    "href": "https://playwright.dev/community/ambassadors",
+    "external": false
+  },
+  {
+    "text": "Microsoft Privacy Statement",
+    "href": "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "external": true
+  }
+]

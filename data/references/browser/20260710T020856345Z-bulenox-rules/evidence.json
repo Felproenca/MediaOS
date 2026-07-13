@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:08:56.345Z",
+  "requested_url": "https://bulenox.com/rules/",
+  "final_url": "https://bulenox.com/rules/",
+  "status_code": 404,
+  "title": "404. Страница не найдена",
+  "description": "",
+  "language": "en-US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 18,
+    "console_entries": 4,
+    "network_entries": 36,
+    "text_characters": 1688
+  },
+  "content_sha256": "e11a0c3639be6ac5187a6cdbee757cbb6533d6f2a81f8a3bb39807ccdba7a155",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

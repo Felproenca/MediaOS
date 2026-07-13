@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Pattern Intelligence"
+  short_description: "Extraia mecanismos seguros de referências"
+  default_prompt: "Use $mediaos-pattern-intelligence para transformar referências salvas em padrões abstratos."

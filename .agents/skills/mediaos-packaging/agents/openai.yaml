@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Packaging"
+  short_description: "Desenvolva packaging antes do roteiro"
+  default_prompt: "Use $mediaos-packaging para criar e avaliar o pacote de título, thumbnail e promessa."

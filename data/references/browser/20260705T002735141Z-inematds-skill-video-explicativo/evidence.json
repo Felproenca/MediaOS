@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T00:27:35.141Z",
+  "requested_url": "https://github.com/inematds/skill-video-explicativo",
+  "final_url": "https://github.com/inematds/skill-video-explicativo",
+  "status_code": 200,
+  "title": "GitHub - inematds/skill-video-explicativo: Curso INEMA.CLUB + Skill video-explicativo (HTML→MP4 com Claude Code & HyperFrames) — navegável e em .zip · GitHub",
+  "description": "Curso INEMA.CLUB + Skill video-explicativo (HTML→MP4 com Claude Code & HyperFrames) — navegável e em .zip - inematds/skill-video-explicativo",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 145,
+    "console_entries": 0,
+    "network_entries": 162,
+    "text_characters": 10365
+  },
+  "content_sha256": "b7039b00c3499835ac0c42f5f0e5f4b0f8378bdde234fe5d56c0d8c5229bfbfc",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

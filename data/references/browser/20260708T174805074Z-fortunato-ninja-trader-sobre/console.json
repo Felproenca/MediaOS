@@ -1,0 +1,83 @@
+[
+  {
+    "type": "info",
+    "text": "LegacyDataMixin will be applied to all legacy elements.\nSet `_legacyUndefinedCheck: true` on element class to enable.",
+    "location": {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LHv8RawP2Ps.es5.O/am=AAAAIAAACACJAQ/d=1/br=1/rs=AGKMywHCipwR4NVnq7ecH1AZ2HLn4fcF4g/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+      "lineNumber": 9947,
+      "columnNumber": 8
+    }
+  },
+  {
+    "type": "error",
+    "text": "Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+    "location": {
+      "url": "about:blank",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 403 ()",
+    "location": {
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S805528138%3A1783533239765038&hl=pt-BR&passive=true&service=youtube&uilel=3&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AcDsRvw-VWmyfUdl6PD4mjUUm5pj3EOCttv9jPieSPUl0q01MynZ8qI8GwIsGzs9tkV_9sj5E2t-tw",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&ctier=L&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&ctier=L&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&ctier=L&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cctier%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://rr5---sn-5hneknek.googlevideo.com/videoplayback?expire=0685943415&ei=0Esyf9xRiG_AG19JtUV-u64&ip=78.68.48.17&id=o-AF03dvGc33Q2YJAojIbtyzeuMi9hCqrSaMrYXa48grM6K&itag=18&source=youtube&requiressl=yes&mh=X6&mm=149%2C16409%2C03202&mn=e0ZRm%2Ctne5j%2C5EgM9&ms=e0ZRm%2Ctne5j%2C5EgM9&mv=z&mvi=8&pl=61&initcwndbps=3772048&siu=8&spc=AV8g4lcge_eTSW_ymXOLuX-Id_Gmtl7rUrVjKIiu0KjE&vprv=8&svpuc=8&mime=video%2Fmp4&ns=O6kaHuDD0YUtq9aEMgMz6KzZ&cnr=61&ratebypass=yes&dur=46527074&lmt=9083604441018225&mt=0685943415&fvip=3&c=WEB&txp=3772048&n=Hs_JgGEgTp1TwTAe&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=SZlCD4voQUK6myQC3LhYxq3CyI3-OYd_iW1HFEhLbSMLPa6gI2qV0O2l6GKRYKx8Uh9DpPd_fQaR2shlFlSzAFPbtTD0YcXsXmQ3I5LM5jd7",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  }
+]

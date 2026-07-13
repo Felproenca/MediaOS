@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "channel_slug": "wesley-fortunato",
+  "lifecycle": "draft",
+  "readiness": {
+    "mode": "undecided",
+    "documents": {
+      "channel_dna": false,
+      "audience": false,
+      "content_pillars": false,
+      "voice": false,
+      "visual_style": false
+    },
+    "approved_by": "",
+    "approved_at": ""
+  },
+  "portfolio": {
+    "ideas": []
+  },
+  "calendar": [],
+  "capacity": {
+    "weekly_hours": 0,
+    "max_work_in_progress": 2
+  },
+  "budget": {
+    "currency": "BRL",
+    "monthly_limit": 0,
+    "committed": 0
+  },
+  "project_management": {
+    "manager": "mediaos-project-manager",
+    "last_review_at": "",
+    "alerts": []
+  },
+  "created_at": "2026-07-08T17:46:34.711Z",
+  "updated_at": "2026-07-08T17:46:34.711Z"
+}

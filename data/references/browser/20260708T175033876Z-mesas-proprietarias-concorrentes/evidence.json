@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-08T17:50:33.876Z",
+  "requested_url": "https://www.youtube.com/results?search_query=mesa+proprietaria+trader+mentoria+ninjatrader",
+  "final_url": "https://www.youtube.com/results?search_query=mesa+proprietaria+trader+mentoria+ninjatrader",
+  "status_code": 200,
+  "title": "mesa proprietaria trader mentoria ninjatrader - YouTube",
+  "description": "",
+  "language": "pt-BR",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 100,
+    "console_entries": 3,
+    "network_entries": 151,
+    "text_characters": 8166
+  },
+  "content_sha256": "c90e9bd87e7a955d2cdb8f829c47f3d76d5093991e269ffd5b0d000a81dafb0a",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

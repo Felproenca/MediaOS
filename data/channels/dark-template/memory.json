@@ -1,0 +1,16 @@
+{
+  "channel_slug": "dark-template",
+  "mode": "dark",
+  "created_at": "2026-07-03T18:55:56.021Z",
+  "updated_at": "2026-07-03T18:55:56.021Z",
+  "winning_patterns": [],
+  "losing_patterns": [],
+  "title_patterns": [],
+  "thumbnail_patterns": [],
+  "hook_patterns": [],
+  "retention_notes": [],
+  "audience_comments": [],
+  "experiments": [],
+  "strategic_decisions": [],
+  "production_notes": []
+}

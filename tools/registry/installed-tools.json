@@ -1,0 +1,39 @@
+{
+  "tools": [
+    {
+      "name": "playwright",
+      "status": "installed",
+      "purpose": "automação de navegador, screenshots, extração de metadados e captura estruturada de referências visuais",
+      "entry_points": [
+        "npm run research-page -- <url>",
+        "npm run test:visual"
+      ],
+      "health_check_command": "npm run tool-check -- playwright",
+      "documentation": "scripts/browser-research.ts",
+      "enabled": true
+    },
+    {
+      "name": "ffmpeg",
+      "status": "installed",
+      "purpose": "inspeção, normalização e preparação local de mídia (probe, extração e conversão de áudio)",
+      "entry_points": [
+        "npm run media-probe -- <arquivo>",
+        "npm run media-status"
+      ],
+      "health_check_command": "npm run tool-check -- ffmpeg",
+      "documentation": "docs/13-local-media-runtime.md",
+      "enabled": true
+    },
+    {
+      "name": "whisper",
+      "status": "installed",
+      "purpose": "transcrição local de áudio e vídeo para pesquisa, roteiro, legendas e reaproveitamento de conteúdo",
+      "entry_points": [
+        "npm run transcribe -- <canal> <arquivo>"
+      ],
+      "health_check_command": "npm run tool-check -- whisper",
+      "documentation": "docs/13-local-media-runtime.md",
+      "enabled": true
+    }
+  ]
+}

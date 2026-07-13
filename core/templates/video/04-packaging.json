@@ -1,0 +1,52 @@
+{
+  "purpose": "Transformar o conceito aprovado em uma promessa coerente entre título, thumbnail e abertura.",
+  "responsible_agent": "Packaging Agent",
+  "required_inputs": [
+    "03-original-concept.md aprovado",
+    "02-pattern-analysis.md",
+    "channel-dna.md",
+    "audience.md",
+    "visual-style.md"
+  ],
+  "required_outputs": [
+    "Título principal e variações",
+    "Conceito principal e variações de thumbnail",
+    "Hipótese de CTR",
+    "Decisão explícita de aprovação"
+  ],
+  "quality_checklist": [
+    "Título e thumbnail comunicam a mesma promessa sem redundância",
+    "A promessa pode ser entregue pelo conceito",
+    "A curiosidade não depende de engano",
+    "A composição é original e executável",
+    "O modo e a voz do canal foram respeitados"
+  ],
+  "next_step": "Após approval_status=approved, preencher 05-script.md.",
+  "stop_conditions": [
+    "03-original-concept.md não está aprovado",
+    "A melhor opção exige alterar a tese",
+    "Há claim sem evidência ou risco de clickbait",
+    "A thumbnail depende de composição copiada ou ativo sem direito"
+  ],
+  "video_slug": "{videoSlug}",
+  "channel_slug": "{channelSlug}",
+  "mode": "creator_or_dark",
+  "status": "draft",
+  "approval_status": "pending",
+  "target_viewer": "",
+  "viewer_pain": "",
+  "viewer_desire": "",
+  "core_promise": "",
+  "main_tension": "",
+  "click_trigger": "",
+  "title_main": "",
+  "title_variations": [],
+  "thumbnail_text": "",
+  "thumbnail_prompt": "",
+  "thumbnail_variations": [],
+  "ctr_hypothesis": "",
+  "clickbait_risk": "",
+  "originality_notes": "",
+  "approved_by": "",
+  "approved_at": ""
+}

@@ -1,0 +1,144 @@
+Skip to content
+Navigation Menu
+Platform
+Solutions
+Resources
+Open Source
+Enterprise
+Pricing
+Search or jump to...
+Sign in
+Sign up
+inematds
+/
+videos-edit
+Public
+Notifications
+Fork 0
+ Star 0
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+inematds/videos-edit
+ main
+1 Branch
+0 Tags
+Code
+Folders and files
+Name	Last commit message	Last commit date
+
+Latest commit
+inemapro
+and
+claude
+site: Pages via GitHub Actions + nav/largura (quando aplicavel)
+8015971
+ · 
+History
+5 Commits
+
+.github/workflows
+
+site: Pages via GitHub Actions + nav/largura (quando aplicavel)
+
+assets
+
+Curso Forja Reel: landing + Trilha 1 (fundamento) + skill PT-BR
+
+curso
+
+Curso T3/T4: exemplos de comando concretos + "Como usar" mais claro
+
+download
+
+Curso videos-edit Forja Reel: completa T1-T4 (13 páginas) + skill PT-…
+
+.gitignore
+
+Curso Forja Reel: landing + Trilha 1 (fundamento) + skill PT-BR
+
+.nojekyll
+
+site: Pages via GitHub Actions + nav/largura (quando aplicavel)
+
+README.md
+
+Curso Forja Reel: landing + Trilha 1 (fundamento) + skill PT-BR
+
+index.html
+
+Curso: adiciona link PRO (inema.pro) no nav de todas as 13 páginas
+
+Repository files navigation
+README
+Forja Reel — Curso
+
+Curso completo sobre o Forja Reel: uma meta-skill que pega um vídeo bruto (com cortes, silêncios e erros) e devolve um reel profissional — corte limpo, motion graphics, B-roll real, legendas e SFX — sem você abrir um editor de vídeo. Em vez de ser um editor pronto, ela te entrevista e gera o seu próprio editor, com a sua identidade.
+
+Trilhas
+T1 · Fundamento — o que é, o problema que resolve e o que muda no seu jeito de editar.
+T2 · A skill por dentro — as 5 fases do motor, comportas de qualidade, scripts e revisor.
+T3 · Como usar — stack e instalação, entrevista de 8 blocos, gerar sua skill e o primeiro reel.
+T4 · Exemplos práticos — as 6 receitas, o cold open, o fluxo real ponta a ponta e o checklist de qualidade.
+Como abrir
+
+Abra o index.html na raiz (ou acesse pelo GitHub Pages). Curso self-contained: HTML + Tailwind (CDN) + JS inline, com camada de aprendizagem (progresso, anotações, temas) — funciona offline.
+
+Baixar a skill
+
+O arquivo pronto para o Claude Code está em download/forja-reel.skill.
+
+Feito para a comunidade · INEMA.CLUB
+
+About
+
+Curso Forja Reel — meta-skill que gera seu editor de reels (curso navegavel + .skill)
+
+Resources
+ Readme
+ Activity
+Stars
+ 0 stars
+Watchers
+ 0 watching
+Forks
+ 0 forks
+Report repository
+
+Releases
+No releases published
+
+Packages
+No packages published
+
+Contributors
+3
+claude Claude
+NeiMaldaner
+inemapro
+
+Languages
+HTML
+83.0%
+
+JavaScript
+11.1%
+
+CSS
+5.9%
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information

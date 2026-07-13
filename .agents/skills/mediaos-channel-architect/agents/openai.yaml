@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Channel Architect"
+  short_description: "Estruture canais operacionais no MediaOS"
+  default_prompt: "Use $mediaos-channel-architect para estruturar ou revisar um canal do MediaOS."

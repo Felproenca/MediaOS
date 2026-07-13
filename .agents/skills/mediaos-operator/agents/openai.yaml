@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Operator"
+  short_description: "Opere e valide o MediaOS pela CLI"
+  default_prompt: "Use $mediaos-operator para criar canais ou vídeos e verificar o estado local do MediaOS."

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/team-lock.schema.json",
+  "title": "MediaOS Artifact Lock",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "artifact", "handoff_id", "owner", "created_at"],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "artifact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "handoff_id": {
+      "type": "string",
+      "pattern": "^H-[0-9]{8}T[0-9]{9}Z-[a-f0-9]{8}$"
+    },
+    "owner": {
+      "enum": ["claude", "codex", "mimo", "felipe"]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

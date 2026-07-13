@@ -1,0 +1,471 @@
+[
+  {
+    "url": "https://www.ylostrading.com/",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/media/LufgaBold-s.p.b4b29084.woff",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/media/LufgaLight-s.p.66019122.woff",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/media/LufgaMedium-s.p.aa4e90ba.woff",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/media/LufgaRegular-s.p.dd02d0df.woff",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/media/LufgaSemiBold-s.p.0efd21c9.woff",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/rocket-bg.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/fa1e755e7bfe2656.css?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/726c3c2c4d471057.css?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/e1a20fb7a35420dd.css?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/logo.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/img/Brasil.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/menu-01.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/trustpilot.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/rocket-02.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/annotation-alert.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/14c10da9c510cde7.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/248cba0fcb3874ed.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/6e8a5de78e3ba1a5.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/94bde6376cf279be.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/f16a73f467136580.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/turbopack-ffb3d253300b497b.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/247eb132b7f7b574.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/9a87389cc5da57a6.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/e376130fc6bec046.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/de90d379e6444dd1.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/_next/static/chunks/48411fd768851632.js?dpl=dpl_8ngECwUtzHZXFucRFNVPy6Yn2Qwf",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-MW43NCJN",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/videos/blackarrow_incluso.mp4",
+    "method": "GET",
+    "resource_type": "media",
+    "status": 206,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/moon-divider.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/horizon.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/aurea-candle.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/space-windows.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/rocket-launch.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/faq-minus.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/images/faq-plus.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/space-mono-regular.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/anton-regular.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/lufga-regular.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/space-mono-bold.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/lufga-bold.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/inter-semibold.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.ylostrading.com/lp/fonts/inter-regular.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2124760874.1783649427&gtm=45He6781h1v9234381669za200zd9234381669xea",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 204,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-17509700027&cx=c&gtm=4e6781h1",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-TNR5BP65QZ&cx=c&gtm=4e6781h1",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdn.mxpnl.com/libs/mixpanel-js-wrapper.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://salesiq.zohopublic.com/widget?wc=siqdd8f53023c68452e407c0c93a3926324e9363cb42625c8a2961fd6c3743adebd",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&ae=g&auid=2124760874.1783649427&dt=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&en=page_view&dl=https%3A%2F%2Fwww.ylostrading.com%2F&scrsrc=www.googletagmanager.com&rnd=614628494.1783649427&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6781h1v9234381669za200zd9234381669xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118826209~118897920~118897930~119027224&apve=1&apvf=f&apvc=1&tft=1783649427444&tfd=1585&fmt=8",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17509700027/?random=1783649428206&cv=11&fst=1783649428206&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ylostrading.com%2F&rcb=5&frm=0&tiba=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2124760874.1783649427&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/17509700027/?random=1783649428206&cv=11&fst=1783649428206&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ylostrading.com%2F&rcb=5&frm=0&tiba=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2124760874.1783649427&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://analytics.google.com/g/collect?v=2&tid=G-TNR5BP65QZ&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669&_p=1783649427310&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=361271370&_eu=AAAAAGAC&are=1&cid=1437042587.1783649428&frm=0&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=15.0.0&uaw=0&ul=pt-br&gaf=2&_s=1&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&sid=1783649428&sct=1&seg=0&dl=https%3A%2F%2Fwww.ylostrading.com%2F&dt=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2435",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 204,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-TNR5BP65QZ&cid=1437042587.1783649428&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669&rcb=5&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224",
+    "method": "POST",
+    "resource_type": "ping",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&auid=2124760874.1783649427&dt=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&en=page_view&dl=https%3A%2F%2Fwww.ylostrading.com%2F&scrsrc=www.googletagmanager.com&rnd=614628494.1783649427&navt=n&npa=0&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&apve=1&apvf=f&apvc=0&tids=AW-17509700027&tid=AW-17509700027&tft=1783649428298&tfd=2439&fmt=8",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://www.google.com.br/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-TNR5BP65QZ&cid=1437042587.1783649428&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669&rcb=5&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&z=1173147700",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://js.zohocdn.com/salesiq/RESOURCE_BUNDLES/embedfloat/js/float~modern.8xLmFdudKeiuNdo4yVTyPrac1b0CREtrWvXPrxsSPIFjoO9VkxP1HLhKDZYPj5x1.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://css.zohocdn.com/salesiq/RESOURCE_BUNDLES/embedfloat/css/float.Ctwn9ilgq1sPIMDqAmHTggSJHNeeXnGrGlb_baXVQleeOP-9ut1YmpP0LGBWFHQz.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/1064383338980488?v=2.9.349&r=stable&domain=www.ylostrading.com&hme=f29d86973612db0f0627890a64bdc8c47b471189050b33f2680b7d76997afc9a&ex_m=107%2C208%2C158%2C22%2C73%2C74%2C149%2C69%2C68%2C11%2C167%2C93%2C16%2C141%2C130%2C39%2C76%2C81%2C137%2C163%2C169%2C8%2C4%2C5%2C7%2C6%2C3%2C94%2C104%2C170%2C175%2C222%2C30%2C75%2C234%2C233%2C232%2C23%2C33%2C55%2C106%2C61%2C10%2C64%2C100%2C101%2C102%2C108%2C133%2C31%2C29%2C135%2C136%2C132%2C131%2C159%2C77%2C162%2C160%2C161%2C50%2C60%2C126%2C15%2C166%2C45%2C279%2C280%2C278%2C26%2C27%2C28%2C48%2C150%2C78%2C115%2C18%2C20%2C44%2C40%2C42%2C41%2C86%2C95%2C99%2C113%2C148%2C151%2C46%2C114%2C24%2C21%2C122%2C70%2C36%2C153%2C152%2C154%2C145%2C143%2C25%2C35%2C59%2C112%2C165%2C71%2C17%2C156%2C117%2C84%2C67%2C19%2C88%2C89%2C119%2C87%2C139%2C138%2C142%2C164%2C34%2C293%2C309%2C215%2C204%2C62%2C205%2C203%2C312%2C303%2C52%2C216%2C110%2C134%2C83%2C124%2C54%2C47%2C49%2C116%2C123%2C129%2C128%2C58%2C65%2C63%2C155%2C79%2C80%2C118%2C37%2C32%2C53%2C56%2C103%2C168%2C1%2C127%2C14%2C125%2C12%2C2%2C57%2C96%2C66%2C121%2C92%2C91%2C171%2C172%2C97%2C98%2C9%2C105%2C51%2C146%2C90%2C82%2C72%2C120%2C109%2C43%2C147%2C0%2C85%2C140%2C144%2C157%2C38%2C111%2C13%2C173",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/17509700027/?random=1783649428206&cv=11&fst=1783648800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ylostrading.com%2F&rcb=5&frm=0&tiba=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2124760874.1783649427&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAEQoqgdx0NDnl1sEd6FZ-qndnThJGZFX7NHq1P1X4n4N7du2lym7zDTHwFJBkEIMgpDKd3o1X5246Ovqd9Jb2fEgWn4Xa1ojtEkshEubgXhloFVSsnZDA-fWXuFLOcwnq_QQ4xLzwArUZXZ_jJUvwoWt1q7G0FmqjwJlIkMrP7uMu0Hd-GGXVWaDvI05uC6klr26N77uTY3WGk0fvKZIVugk6zgQGfihCwQl0cN0ouu8_6dAXvmvS175dOulNuQJeSGqHB990CGavlMfSOJ9vWEKl8g&random=1197594098&rmt_tld=0&ipr=y",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com.br/pagead/1p-user-list/17509700027/?random=1783649428206&cv=11&fst=1783648800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6781h1v9228256346z89234381669za20gzb9234381669zd9234381669xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395333~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ylostrading.com%2F&rcb=5&frm=0&tiba=Ylos%20Trading%20%E2%80%94%20Mesa%20Propriet%C3%A1ria%20com%20payout%20r%C3%A1pido&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2124760874.1783649427&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAEQoqgdx0NDnl1sEd6FZ-qndnThJGZFX7NHq1P1X4n4N7du2lym7zDTHwFJBkEIMgpDKd3o1X5246Ovqd9Jb2fEgWn4Xa1ojtEkshEubgXhloFVSsnZDA-fWXuFLOcwnq_QQ4xLzwArUZXZ_jJUvwoWt1q7G0FmqjwJlIkMrP7uMu0Hd-GGXVWaDvI05uC6klr26N77uTY3WGk0fvKZIVugk6zgQGfihCwQl0cN0ouu8_6dAXvmvS175dOulNuQJeSGqHB990CGavlMfSOJ9vWEKl8g&random=1197594098&rmt_tld=1&ipr=y",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://salesiq.zohopublic.com/visitor/v2/channels/website?widgetcode=siqdd8f53023c68452e407c0c93a3926324e9363cb42625c8a2961fd6c3743adebd&pagetitle=Ylos+Trading+%E2%80%94+Mesa+Propriet%C3%A1ria+com+payout+r%C3%A1pido&current_domain=https%3A%2F%2Fylostrading.com&internal_channel_req=true&browser_language=en&is_signaturechat=false&include_fields=avuid&embed_version=v3",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.zohocdn.com/salesiq/RESOURCE_BUNDLES/embedfloat/js/cookie-handler~modern.nXBJU7fMqhNqyRJCVUtdgzhsjkP9DwkX4n17lzNC5aF6bJk2NaH02k5KjWruWAEw.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://css.zohocdn.com/salesiq/RESOURCE_BUNDLES/embedfloat/ASSETS_V6/fonts/siq_6qFBvN4YSQR-6jIu-TdH0-Y2mv3M0QrH6Ct6CIB4t4kW16LnYf1-AQb2sFEWBKHL_.ttf",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://api-js.mixpanel.com/track/?verbose=1&ip=1&_=1783649433423",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  }
+]

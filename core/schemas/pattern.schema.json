@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/pattern.schema.json",
+  "title": "Pattern Collection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "patterns"],
+  "properties": {
+    "type": {
+      "enum": ["hook", "retention", "visual", "editing", "thumbnail"]
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "mechanism", "evidence", "risk"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "mechanism": { "type": "string", "minLength": 1 },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "risk": { "enum": ["low", "medium", "high"] }
+        }
+      }
+    }
+  }
+}

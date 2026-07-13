@@ -1,0 +1,14 @@
+{
+  "type": "retention",
+  "patterns": [
+    {
+      "id": "section-loop-six-step",
+      "name": "Loop de seção em seis passos (medo específico → rehook)",
+      "mechanism": "Cada seção do roteiro abre com um medo ou tensão específica (não genérica, ancorada em um dado, número ou situação concreta), fecha o bloco de tensão com uma pergunta deliberadamente sem resposta, opcionalmente insere uma virada/ironia, só então entrega a informação ou solução, resolve a pergunta aberta com um mini-payoff, e termina com um rehook que fecha o loop atual e abre o próximo com mais urgência do que o anterior. O mecanismo funciona porque nunca deixa o espectador em repouso: a pergunta em aberto sustenta atenção durante a entrega de informação, e o rehook garante que uma seção nunca termina sem motivo para continuar.",
+      "evidence": [
+        "Observado em sistema de geração de roteiro de terceiro para canais faceless de YouTube (framework de 6 passos por seção, avaliado em 2026-07-05)."
+      ],
+      "risk": "low"
+    }
+  ]
+}

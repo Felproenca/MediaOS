@@ -1,0 +1,44 @@
+{
+  "purpose": "Converter o roteiro auditado em direção audiovisual executável e coerente com o canal.",
+  "responsible_agent": "Creative Director",
+  "required_inputs": [
+    "05-script.md na versão auditada",
+    "06-fact-audit.md com decisão approved",
+    "04-packaging.json aprovado",
+    "visual-style.md",
+    "Inventário de assets e direitos"
+  ],
+  "required_outputs": [
+    "Lista de cenas com propósito, visual e áudio",
+    "Necessidades de B-roll, gráficos, texto e som",
+    "Notas suficientes para 08-production-plan.md"
+  ],
+  "quality_checklist": [
+    "A auditoria está aprovada",
+    "Cada cena serve a uma função narrativa",
+    "Visuais não representam como real algo não comprovado",
+    "Assets necessários têm origem ou plano de obtenção",
+    "O estilo respeita o modo e o DNA do canal"
+  ],
+  "approval_status": "pending",
+  "next_step": "Após aprovação, preencher 08-production-plan.md.",
+  "stop_conditions": [
+    "06-fact-audit.md não está approved",
+    "A direção altera tese, claim ou promessa",
+    "Asset essencial não tem direitos ou substituto",
+    "A direção depende de integração ou renderização não implementada"
+  ],
+  "video_slug": "teste-de-templates-inteligentes",
+  "channel_slug": "felipe",
+  "status": "draft",
+  "scenes": [],
+  "visual_style": "",
+  "editing_rhythm": "",
+  "broll_needs": [],
+  "graphics": [],
+  "on_screen_text": [],
+  "sound_design": [],
+  "pattern_interrupts": [],
+  "thumbnail_assets_needed": [],
+  "production_notes": []
+}

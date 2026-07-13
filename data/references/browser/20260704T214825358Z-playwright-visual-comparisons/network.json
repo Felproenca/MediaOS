@@ -1,0 +1,324 @@
+[
+  {
+    "url": "https://playwright.dev/docs/test-snapshots",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/js/redirection.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/css/styles.95d52ad3.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/runtime~main.e484f7fd.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/main.8b9f84e8.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/img/playwright-logo.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/5e95c892.af50b09f.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/aba21aa0.f4b26fa7.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/a7bd4aaa.c0966a1a.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/0058b4c6.2d954b43.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/a94703ab.eae5ffb6.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/common.9c4c211a.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/5658.441fb2f3.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/17896441.47b4fc42.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/94181828.e430ba8a.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/eee4a0ae.00eb17b8.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/83c4d187.128335c4.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/2697cf9f.9d3f868b.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/f28a5c4c.2f9dfb09.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/b9c22686.49a81011.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/1f929c45.3bb0556f.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/aa415147.b9cfef60.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/efc02652.aa815bae.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/8aa416eb.06b4286d.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/0b6ffbee.6ac6a40a.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/47bc1922.60b57544.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/95a0e322.98589476.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/a354b52c.c62b0fc1.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/de57f712.50cf551e.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/1b15ab86.b3256a97.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/b86e5e12.3ef99e93.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/4cf51b27.549edd06.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/ba8686d4.7afe0bfa.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/1df93b7f.eccc0f81.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/a7456010.97ed42dc.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/90f396e5.cdbe4289.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/a3e555ef.f434c309.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/9286ee89.c11cdb3b.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/e8d03e9d.a69ca336.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/f88cd2dc.8d795f01.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/14429742.75482c1a.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/9b9afcb7.64aa465e.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/e111845e.c3dc440f.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/3e82d3e7.ea523244.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/51b66dbc.b09e8e35.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://playwright.dev/assets/js/c671c2db.d475e242.js",
+    "method": "GET",
+    "resource_type": "other",
+    "status": 200,
+    "failure": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "type": "log",
+    "text": "JQMIGRATE: Migrate is installed, version 3.3.2",
+    "location": {
+      "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/381c9.js",
+      "lineNumber": 4,
+      "columnNumber": 708
+    }
+  },
+  {
+    "type": "error",
+    "text": "Access to script at 'https://embed.tawk.to/623492d81ffac05b1d7f3ffe/1fuelr82m' from origin 'https://bulenox.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "location": {
+      "url": "https://bulenox.com/",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_FAILED",
+    "location": {
+      "url": "https://embed.tawk.to/623492d81ffac05b1d7f3ffe/1fuelr82m",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  }
+]

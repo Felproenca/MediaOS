@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T00:29:27.491Z",
+  "requested_url": "https://github.com/inematds/inemaref",
+  "final_url": "https://github.com/inematds/inemaref",
+  "status_code": 200,
+  "title": "GitHub - inematds/inemaref: Fábrica de conteúdo a partir de uma referência real: foto/história → ficha de personagem → página de HQ → motion comic narrado, local e determinístico · GitHub",
+  "description": "Fábrica de conteúdo a partir de uma referência real: foto/história → ficha de personagem → página de HQ → motion comic narrado, local e determinístico - inematds/inemaref",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 132,
+    "console_entries": 0,
+    "network_entries": 160,
+    "text_characters": 14986
+  },
+  "content_sha256": "eeaf83316a179500684543dfb8c82f0520005721a26d15677d63ba787eea9bd9",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

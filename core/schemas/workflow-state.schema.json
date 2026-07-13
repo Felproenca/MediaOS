@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/workflow-state.schema.json",
+  "title": "Video Workflow State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "video_id",
+    "channel_slug",
+    "video_slug",
+    "status",
+    "created_at",
+    "updated_at",
+    "blocked_reasons",
+    "history"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "video_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "video_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "research_pending",
+        "pattern_pending",
+        "concept_pending",
+        "packaging_pending",
+        "packaging_approved",
+        "script_pending",
+        "audit_pending",
+        "production_ready",
+        "distribution_ready",
+        "published",
+        "postmortem_done"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "blocked_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from", "to", "action", "at", "actor", "note"],
+        "properties": {
+          "from": {
+            "type": ["string", "null"],
+            "enum": [
+              null,
+              "research_pending",
+              "pattern_pending",
+              "concept_pending",
+              "packaging_pending",
+              "packaging_approved",
+              "script_pending",
+              "audit_pending",
+              "production_ready",
+              "distribution_ready",
+              "published",
+              "postmortem_done"
+            ]
+          },
+          "to": {
+            "enum": [
+              "research_pending",
+              "pattern_pending",
+              "concept_pending",
+              "packaging_pending",
+              "packaging_approved",
+              "script_pending",
+              "audit_pending",
+              "production_ready",
+              "distribution_ready",
+              "published",
+              "postmortem_done"
+            ]
+          },
+          "action": {
+            "enum": ["initialized", "advanced", "reopened", "task_generated"]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "actor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string"
+          },
+          "event": {
+            "const": "task_generated"
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "task_file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    }
+  }
+}

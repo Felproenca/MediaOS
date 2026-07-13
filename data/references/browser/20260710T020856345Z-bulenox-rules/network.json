@@ -1,0 +1,254 @@
+[
+  {
+    "url": "https://bulenox.com/rules/",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 404,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Roboto:300,300italic,regular,italic,500,500italic,700,700italic",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/bootstrap-4.5.3/css/bootstrap.min.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/css/1abae.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/css/9e1cb.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/css/84a4d.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Montserrat:700%2C400",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/css/e1c55.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/fontawesome-free-5/css/all.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/css/76ab7.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/jquery-1.11.1.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-content/js/jquery/jquery-migrate-1.2.1.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/bootstrap-4.5.3/js/bootstrap.bundle.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/381c9.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/a8fa6.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/img/logo-w-2.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/img/logo-w@2x.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/img/logo-2.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/img/logo@2x.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/modal/hystmodal.min.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/modal/hystmodal.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/modal/modal.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/c266e.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/cecd5.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/js/5b061.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KH7BVF7",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bulenox.com/wa-data/public/site/themes/bulenox/fontawesome-free-5/webfonts/fa-solid-900.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://embed.tawk.to/623492d81ffac05b1d7f3ffe/1fuelr82m",
+    "method": "GET",
+    "resource_type": "script",
+    "status": null,
+    "failure": "net::ERR_FAILED"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-NNLF7XNCFY&cx=c&gtm=4e6781",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://mc.yandex.ru/metrika/tag.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-NNLF7XNCFY&gtm=45je6781v877119141z8844757601za20gzb844757601zd844757601&_p=1783649338102&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=688344371.1783649341&frm=0&pscdl=noapi&rcb=10&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=15.0.0&uaw=0&ul=pt-br&_s=1&tag_exp=115616985~115938466~115938469~118395334~118826210~118897920~118897930~119027224&sid=1783649340&sct=1&seg=0&dl=https%3A%2F%2Fbulenox.com%2Frules%2F&dt=404.%20%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%BD%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%B0&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=3&tfd=3317",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 204,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://mc.yandex.ru/metrika/advert.gif?t=gdpr(14)ti(4)",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://mc.yandex.ru/watch/77723755?wmode=7&page-url=https%3A%2F%2Fbulenox.com%2Frules%2F&charset=utf-8&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22149%22%2C%22Chromium%22%3Bv%3D%22149%22%2C%22Not)A%3BBrand%22%3Bv%3D%2224%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A149.0.7827.55%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22149.0.7827.55%22%2C%22Chromium%22%3Bv%3D%22149.0.7827.55%22%2C%22Not)A%3BBrand%22%3Bv%3D%2224.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A15.0.0&browser-info=pv%3A1%3Avf%3Acxcvitzjebteuconv5eu4jdeyr2sf%3Afu%3A0%3Aen%3Autf-8%3Ala%3Apt-BR%3Av%3A2581%3Acn%3A1%3Adp%3A0%3Als%3A1043957237827%3Ahid%3A251831301%3Az%3A-180%3Ai%3A20260709230901%3Aet%3A1783649342%3Ac%3A1%3Arn%3A536389003%3Arqn%3A1%3Au%3A1783649342102157396%3Aw%3A1440x900%3As%3A1440x900x24%3Ask%3A1%3Afp%3A2120%3Awv%3A2%3Ads%3A70%2C362%2C200%2C4%2C0%2C0%2C%2C1530%2C8%2C%2C%2C%2C2518%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Ans%3A1783649337316%3Agi%3AR0ExLjEuNjg4MzQ0MzcxLjE3ODM2NDkzNDE%3D%3Arqnl%3A1%3Ast%3A1783649342%3At%3A404.%20%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%BD%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%B0&t=clt(1441)gdpr(14)clc(0-0-0)rqnt(1)aw(1)rcm(1)cdl(na)eco(42009092)ti(1)",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://mc.yandex.ru/watch/77723755/1?wmode=7&page-url=https%3A%2F%2Fbulenox.com%2Frules%2F&charset=utf-8&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22149%22%2C%22Chromium%22%3Bv%3D%22149%22%2C%22Not%29A%3BBrand%22%3Bv%3D%2224%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A149.0.7827.55%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22149.0.7827.55%22%2C%22Chromium%22%3Bv%3D%22149.0.7827.55%22%2C%22Not%29A%3BBrand%22%3Bv%3D%2224.0.0.0%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A15.0.0&browser-info=pv%3A1%3Avf%3Acxcvitzjebteuconv5eu4jdeyr2sf%3Afu%3A0%3Aen%3Autf-8%3Ala%3Apt-BR%3Av%3A2581%3Acn%3A1%3Adp%3A0%3Als%3A1043957237827%3Ahid%3A251831301%3Az%3A-180%3Ai%3A20260709230901%3Aet%3A1783649342%3Ac%3A1%3Arn%3A536389003%3Arqn%3A1%3Au%3A1783649342102157396%3Aw%3A1440x900%3As%3A1440x900x24%3Ask%3A1%3Afp%3A2120%3Awv%3A2%3Ads%3A70%2C362%2C200%2C4%2C0%2C0%2C%2C1530%2C8%2C%2C%2C%2C2518%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Ans%3A1783649337316%3Agi%3AR0ExLjEuNjg4MzQ0MzcxLjE3ODM2NDkzNDE%3D%3Arqnl%3A1%3Ast%3A1783649342%3At%3A404.%20%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%BD%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%B0&t=clt%281441%29gdpr%2814%29clc%280-0-0%29rqnt%281%29aw%281%29rcm%281%29cdl%28na%29eco%2842009092%29ti%281%29&redirnss=1",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  }
+]

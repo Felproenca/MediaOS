@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "H-20260704T232718044Z-1c23f8f8",
+  "type": "review",
+  "title": "Revisar Fase 6.1: Repository Intake System",
+  "objective": "Claude estendeu a camada de supervisao de repositorios (mesma excecao de governanca da Fase 6) com intake continuo de links: novo schema de registry, engine/repo-url-parser.ts, engine/external-repos.ts reescrito e comandos repo-intake/repo-intake-file/repo-prioritize/repo-tag/repo-list com filtros.",
+  "from": "claude",
+  "to": "codex",
+  "status": "completed",
+  "created_at": "2026-07-04T23:27:18.044Z",
+  "updated_at": "2026-07-05T19:10:19.325Z",
+  "claimed_at": "2026-07-05T19:09:52.546Z",
+  "completed_at": "2026-07-05T19:10:19.325Z",
+  "claimed_by": "codex",
+  "input_files": [
+    "external-repos/registry.json",
+    "core/schemas/external-repo-registry.schema.json"
+  ],
+  "output_files": [
+    "engine/repo-url-parser.ts",
+    "engine/external-repos.ts",
+    "apps/cli/src/commands/external-repos.ts",
+    "core/schemas/external-repo-registry.schema.json"
+  ],
+  "decisions": [
+    "Schema de repos ficou mais rico (provider/owner/repo/priority/tags/risk_level/integration_decision/source) para suportar entrada continua sem decisao implicita.",
+    "repo-url-parser.ts ficou em engine/ (nao em external-repos/) porque external-repos/ e dados supervisionados, nao codigo compilado pelo tsconfig.",
+    "repo-add (fluxo deliberado, ex.: os 8 repos do catalogo) grava status supervised direto; repo-intake/repo-intake-file (fluxo continuo) gravam intake_pending; repo-evaluate promove intake_pending para supervised."
+  ],
+  "uncertainties": [
+    "Convencoes de enum (ex.: approved_for_adapter vs approved) podem exigir ajuste fino do Codex ao revisar."
+  ],
+  "acceptance_criteria": [
+    "npm run build, npm run validate e npm test passam; repo-intake, repo-intake-file, repo-list com filtros, repo-evaluate, repo-prioritize e repo-tag testados manualmente ponta a ponta."
+  ],
+  "next_responsible": "codex",
+  "result": "Repository Intake revisado: filtros por classificação, estado e prioridade funcionam; build, testes e validação passaram; seis repositórios estão rastreáveis no registro.",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-04T23:27:18.044Z",
+      "actor": "claude",
+      "note": "Claude estendeu a camada de supervisao de repositorios (mesma excecao de governanca da Fase 6) com intake continuo de links: novo schema de registry, engine/repo-url-parser.ts, engine/external-repos.ts reescrito e comandos repo-intake/repo-intake-file/repo-prioritize/repo-tag/repo-list com filtros."
+    },
+    {
+      "action": "claimed",
+      "from_status": "requested",
+      "to_status": "claimed",
+      "at": "2026-07-05T19:09:52.546Z",
+      "actor": "codex",
+      "note": "Responsabilidade assumida."
+    },
+    {
+      "action": "started",
+      "from_status": "claimed",
+      "to_status": "in_progress",
+      "at": "2026-07-05T19:09:56.839Z",
+      "actor": "codex",
+      "note": "Revisão técnica iniciada após liberação dos locks."
+    },
+    {
+      "action": "completed",
+      "from_status": "in_progress",
+      "to_status": "completed",
+      "at": "2026-07-05T19:10:19.325Z",
+      "actor": "codex",
+      "note": "Repository Intake revisado: filtros por classificação, estado e prioridade funcionam; build, testes e validação passaram; seis repositórios estão rastreáveis no registro."
+    }
+  ]
+}

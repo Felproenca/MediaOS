@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/team-handoff.schema.json",
+  "title": "MediaOS Team Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "type",
+    "title",
+    "objective",
+    "from",
+    "to",
+    "status",
+    "created_at",
+    "updated_at",
+    "claimed_at",
+    "completed_at",
+    "claimed_by",
+    "input_files",
+    "output_files",
+    "decisions",
+    "uncertainties",
+    "acceptance_criteria",
+    "next_responsible",
+    "result",
+    "history"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^H-[0-9]{8}T[0-9]{9}Z-[a-f0-9]{8}$"
+    },
+    "type": {
+      "enum": ["editorial", "technical", "triage", "decision", "review"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 10
+    },
+    "from": {
+      "$ref": "#/$defs/agent"
+    },
+    "to": {
+      "$ref": "#/$defs/agent"
+    },
+    "status": {
+      "$ref": "#/$defs/status"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "claimed_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "claimed_by": {
+      "oneOf": [
+        { "$ref": "#/$defs/agent" },
+        { "type": "null" }
+      ]
+    },
+    "input_files": {
+      "$ref": "#/$defs/pathList"
+    },
+    "output_files": {
+      "allOf": [
+        { "$ref": "#/$defs/pathList" },
+        { "type": "array", "minItems": 1 }
+      ]
+    },
+    "decisions": {
+      "$ref": "#/$defs/textList"
+    },
+    "uncertainties": {
+      "$ref": "#/$defs/textList"
+    },
+    "acceptance_criteria": {
+      "allOf": [
+        { "$ref": "#/$defs/textList" },
+        { "type": "array", "minItems": 1 }
+      ]
+    },
+    "next_responsible": {
+      "oneOf": [
+        { "$ref": "#/$defs/agent" },
+        { "type": "null" }
+      ]
+    },
+    "result": {
+      "type": "string"
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "from_status",
+          "to_status",
+          "at",
+          "actor",
+          "note"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "requested",
+              "claimed",
+              "started",
+              "submitted_for_review",
+              "completed",
+              "blocked",
+              "cancelled"
+            ]
+          },
+          "from_status": {
+            "oneOf": [
+              { "$ref": "#/$defs/status" },
+              { "type": "null" }
+            ]
+          },
+          "to_status": {
+            "$ref": "#/$defs/status"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "actor": {
+            "$ref": "#/$defs/agent"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "agent": {
+      "enum": ["claude", "codex", "mimo", "felipe"]
+    },
+    "status": {
+      "enum": [
+        "requested",
+        "claimed",
+        "in_progress",
+        "review",
+        "completed",
+        "blocked",
+        "cancelled"
+      ]
+    },
+    "pathList": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+      }
+    },
+    "textList": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

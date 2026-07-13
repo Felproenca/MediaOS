@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "KNOW-001",
+      "path": "data/references/raw/2026-07-05-marketing-digital-para-conteudo.md",
+      "sha256": "0684d2c08cc00ed451687f167f52004d1ed2c98a40f3755491b979fe3a868056",
+      "kind": "research",
+      "market": "global",
+      "language": "multi",
+      "source_url": "",
+      "status": "raw",
+      "fresh_until": "",
+      "derived_from": [],
+      "created_at": "2026-07-07T02:19:59.580Z"
+    }
+  ],
+  "updated_at": "2026-07-07T02:19:59.580Z"
+}

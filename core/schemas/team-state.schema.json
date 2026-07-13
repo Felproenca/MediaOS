@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/team-state.schema.json",
+  "title": "MediaOS Team State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "agents", "updated_at", "event_count", "history"],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "agents": {
+      "type": "array",
+      "const": ["claude", "codex", "mimo", "felipe"]
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "event_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handoff_id",
+          "action",
+          "actor",
+          "from_status",
+          "to_status",
+          "at",
+          "note"
+        ],
+        "properties": {
+          "handoff_id": {
+            "type": "string",
+            "pattern": "^H-[0-9]{8}T[0-9]{9}Z-[a-f0-9]{8}$"
+          },
+          "action": {
+            "enum": [
+              "requested",
+              "claimed",
+              "started",
+              "submitted_for_review",
+              "completed",
+              "blocked",
+              "cancelled"
+            ]
+          },
+          "actor": {
+            "enum": ["claude", "codex", "mimo", "felipe"]
+          },
+          "from_status": {
+            "type": ["string", "null"],
+            "enum": [
+              null,
+              "requested",
+              "claimed",
+              "in_progress",
+              "review",
+              "completed",
+              "blocked",
+              "cancelled"
+            ]
+          },
+          "to_status": {
+            "enum": [
+              "requested",
+              "claimed",
+              "in_progress",
+              "review",
+              "completed",
+              "blocked",
+              "cancelled"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

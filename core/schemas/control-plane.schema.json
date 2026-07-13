@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/control-plane.schema.json",
+  "title": "MediaOS Channel Control Plane",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "channel_slug",
+    "lifecycle",
+    "readiness",
+    "portfolio",
+    "calendar",
+    "capacity",
+    "budget",
+    "project_management",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "channel_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "lifecycle": {
+      "enum": ["draft", "ready", "active", "paused", "archived"]
+    },
+    "readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "documents", "approved_by", "approved_at"],
+      "properties": {
+        "mode": { "enum": ["undecided", "creator", "dark"] },
+        "documents": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "channel_dna",
+            "audience",
+            "content_pillars",
+            "voice",
+            "visual_style"
+          ],
+          "properties": {
+            "channel_dna": { "type": "boolean" },
+            "audience": { "type": "boolean" },
+            "content_pillars": { "type": "boolean" },
+            "voice": { "type": "boolean" },
+            "visual_style": { "type": "boolean" }
+          }
+        },
+        "approved_by": { "type": "string" },
+        "approved_at": {
+          "type": "string",
+          "anyOf": [
+            { "format": "date-time" },
+            { "maxLength": 0 }
+          ]
+        }
+      }
+    },
+    "portfolio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ideas"],
+      "properties": {
+        "ideas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "objective",
+              "pillar",
+              "status",
+              "scores",
+              "priority_score",
+              "created_at",
+              "updated_at"
+            ],
+            "properties": {
+              "id": { "type": "string", "pattern": "^IDEA-[0-9]{3,}$" },
+              "title": { "type": "string", "minLength": 3 },
+              "objective": { "type": "string" },
+              "pillar": { "type": "string" },
+              "status": {
+                "enum": [
+                  "inbox",
+                  "research_candidate",
+                  "approved",
+                  "scheduled",
+                  "in_production",
+                  "published",
+                  "rejected"
+                ]
+              },
+              "scores": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "audience_relevance",
+                  "differentiation",
+                  "evidence",
+                  "feasibility",
+                  "business_value"
+                ],
+                "properties": {
+                  "audience_relevance": { "type": "integer", "minimum": 0, "maximum": 10 },
+                  "differentiation": { "type": "integer", "minimum": 0, "maximum": 10 },
+                  "evidence": { "type": "integer", "minimum": 0, "maximum": 10 },
+                  "feasibility": { "type": "integer", "minimum": 0, "maximum": 10 },
+                  "business_value": { "type": "integer", "minimum": 0, "maximum": 10 }
+                }
+              },
+              "priority_score": { "type": "number", "minimum": 0, "maximum": 10 },
+              "created_at": { "type": "string", "format": "date-time" },
+              "updated_at": { "type": "string", "format": "date-time" }
+            }
+          }
+        }
+      }
+    },
+    "calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["idea_id", "target_date", "owner", "status"],
+        "properties": {
+          "idea_id": { "type": "string" },
+          "target_date": { "type": "string", "format": "date" },
+          "owner": { "type": "string", "minLength": 1 },
+          "status": { "enum": ["planned", "committed", "done", "cancelled"] }
+        }
+      }
+    },
+    "capacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["weekly_hours", "max_work_in_progress"],
+      "properties": {
+        "weekly_hours": { "type": "number", "minimum": 0 },
+        "max_work_in_progress": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "monthly_limit", "committed"],
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "monthly_limit": { "type": "number", "minimum": 0 },
+        "committed": { "type": "number", "minimum": 0 }
+      }
+    },
+    "project_management": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["manager", "last_review_at", "alerts"],
+      "properties": {
+        "manager": { "type": "string", "minLength": 1 },
+        "last_review_at": {
+          "type": "string",
+          "anyOf": [
+            { "format": "date-time" },
+            { "maxLength": 0 }
+          ]
+        },
+        "alerts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["code", "severity", "message", "created_at"],
+            "properties": {
+              "code": { "type": "string", "minLength": 1 },
+              "severity": { "enum": ["info", "warning", "critical"] },
+              "message": { "type": "string", "minLength": 1 },
+              "created_at": { "type": "string", "format": "date-time" }
+            }
+          }
+        }
+      }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

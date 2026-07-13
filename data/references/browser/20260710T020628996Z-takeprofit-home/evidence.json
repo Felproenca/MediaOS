@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:06:28.996Z",
+  "requested_url": "https://takeprofittrader.com/",
+  "final_url": "https://takeprofittrader.com/",
+  "status_code": 200,
+  "title": "The Best Payout Policy Prop Firm For Funded Futures Traders",
+  "description": "TakeProfitTrader is a real-time tool for you to gain profit via funding trading. You can manage risks, monitor quotes, charts, diagrams, research, and analyze financial products.",
+  "language": "en-US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 13,
+    "console_entries": 9,
+    "network_entries": 173,
+    "text_characters": 14898
+  },
+  "content_sha256": "429225d7fc4b1dbf8064f2225486421a22c7141e0dde33e6abae6acaab1c8eb4",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada.",
+    "A página não atingiu networkidle em 5 segundos; a captura continuou."
+  ]
+}

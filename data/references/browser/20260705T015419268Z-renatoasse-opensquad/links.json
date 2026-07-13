@@ -1,0 +1,847 @@
+[
+  {
+    "text": "Skip to content",
+    "href": "https://github.com/renatoasse/opensquad#start-of-content",
+    "external": false
+  },
+  {
+    "text": "Homepage",
+    "href": "https://github.com/",
+    "external": false
+  },
+  {
+    "text": "Sign in",
+    "href": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Frenatoasse%2Fopensquad",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/ai/github-app",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/mcp",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/actions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/codespaces",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/issues",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/code-review",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/code-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/secret-protection",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/why-github",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://docs.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/changelog",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/marketplace",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/team",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise/startups",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/nonprofits",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/app-modernization",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devsecops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/ci-cd",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/healthcare",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/financial-services",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/manufacturing",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/government",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=ai",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=software-development",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/customer-stories",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/events",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/whitepapers",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/executive-insights",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://skills.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://support.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/orgs/community/discussions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trust-center",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/partners",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/sponsors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://securitylab.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://maintainers.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/accelerator",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://stars.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://archiveprogram.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/topics",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trending",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/collections",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot/copilot-business",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/premium-support",
+    "external": false
+  },
+  {
+    "text": "Pricing",
+    "href": "https://github.com/pricing",
+    "external": false
+  },
+  {
+    "text": "Search syntax tips",
+    "href": "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+    "external": true
+  },
+  {
+    "text": "Sign up",
+    "href": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=renatoasse%2Fopensquad",
+    "external": false
+  },
+  {
+    "text": "Reload",
+    "href": "https://github.com/renatoasse/opensquad",
+    "external": false
+  },
+  {
+    "text": "renatoasse",
+    "href": "https://github.com/renatoasse",
+    "external": false
+  },
+  {
+    "text": "Notifications",
+    "href": "https://github.com/login?return_to=%2Frenatoasse%2Fopensquad",
+    "external": false
+  },
+  {
+    "text": "Issues 5",
+    "href": "https://github.com/renatoasse/opensquad/issues",
+    "external": false
+  },
+  {
+    "text": "Pull requests 2",
+    "href": "https://github.com/renatoasse/opensquad/pulls",
+    "external": false
+  },
+  {
+    "text": "Actions",
+    "href": "https://github.com/renatoasse/opensquad/actions",
+    "external": false
+  },
+  {
+    "text": "Projects",
+    "href": "https://github.com/renatoasse/opensquad/projects",
+    "external": false
+  },
+  {
+    "text": "Security and quality",
+    "href": "https://github.com/renatoasse/opensquad/security",
+    "external": false
+  },
+  {
+    "text": "Insights",
+    "href": "https://github.com/renatoasse/opensquad/pulse",
+    "external": false
+  },
+  {
+    "text": "1 Branch",
+    "href": "https://github.com/renatoasse/opensquad/branches",
+    "external": false
+  },
+  {
+    "text": "10 Tags",
+    "href": "https://github.com/renatoasse/opensquad/tags",
+    "external": false
+  },
+  {
+    "text": "renatoasse",
+    "href": "https://github.com/renatoasse/opensquad/commits?author=renatoasse",
+    "external": false
+  },
+  {
+    "text": "claude",
+    "href": "https://github.com/renatoasse/opensquad/commits?author=claude",
+    "external": false
+  },
+  {
+    "text": "feat: add Gemini CLI, Qwen Code, and Trae IDE support",
+    "href": "https://github.com/renatoasse/opensquad/commit/454d73a61f7ea141b7f22ce0ea37fd101025f726",
+    "external": false
+  },
+  {
+    "text": "159 Commits",
+    "href": "https://github.com/renatoasse/opensquad/commits/master/",
+    "external": false
+  },
+  {
+    "text": ".claude",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/.claude",
+    "external": false
+  },
+  {
+    "text": "fix(prompts): prevent squad name collisions and fix template preview …",
+    "href": "https://github.com/renatoasse/opensquad/commit/1432c8d1fa79209912e98ec2f5588fed760431d2",
+    "external": false
+  },
+  {
+    "text": ".github/workflows",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/.github/workflows",
+    "external": false
+  },
+  {
+    "text": "feat: add ESLint and GitHub Actions CI",
+    "href": "https://github.com/renatoasse/opensquad/commit/211ca75fef9c8e9c6d119588715b13d835f7c38c",
+    "external": false
+  },
+  {
+    "text": "_opensquad",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/_opensquad",
+    "external": false
+  },
+  {
+    "text": "fix(prompts): reduce investigation depth from 5-10 to max 3 posts",
+    "href": "https://github.com/renatoasse/opensquad/commit/511aa7be8b027f1de33f935689034df500d7aec2",
+    "external": false
+  },
+  {
+    "text": "bin",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/bin",
+    "external": false
+  },
+  {
+    "text": "feat: add runs command for execution history",
+    "href": "https://github.com/renatoasse/opensquad/commit/c24f259098ad5eaf8dacd0bd05b97678a32d25d3",
+    "external": false
+  },
+  {
+    "text": "dashboard",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/dashboard",
+    "external": false
+  },
+  {
+    "text": "docs",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/docs",
+    "external": false
+  },
+  {
+    "text": "docs: add changes-2 implementation plan (5 tasks)",
+    "href": "https://github.com/renatoasse/opensquad/commit/8be326c2079326ac0792c83f21377414a759954b",
+    "external": false
+  },
+  {
+    "text": "skills",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/skills",
+    "external": false
+  },
+  {
+    "text": "feat: add resend email skill, update README and ignore patterns",
+    "href": "https://github.com/renatoasse/opensquad/commit/7c6c370a8d36b2212c03e6d7a122bffbf1b610b0",
+    "external": false
+  },
+  {
+    "text": "squads",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/squads",
+    "external": false
+  },
+  {
+    "text": "feat(squads): add gender field to all sim squad agents",
+    "href": "https://github.com/renatoasse/opensquad/commit/e43c6e439ca6a21f511bfa8520b1eb6e7a7a51f4",
+    "external": false
+  },
+  {
+    "text": "src",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/src",
+    "external": false
+  },
+  {
+    "text": "temp/squads",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/temp/squads",
+    "external": false
+  },
+  {
+    "text": "Initial commit",
+    "href": "https://github.com/renatoasse/opensquad/commit/4acfbb6f9d1d1ba626ef0edc3ddb047147d959b7",
+    "external": false
+  },
+  {
+    "text": "templates",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/templates",
+    "external": false
+  },
+  {
+    "text": "test-results",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/test-results",
+    "external": false
+  },
+  {
+    "text": "feat(assets): rename avatar sprites to Male1-4/Female1-6, remove NPCE5",
+    "href": "https://github.com/renatoasse/opensquad/commit/f209f074a978e032538b462f5ffbb24161322066",
+    "external": false
+  },
+  {
+    "text": "tests",
+    "href": "https://github.com/renatoasse/opensquad/tree/master/tests",
+    "external": false
+  },
+  {
+    "text": ".env.example",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/.env.example",
+    "external": false
+  },
+  {
+    "text": ".gitignore",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/.gitignore",
+    "external": false
+  },
+  {
+    "text": ".mcp.json",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/.mcp.json",
+    "external": false
+  },
+  {
+    "text": ".npmignore",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/.npmignore",
+    "external": false
+  },
+  {
+    "text": "CHANGELOG.md",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/CHANGELOG.md",
+    "external": false
+  },
+  {
+    "text": "CLAUDE.md",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/CLAUDE.md",
+    "external": false
+  },
+  {
+    "text": "CONTRIBUTING.md",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/CONTRIBUTING.md",
+    "external": false
+  },
+  {
+    "text": "README.md",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/README.md",
+    "external": false
+  },
+  {
+    "text": "SECURITY.md",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/SECURITY.md",
+    "external": false
+  },
+  {
+    "text": "eslint.config.js",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/eslint.config.js",
+    "external": false
+  },
+  {
+    "text": "package-lock.json",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/package-lock.json",
+    "external": false
+  },
+  {
+    "text": "0.1.11",
+    "href": "https://github.com/renatoasse/opensquad/commit/f8ffe67202ad63f738ad1b912ef6420a08e5418e",
+    "external": false
+  },
+  {
+    "text": "package.json",
+    "href": "https://github.com/renatoasse/opensquad/blob/master/package.json",
+    "external": false
+  },
+  {
+    "text": "README",
+    "href": "https://github.com/renatoasse/opensquad#",
+    "external": false
+  },
+  {
+    "text": "Permalink: opensquad",
+    "href": "https://github.com/renatoasse/opensquad#opensquad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Veja em ação",
+    "href": "https://github.com/renatoasse/opensquad#veja-em-a%C3%A7%C3%A3o",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://www.youtube.com/watch?v=CL1ppI4qHeU",
+    "external": true
+  },
+  {
+    "text": "Permalink: O que é um Squad?",
+    "href": "https://github.com/renatoasse/opensquad#o-que-%C3%A9-um-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Para quem?",
+    "href": "https://github.com/renatoasse/opensquad#para-quem",
+    "external": false
+  },
+  {
+    "text": "Permalink: O que dá pra fazer?",
+    "href": "https://github.com/renatoasse/opensquad#o-que-d%C3%A1-pra-fazer",
+    "external": false
+  },
+  {
+    "text": "Permalink: Instalação",
+    "href": "https://github.com/renatoasse/opensquad#instala%C3%A7%C3%A3o",
+    "external": false
+  },
+  {
+    "text": "Permalink: IDEs Suportadas",
+    "href": "https://github.com/renatoasse/opensquad#ides-suportadas",
+    "external": false
+  },
+  {
+    "text": "Permalink: Escritório Virtual",
+    "href": "https://github.com/renatoasse/opensquad#escrit%C3%B3rio-virtual",
+    "external": false
+  },
+  {
+    "text": "Permalink: Criando seu Squad",
+    "href": "https://github.com/renatoasse/opensquad#criando-seu-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Executando um Squad",
+    "href": "https://github.com/renatoasse/opensquad#executando-um-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Exemplos",
+    "href": "https://github.com/renatoasse/opensquad#exemplos",
+    "external": false
+  },
+  {
+    "text": "Permalink: Comandos",
+    "href": "https://github.com/renatoasse/opensquad#comandos",
+    "external": false
+  },
+  {
+    "text": "Permalink: Custo de Tokens",
+    "href": "https://github.com/renatoasse/opensquad#custo-de-tokens",
+    "external": false
+  },
+  {
+    "text": "Permalink: Sessões de Navegador e Privacidade",
+    "href": "https://github.com/renatoasse/opensquad#sess%C3%B5es-de-navegador-e-privacidade",
+    "external": false
+  },
+  {
+    "text": "Permalink: Sobre",
+    "href": "https://github.com/renatoasse/opensquad#sobre",
+    "external": false
+  },
+  {
+    "text": "Comunidade Sem Codar",
+    "href": "https://semcodar.com.br/",
+    "external": true
+  },
+  {
+    "text": "Permalink: Licença",
+    "href": "https://github.com/renatoasse/opensquad#licen%C3%A7a",
+    "external": false
+  },
+  {
+    "text": "Permalink: opensquad (English)",
+    "href": "https://github.com/renatoasse/opensquad#opensquad-english",
+    "external": false
+  },
+  {
+    "text": "Permalink: See it in action",
+    "href": "https://github.com/renatoasse/opensquad#see-it-in-action",
+    "external": false
+  },
+  {
+    "text": "Permalink: What is a Squad?",
+    "href": "https://github.com/renatoasse/opensquad#what-is-a-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Installation",
+    "href": "https://github.com/renatoasse/opensquad#installation",
+    "external": false
+  },
+  {
+    "text": "Permalink: Supported IDEs",
+    "href": "https://github.com/renatoasse/opensquad#supported-ides",
+    "external": false
+  },
+  {
+    "text": "Permalink: Virtual Office",
+    "href": "https://github.com/renatoasse/opensquad#virtual-office",
+    "external": false
+  },
+  {
+    "text": "Permalink: Creating your Squad",
+    "href": "https://github.com/renatoasse/opensquad#creating-your-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Running a Squad",
+    "href": "https://github.com/renatoasse/opensquad#running-a-squad",
+    "external": false
+  },
+  {
+    "text": "Permalink: Examples",
+    "href": "https://github.com/renatoasse/opensquad#examples",
+    "external": false
+  },
+  {
+    "text": "Permalink: Commands",
+    "href": "https://github.com/renatoasse/opensquad#commands",
+    "external": false
+  },
+  {
+    "text": "Permalink: Token Cost",
+    "href": "https://github.com/renatoasse/opensquad#token-cost",
+    "external": false
+  },
+  {
+    "text": "Permalink: Browser Sessions & Privacy",
+    "href": "https://github.com/renatoasse/opensquad#browser-sessions--privacy",
+    "external": false
+  },
+  {
+    "text": "Permalink: About",
+    "href": "https://github.com/renatoasse/opensquad#about",
+    "external": false
+  },
+  {
+    "text": "Permalink: License",
+    "href": "https://github.com/renatoasse/opensquad#license",
+    "external": false
+  },
+  {
+    "text": "Readme",
+    "href": "https://github.com/renatoasse/opensquad#readme-ov-file",
+    "external": false
+  },
+  {
+    "text": "Contributing",
+    "href": "https://github.com/renatoasse/opensquad#contributing-ov-file",
+    "external": false
+  },
+  {
+    "text": "Security policy",
+    "href": "https://github.com/renatoasse/opensquad#security-ov-file",
+    "external": false
+  },
+  {
+    "text": "Activity",
+    "href": "https://github.com/renatoasse/opensquad/activity",
+    "external": false
+  },
+  {
+    "text": "1.9k stars",
+    "href": "https://github.com/renatoasse/opensquad/stargazers",
+    "external": false
+  },
+  {
+    "text": "45 watching",
+    "href": "https://github.com/renatoasse/opensquad/watchers",
+    "external": false
+  },
+  {
+    "text": "491 forks",
+    "href": "https://github.com/renatoasse/opensquad/forks",
+    "external": false
+  },
+  {
+    "text": "Report repository",
+    "href": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Frenatoasse%2Fopensquad&report=renatoasse+%28user%29",
+    "external": false
+  },
+  {
+    "text": "Releases",
+    "href": "https://github.com/renatoasse/opensquad/releases",
+    "external": false
+  },
+  {
+    "text": "Packages",
+    "href": "https://github.com/users/renatoasse/packages?repo_name=opensquad",
+    "external": false
+  },
+  {
+    "text": "Contributors 2",
+    "href": "https://github.com/renatoasse/opensquad/graphs/contributors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/claude",
+    "external": false
+  },
+  {
+    "text": "JavaScript 36.8%",
+    "href": "https://github.com/renatoasse/opensquad/search?l=javascript",
+    "external": false
+  },
+  {
+    "text": "HTML 27.6%",
+    "href": "https://github.com/renatoasse/opensquad/search?l=html",
+    "external": false
+  },
+  {
+    "text": "TypeScript 18.0%",
+    "href": "https://github.com/renatoasse/opensquad/search?l=typescript",
+    "external": false
+  },
+  {
+    "text": "Python 17.4%",
+    "href": "https://github.com/renatoasse/opensquad/search?l=python",
+    "external": false
+  },
+  {
+    "text": "CSS 0.2%",
+    "href": "https://github.com/renatoasse/opensquad/search?l=css",
+    "external": false
+  },
+  {
+    "text": "Terms",
+    "href": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "external": true
+  },
+  {
+    "text": "Privacy",
+    "href": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "external": true
+  },
+  {
+    "text": "Security",
+    "href": "https://github.com/security",
+    "external": false
+  },
+  {
+    "text": "Status",
+    "href": "https://www.githubstatus.com/",
+    "external": true
+  },
+  {
+    "text": "Community",
+    "href": "https://github.community/",
+    "external": true
+  },
+  {
+    "text": "Contact",
+    "href": "https://support.github.com/?tags=dotcom-footer",
+    "external": true
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:08:06.691Z",
+  "requested_url": "https://apextraderfunding.com/how-it-works/",
+  "final_url": "https://apextraderfunding.com/how-it-works/",
+  "status_code": 403,
+  "title": "Attention Required! | Cloudflare",
+  "description": "",
+  "language": "en-US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 1,
+    "console_entries": 1,
+    "network_entries": 9,
+    "text_characters": 698
+  },
+  "content_sha256": "36b0c2ec227fc1213459902abf95bf754ebab894a5d27971cdbc7958d5438a2c",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

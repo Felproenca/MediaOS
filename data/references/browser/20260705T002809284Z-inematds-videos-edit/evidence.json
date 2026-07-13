@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T00:28:09.284Z",
+  "requested_url": "https://github.com/inematds/videos-edit",
+  "final_url": "https://github.com/inematds/videos-edit",
+  "status_code": 200,
+  "title": "GitHub - inematds/videos-edit: Curso Forja Reel — meta-skill que gera seu editor de reels (curso navegavel + .skill) · GitHub",
+  "description": "Curso Forja Reel — meta-skill que gera seu editor de reels (curso navegavel + .skill) - inematds/videos-edit",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 118,
+    "console_entries": 0,
+    "network_entries": 161,
+    "text_characters": 2738
+  },
+  "content_sha256": "38db08a1206f1471748aa4fc544daa56492afb428c3478606634d658138c1a97",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

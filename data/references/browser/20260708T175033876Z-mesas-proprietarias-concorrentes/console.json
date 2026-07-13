@@ -1,0 +1,29 @@
+[
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 403 ()",
+    "location": {
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-2078788108%3A1783533392213483&hl=pt-BR&passive=true&service=youtube&uilel=3&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AcDsRvzocOsPZkmydyFKcCFusyY4QFUvDp4wtH6dUXn0XmauV8rvmYFFtDt8MHiZvSeBVds0RYINBw",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "info",
+    "text": "LegacyDataMixin will be applied to all legacy elements.\nSet `_legacyUndefinedCheck: true` on element class to enable.",
+    "location": {
+      "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LHv8RawP2Ps.es5.O/am=AAAAAAgACACJAQ/d=1/br=1/rs=AGKMywF5gpGofpe-uPVuRuXMT-7wPwvRSQ/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+      "lineNumber": 9947,
+      "columnNumber": 8
+    }
+  },
+  {
+    "type": "error",
+    "text": "Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+    "location": {
+      "url": "about:blank",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  }
+]

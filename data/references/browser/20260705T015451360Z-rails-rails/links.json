@@ -1,0 +1,1237 @@
+[
+  {
+    "text": "Skip to content",
+    "href": "https://github.com/rails/rails#start-of-content",
+    "external": false
+  },
+  {
+    "text": "Homepage",
+    "href": "https://github.com/",
+    "external": false
+  },
+  {
+    "text": "Sign in",
+    "href": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Frails%2Frails",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/ai/github-app",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/mcp",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/actions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/codespaces",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/issues",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/code-review",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/code-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/secret-protection",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/why-github",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://docs.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/changelog",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/marketplace",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/team",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise/startups",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/nonprofits",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/app-modernization",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devsecops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/ci-cd",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/healthcare",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/financial-services",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/manufacturing",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/government",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=ai",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=software-development",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/customer-stories",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/events",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/whitepapers",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/executive-insights",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://skills.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://support.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/orgs/community/discussions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trust-center",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/partners",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/sponsors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://securitylab.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://maintainers.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/accelerator",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://stars.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://archiveprogram.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/topics",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trending",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/collections",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot/copilot-business",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/premium-support",
+    "external": false
+  },
+  {
+    "text": "Pricing",
+    "href": "https://github.com/pricing",
+    "external": false
+  },
+  {
+    "text": "Search syntax tips",
+    "href": "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+    "external": true
+  },
+  {
+    "text": "Sign up",
+    "href": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=rails%2Frails",
+    "external": false
+  },
+  {
+    "text": "Reload",
+    "href": "https://github.com/rails/rails",
+    "external": false
+  },
+  {
+    "text": "rails",
+    "href": "https://github.com/rails",
+    "external": false
+  },
+  {
+    "text": "Notifications",
+    "href": "https://github.com/login?return_to=%2Frails%2Frails",
+    "external": false
+  },
+  {
+    "text": "Issues 476",
+    "href": "https://github.com/rails/rails/issues",
+    "external": false
+  },
+  {
+    "text": "Pull requests 1k",
+    "href": "https://github.com/rails/rails/pulls",
+    "external": false
+  },
+  {
+    "text": "Discussions",
+    "href": "https://github.com/rails/rails/discussions",
+    "external": false
+  },
+  {
+    "text": "Actions",
+    "href": "https://github.com/rails/rails/actions",
+    "external": false
+  },
+  {
+    "text": "Security and quality 25",
+    "href": "https://github.com/rails/rails/security",
+    "external": false
+  },
+  {
+    "text": "Insights",
+    "href": "https://github.com/rails/rails/pulse",
+    "external": false
+  },
+  {
+    "text": "78 Branches",
+    "href": "https://github.com/rails/rails/branches",
+    "external": false
+  },
+  {
+    "text": "549 Tags",
+    "href": "https://github.com/rails/rails/tags",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/skipkayhil",
+    "external": false
+  },
+  {
+    "text": "skipkayhil",
+    "href": "https://github.com/rails/rails/commits?author=skipkayhil",
+    "external": false
+  },
+  {
+    "text": "Merge pull request",
+    "href": "https://github.com/rails/rails/commit/ed0f92c5e7791198cdb2b72b71b2a9e852ef79c9",
+    "external": false
+  },
+  {
+    "text": "#57990",
+    "href": "https://github.com/rails/rails/pull/57990",
+    "external": false
+  },
+  {
+    "text": "98,665 Commits",
+    "href": "https://github.com/rails/rails/commits/main/",
+    "external": false
+  },
+  {
+    "text": ".devcontainer",
+    "href": "https://github.com/rails/rails/tree/main/.devcontainer",
+    "external": false
+  },
+  {
+    "text": "Add devcontainer lock",
+    "href": "https://github.com/rails/rails/commit/c0eeb1fafbb3beb374c1bc17e75a8352e56abbb0",
+    "external": false
+  },
+  {
+    "text": ".github",
+    "href": "https://github.com/rails/rails/tree/main/.github",
+    "external": false
+  },
+  {
+    "text": "Use latest ruby for GHA integration tests",
+    "href": "https://github.com/rails/rails/commit/220ca6992adb90fd5eeaf3f47b7e8cfddf18ff05",
+    "external": false
+  },
+  {
+    "text": "actioncable",
+    "href": "https://github.com/rails/rails/tree/main/actioncable",
+    "external": false
+  },
+  {
+    "text": "Treat a Symbol stream name as a literal stream in channel test assert…",
+    "href": "https://github.com/rails/rails/commit/7fa18735f3f2e6f7e8d0065494f004036bb8ed95",
+    "external": false
+  },
+  {
+    "text": "actionmailbox",
+    "href": "https://github.com/rails/rails/tree/main/actionmailbox",
+    "external": false
+  },
+  {
+    "text": "Improve usage of Ractor.shareable_lambda",
+    "href": "https://github.com/rails/rails/commit/fb591f7303e9d93f9a78153e1e1daf8ed4317915",
+    "external": false
+  },
+  {
+    "text": "actionmailer",
+    "href": "https://github.com/rails/rails/tree/main/actionmailer",
+    "external": false
+  },
+  {
+    "text": "Deprecate Mime::SET, Mime::LOOKUP and Mime::EXTENSION_LOOKUP",
+    "href": "https://github.com/rails/rails/commit/f6c709e7475983ea9817aa86abfb71646ed81353",
+    "external": false
+  },
+  {
+    "text": "actionpack",
+    "href": "https://github.com/rails/rails/tree/main/actionpack",
+    "external": false
+  },
+  {
+    "text": "Match HTTP auth scheme case-insensitively for Token and Bearer",
+    "href": "https://github.com/rails/rails/commit/fdb35f032b6075dd5c92a233cc7d1181b2d714c2",
+    "external": false
+  },
+  {
+    "text": "actiontext",
+    "href": "https://github.com/rails/rails/tree/main/actiontext",
+    "external": false
+  },
+  {
+    "text": "Fix incorrect RDoc examples across frameworks [ci skip]",
+    "href": "https://github.com/rails/rails/commit/a11c8e569b22c3c52a4e93d765c64beb855042cd",
+    "external": false
+  },
+  {
+    "text": "actionview",
+    "href": "https://github.com/rails/rails/tree/main/actionview",
+    "external": false
+  },
+  {
+    "text": "Fix color_field emitting invalid color values for strings containing …",
+    "href": "https://github.com/rails/rails/commit/beb7ef7cb5ed4633666ae0e4d4714d58e7237e9e",
+    "external": false
+  },
+  {
+    "text": "activejob",
+    "href": "https://github.com/rails/rails/tree/main/activejob",
+    "external": false
+  },
+  {
+    "text": "Merge pull request",
+    "href": "https://github.com/rails/rails/commit/58495d3324683401109c5a07f4d10ab74ce3a26c",
+    "external": false
+  },
+  {
+    "text": "#57817",
+    "href": "https://github.com/rails/rails/pull/57817",
+    "external": false
+  },
+  {
+    "text": "activemodel",
+    "href": "https://github.com/rails/rails/tree/main/activemodel",
+    "external": false
+  },
+  {
+    "text": "Make Normalization.normalizes ractor safe",
+    "href": "https://github.com/rails/rails/commit/f02544d1a8bcd4f374c7c868d89175b43e3b908e",
+    "external": false
+  },
+  {
+    "text": "activerecord",
+    "href": "https://github.com/rails/rails/tree/main/activerecord",
+    "external": false
+  },
+  {
+    "text": "Merge pull request",
+    "href": "https://github.com/rails/rails/commit/05315c2abb1cf33a70773f0fe0888f962a551b3d",
+    "external": false
+  },
+  {
+    "text": "#57991",
+    "href": "https://github.com/rails/rails/pull/57991",
+    "external": false
+  },
+  {
+    "text": "activestorage",
+    "href": "https://github.com/rails/rails/tree/main/activestorage",
+    "external": false
+  },
+  {
+    "text": "activesupport",
+    "href": "https://github.com/rails/rails/tree/main/activesupport",
+    "external": false
+  },
+  {
+    "text": "Merge pull request",
+    "href": "https://github.com/rails/rails/commit/30d7d279fb4d7176b3a9cf0db916fdbb8a96e6f4",
+    "external": false
+  },
+  {
+    "text": "#57993",
+    "href": "https://github.com/rails/rails/pull/57993",
+    "external": false
+  },
+  {
+    "text": "bin",
+    "href": "https://github.com/rails/rails/tree/main/bin",
+    "external": false
+  },
+  {
+    "text": "Rails::TestUnit::Reporter print usable rerun command",
+    "href": "https://github.com/rails/rails/commit/81a6ff835a1964bc753200615adfad9e86a7a6b3",
+    "external": false
+  },
+  {
+    "text": "guides",
+    "href": "https://github.com/rails/rails/tree/main/guides",
+    "external": false
+  },
+  {
+    "text": "Merge pull request",
+    "href": "https://github.com/rails/rails/commit/97070e6a83f61bd21434de8217af9701fe3bceab",
+    "external": false
+  },
+  {
+    "text": "#57985",
+    "href": "https://github.com/rails/rails/pull/57985",
+    "external": false
+  },
+  {
+    "text": "railties",
+    "href": "https://github.com/rails/rails/tree/main/railties",
+    "external": false
+  },
+  {
+    "text": "Fix typographical errors from CHANGELOG files[ci skip]",
+    "href": "https://github.com/rails/rails/commit/754190b5034453c9d9cdb89c278517362cd9c6f3",
+    "external": false
+  },
+  {
+    "text": "tasks",
+    "href": "https://github.com/rails/rails/tree/main/tasks",
+    "external": false
+  },
+  {
+    "text": "Extract logic to release Rails into a separate tool",
+    "href": "https://github.com/rails/rails/commit/3be497ea3ce237fe727a6929478c1ccfadc7dc9f",
+    "external": false
+  },
+  {
+    "text": "tools",
+    "href": "https://github.com/rails/rails/tree/main/tools",
+    "external": false
+  },
+  {
+    "text": "Make the Action View template handler registry Ractor-shareable",
+    "href": "https://github.com/rails/rails/commit/cd416503e86239f2365d0973f045caca8ac2a764",
+    "external": false
+  },
+  {
+    "text": ".git-blame-ignore-revs",
+    "href": "https://github.com/rails/rails/blob/main/.git-blame-ignore-revs",
+    "external": false
+  },
+  {
+    "text": "Introduce a ignore-rev file for better blaming experience",
+    "href": "https://github.com/rails/rails/commit/5fb4091102005ee3d61e7058cc8610ef147056d8",
+    "external": false
+  },
+  {
+    "text": ".gitattributes",
+    "href": "https://github.com/rails/rails/blob/main/.gitattributes",
+    "external": false
+  },
+  {
+    "text": "adds .gitattributes to enable Ruby-awareness",
+    "href": "https://github.com/rails/rails/commit/23561ce655853b885f2bd8cc65bdefd4291595ab",
+    "external": false
+  },
+  {
+    "text": ".gitignore",
+    "href": "https://github.com/rails/rails/blob/main/.gitignore",
+    "external": false
+  },
+  {
+    "text": "Revert \"Allow compose override for devcontainer\"",
+    "href": "https://github.com/rails/rails/commit/700c6d29c5d522577cd47a289a44f7b9da5da22e",
+    "external": false
+  },
+  {
+    "text": ".mdlrc",
+    "href": "https://github.com/rails/rails/blob/main/.mdlrc",
+    "external": false
+  },
+  {
+    "text": "Introduce markdownlint for guides",
+    "href": "https://github.com/rails/rails/commit/c3f2b545f86748c0e792ef0de3211f9d948b92a6",
+    "external": false
+  },
+  {
+    "text": ".mdlrc.rb",
+    "href": "https://github.com/rails/rails/blob/main/.mdlrc.rb",
+    "external": false
+  },
+  {
+    "text": "[RF-DOCS] Rails Plugin (",
+    "href": "https://github.com/rails/rails/commit/430cff888c248eb45258c74953226edd3b4bae50",
+    "external": false
+  },
+  {
+    "text": "#55203",
+    "href": "https://github.com/rails/rails/pull/55203",
+    "external": false
+  },
+  {
+    "text": ".rubocop.yml",
+    "href": "https://github.com/rails/rails/blob/main/.rubocop.yml",
+    "external": false
+  },
+  {
+    "text": "Enable Style/MutableConstant cop with literals style",
+    "href": "https://github.com/rails/rails/commit/5700c17cb71aff5325f42ea1af32a019b6509cc7",
+    "external": false
+  },
+  {
+    "text": ".yardopts",
+    "href": "https://github.com/rails/rails/blob/main/.yardopts",
+    "external": false
+  },
+  {
+    "text": "Updating .yardopts to document .rb files in [GEM]/app",
+    "href": "https://github.com/rails/rails/commit/e555388e1603f9915051b873b18bf60642bc3e85",
+    "external": false
+  },
+  {
+    "text": ".yarnrc",
+    "href": "https://github.com/rails/rails/blob/main/.yarnrc",
+    "external": false
+  },
+  {
+    "text": "Make Webpacker the default JavaScript compiler for Rails 6 (",
+    "href": "https://github.com/rails/rails/commit/4838c1716a0340137d858fab49bf460e23be5a4b",
+    "external": false
+  },
+  {
+    "text": "#33079",
+    "href": "https://github.com/rails/rails/pull/33079",
+    "external": false
+  },
+  {
+    "text": "AGENTS.md",
+    "href": "https://github.com/rails/rails/blob/main/AGENTS.md",
+    "external": false
+  },
+  {
+    "text": "Correct test runner examples",
+    "href": "https://github.com/rails/rails/commit/4dbd366dda360b2fb878b9d1f46752799531bf8c",
+    "external": false
+  },
+  {
+    "text": "Brewfile",
+    "href": "https://github.com/rails/rails/blob/main/Brewfile",
+    "external": false
+  },
+  {
+    "text": "chore: update Brewfile per renaming postgresql Formula",
+    "href": "https://github.com/rails/rails/commit/27cb8c618ca3a96a2817e412bfe48dc29a6acfa3",
+    "external": false
+  },
+  {
+    "text": "CODE_OF_CONDUCT.md",
+    "href": "https://github.com/rails/rails/blob/main/CODE_OF_CONDUCT.md",
+    "external": false
+  },
+  {
+    "text": "Trim trailing whitespace from *.md files",
+    "href": "https://github.com/rails/rails/commit/aa81f67a9eca1fc0d7f26bfe1a181dbed4d82ce1",
+    "external": false
+  },
+  {
+    "text": "CONTRIBUTING.md",
+    "href": "https://github.com/rails/rails/blob/main/CONTRIBUTING.md",
+    "external": false
+  },
+  {
+    "text": "Fix typos in README, CONTRIBUTING, RELEASING_RAILS, and component docs",
+    "href": "https://github.com/rails/rails/commit/2705bda107c6b637ebdebc7417eaa40985c3d0d5",
+    "external": false
+  },
+  {
+    "text": "Gemfile",
+    "href": "https://github.com/rails/rails/blob/main/Gemfile",
+    "external": false
+  },
+  {
+    "text": "Update Active Storage for ImageProcessing 2.0",
+    "href": "https://github.com/rails/rails/commit/244549b36b7b5814a387b4449d447429ff833235",
+    "external": false
+  },
+  {
+    "text": "Gemfile.lock",
+    "href": "https://github.com/rails/rails/blob/main/Gemfile.lock",
+    "external": false
+  },
+  {
+    "text": "Bump json to 2.20.0 and pass allow_comments: true",
+    "href": "https://github.com/rails/rails/commit/9e61b1baa6ffbacacffcea7c9cb33217cb327a73",
+    "external": false
+  },
+  {
+    "text": "MIT-LICENSE",
+    "href": "https://github.com/rails/rails/blob/main/MIT-LICENSE",
+    "external": false
+  },
+  {
+    "text": "Remove Copyright years (",
+    "href": "https://github.com/rails/rails/commit/d2af670dba8e4c2e8e79cf8b3b8a9e5cc3ccb4f0",
+    "external": false
+  },
+  {
+    "text": "#47467",
+    "href": "https://github.com/rails/rails/pull/47467",
+    "external": false
+  },
+  {
+    "text": "RAILS_VERSION",
+    "href": "https://github.com/rails/rails/blob/main/RAILS_VERSION",
+    "external": false
+  },
+  {
+    "text": "Start Rails 8.2 development",
+    "href": "https://github.com/rails/rails/commit/4cf3b7bb80e7e0f0ecdd09baa6bd395b6f2004ed",
+    "external": false
+  },
+  {
+    "text": "README.md",
+    "href": "https://github.com/rails/rails/blob/main/README.md",
+    "external": false
+  },
+  {
+    "text": "docs: correct \"web-application\" to \"web application\" (",
+    "href": "https://github.com/rails/rails/commit/6a82578716ba6a57eb051aa315325dc6ee1c8c3a",
+    "external": false
+  },
+  {
+    "text": "#56091",
+    "href": "https://github.com/rails/rails/pull/56091",
+    "external": false
+  },
+  {
+    "text": "RELEASING_RAILS.md",
+    "href": "https://github.com/rails/rails/blob/main/RELEASING_RAILS.md",
+    "external": false
+  },
+  {
+    "text": "Rakefile",
+    "href": "https://github.com/rails/rails/blob/main/Rakefile",
+    "external": false
+  },
+  {
+    "text": "Remove isolated test tasks",
+    "href": "https://github.com/rails/rails/commit/b9d947ad301f04c1b0da268b8eaab76fc7048bc9",
+    "external": false
+  },
+  {
+    "text": "eslint.config.mjs",
+    "href": "https://github.com/rails/rails/blob/main/eslint.config.mjs",
+    "external": false
+  },
+  {
+    "text": "chore(deps-dev): update eslint from 8.57.1 to 9.24.0 with Flat Config",
+    "href": "https://github.com/rails/rails/commit/00dc4bf1f1413f34197f3c2be55a8fb8f3bf47af",
+    "external": false
+  },
+  {
+    "text": "package.json",
+    "href": "https://github.com/rails/rails/blob/main/package.json",
+    "external": false
+  },
+  {
+    "text": "chore: remove webpack from yarn dependencies in Rails dev",
+    "href": "https://github.com/rails/rails/commit/a5ae420c3434eac8ea9dbe6909b030daafb38dd6",
+    "external": false
+  },
+  {
+    "text": "rails.gemspec",
+    "href": "https://github.com/rails/rails/blob/main/rails.gemspec",
+    "external": false
+  },
+  {
+    "text": "Require Ruby 3.3.1",
+    "href": "https://github.com/rails/rails/commit/a9ed63772921decd8484df7dbc435451352d8a99",
+    "external": false
+  },
+  {
+    "text": "yarn.lock",
+    "href": "https://github.com/rails/rails/blob/main/yarn.lock",
+    "external": false
+  },
+  {
+    "text": "Run Action Cable JS tests with Web Test Runner",
+    "href": "https://github.com/rails/rails/commit/7a7b373737863d850ee337ab0c0ba454eb0961d8",
+    "external": false
+  },
+  {
+    "text": "README",
+    "href": "https://github.com/rails/rails#",
+    "external": false
+  },
+  {
+    "text": "Permalink: Welcome to Rails",
+    "href": "https://github.com/rails/rails#welcome-to-rails",
+    "external": false
+  },
+  {
+    "text": "Permalink: What's Rails?",
+    "href": "https://github.com/rails/rails#whats-rails",
+    "external": false
+  },
+  {
+    "text": "Model-View-Controller (MVC)",
+    "href": "https://en.wikipedia.org/wiki/Model-view-controller",
+    "external": true
+  },
+  {
+    "text": "Permalink: Model layer",
+    "href": "https://github.com/rails/rails#model-layer",
+    "external": false
+  },
+  {
+    "text": "Active Record",
+    "href": "https://github.com/rails/rails/blob/main/activerecord/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Active Model",
+    "href": "https://github.com/rails/rails/blob/main/activemodel/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Permalink: View layer",
+    "href": "https://github.com/rails/rails#view-layer",
+    "external": false
+  },
+  {
+    "text": "Action View",
+    "href": "https://github.com/rails/rails/blob/main/actionview/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Permalink: Controller layer",
+    "href": "https://github.com/rails/rails#controller-layer",
+    "external": false
+  },
+  {
+    "text": "Action Pack",
+    "href": "https://github.com/rails/rails/blob/main/actionpack/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Permalink: Frameworks and libraries",
+    "href": "https://github.com/rails/rails#frameworks-and-libraries",
+    "external": false
+  },
+  {
+    "text": "Action Mailer",
+    "href": "https://github.com/rails/rails/blob/main/actionmailer/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Action Mailbox",
+    "href": "https://github.com/rails/rails/blob/main/actionmailbox/README.md",
+    "external": false
+  },
+  {
+    "text": "Active Job",
+    "href": "https://github.com/rails/rails/blob/main/activejob/README.md",
+    "external": false
+  },
+  {
+    "text": "Action Cable",
+    "href": "https://github.com/rails/rails/blob/main/actioncable/README.md",
+    "external": false
+  },
+  {
+    "text": "Active Storage",
+    "href": "https://github.com/rails/rails/blob/main/activestorage/README.md",
+    "external": false
+  },
+  {
+    "text": "Action Text",
+    "href": "https://github.com/rails/rails/blob/main/actiontext/README.md",
+    "external": false
+  },
+  {
+    "text": "Active Support",
+    "href": "https://github.com/rails/rails/blob/main/activesupport/README.rdoc",
+    "external": false
+  },
+  {
+    "text": "Permalink: Getting Started",
+    "href": "https://github.com/rails/rails#getting-started",
+    "external": false
+  },
+  {
+    "text": "Getting Started with Rails",
+    "href": "https://guides.rubyonrails.org/getting_started.html",
+    "external": true
+  },
+  {
+    "text": "Ruby on Rails Guides",
+    "href": "https://guides.rubyonrails.org/",
+    "external": true
+  },
+  {
+    "text": "The API Documentation",
+    "href": "https://api.rubyonrails.org/",
+    "external": true
+  },
+  {
+    "text": "Permalink: Contributing",
+    "href": "https://github.com/rails/rails#contributing",
+    "external": false
+  },
+  {
+    "text": "Contributing to Ruby on Rails guide",
+    "href": "https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html",
+    "external": true
+  },
+  {
+    "text": "Join us!",
+    "href": "https://contributors.rubyonrails.org/",
+    "external": true
+  },
+  {
+    "text": "security policy",
+    "href": "https://rubyonrails.org/security",
+    "external": true
+  },
+  {
+    "text": "code of conduct",
+    "href": "https://rubyonrails.org/conduct",
+    "external": true
+  },
+  {
+    "text": "Permalink: License",
+    "href": "https://github.com/rails/rails#license",
+    "external": false
+  },
+  {
+    "text": "MIT License",
+    "href": "https://opensource.org/licenses/MIT",
+    "external": true
+  },
+  {
+    "text": "rubyonrails.org",
+    "href": "https://rubyonrails.org/",
+    "external": true
+  },
+  {
+    "text": "ruby",
+    "href": "https://github.com/topics/ruby",
+    "external": false
+  },
+  {
+    "text": "rails",
+    "href": "https://github.com/topics/rails",
+    "external": false
+  },
+  {
+    "text": "html",
+    "href": "https://github.com/topics/html",
+    "external": false
+  },
+  {
+    "text": "activerecord",
+    "href": "https://github.com/topics/activerecord",
+    "external": false
+  },
+  {
+    "text": "framework",
+    "href": "https://github.com/topics/framework",
+    "external": false
+  },
+  {
+    "text": "mvc",
+    "href": "https://github.com/topics/mvc",
+    "external": false
+  },
+  {
+    "text": "activejob",
+    "href": "https://github.com/topics/activejob",
+    "external": false
+  },
+  {
+    "text": "Readme",
+    "href": "https://github.com/rails/rails#readme-ov-file",
+    "external": false
+  },
+  {
+    "text": "MIT license",
+    "href": "https://github.com/rails/rails#MIT-1-ov-file",
+    "external": false
+  },
+  {
+    "text": "Code of conduct",
+    "href": "https://github.com/rails/rails#coc-ov-file",
+    "external": false
+  },
+  {
+    "text": "Contributing",
+    "href": "https://github.com/rails/rails#contributing-ov-file",
+    "external": false
+  },
+  {
+    "text": "Security policy",
+    "href": "https://github.com/rails/rails#security-ov-file",
+    "external": false
+  },
+  {
+    "text": "Activity",
+    "href": "https://github.com/rails/rails/activity",
+    "external": false
+  },
+  {
+    "text": "Custom properties",
+    "href": "https://github.com/rails/rails/custom-properties",
+    "external": false
+  },
+  {
+    "text": "58.7k stars",
+    "href": "https://github.com/rails/rails/stargazers",
+    "external": false
+  },
+  {
+    "text": "2.3k watching",
+    "href": "https://github.com/rails/rails/watchers",
+    "external": false
+  },
+  {
+    "text": "22.2k forks",
+    "href": "https://github.com/rails/rails/forks",
+    "external": false
+  },
+  {
+    "text": "Report repository",
+    "href": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Frails%2Frails&report=rails+%28user%29",
+    "external": false
+  },
+  {
+    "text": "Releases 165",
+    "href": "https://github.com/rails/rails/releases",
+    "external": false
+  },
+  {
+    "text": "8.1.3 Latest",
+    "href": "https://github.com/rails/rails/releases/tag/v8.1.3",
+    "external": false
+  },
+  {
+    "text": "Packages",
+    "href": "https://github.com/orgs/rails/packages?repo_name=rails",
+    "external": false
+  },
+  {
+    "text": "Used by 2.3m",
+    "href": "https://github.com/rails/rails/network/dependents",
+    "external": false
+  },
+  {
+    "text": "Contributors 5,000+",
+    "href": "https://github.com/rails/rails/graphs/contributors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/rafaelfranca",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/kamipo",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/jeremy",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/tenderlove",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/byroot",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/fxn",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/josevalim",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/eileencodes",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/jonathanhefner",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/carlosantoniodasilva",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/senny",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/kaspth",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/spastorino",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/sgrif",
+    "external": false
+  },
+  {
+    "text": "Ruby 97.2%",
+    "href": "https://github.com/rails/rails/search?l=ruby",
+    "external": false
+  },
+  {
+    "text": "JavaScript 1.3%",
+    "href": "https://github.com/rails/rails/search?l=javascript",
+    "external": false
+  },
+  {
+    "text": "HTML 1.1%",
+    "href": "https://github.com/rails/rails/search?l=html",
+    "external": false
+  },
+  {
+    "text": "SCSS 0.3%",
+    "href": "https://github.com/rails/rails/search?l=scss",
+    "external": false
+  },
+  {
+    "text": "CSS 0.1%",
+    "href": "https://github.com/rails/rails/search?l=css",
+    "external": false
+  },
+  {
+    "text": "Dockerfile 0.0%",
+    "href": "https://github.com/rails/rails/search?l=dockerfile",
+    "external": false
+  },
+  {
+    "text": "Terms",
+    "href": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "external": true
+  },
+  {
+    "text": "Privacy",
+    "href": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "external": true
+  },
+  {
+    "text": "Security",
+    "href": "https://github.com/security",
+    "external": false
+  },
+  {
+    "text": "Status",
+    "href": "https://www.githubstatus.com/",
+    "external": true
+  },
+  {
+    "text": "Community",
+    "href": "https://github.community/",
+    "external": true
+  },
+  {
+    "text": "Contact",
+    "href": "https://support.github.com/?tags=dotcom-footer",
+    "external": true
+  }
+]

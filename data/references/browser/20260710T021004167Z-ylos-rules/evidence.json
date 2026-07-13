@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:10:04.167Z",
+  "requested_url": "https://ylostrading.com/rules/",
+  "final_url": "https://www.ylostrading.com/rules",
+  "status_code": 404,
+  "title": "Ylos Trading — Mesa Proprietária com payout rápido",
+  "description": "Teste por 14 dias e opere futuros (Nasdaq, S&P500) com contas simuladas de US$25k a US$300k. Payout em até 24h, até 20 contas simultâneas.",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 1,
+    "console_entries": 2,
+    "network_entries": 40,
+    "text_characters": 280
+  },
+  "content_sha256": "dfc1348657bd63f942bc23c388792691b404e585f1eef0fa89aebffdee04ae3a",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "H-20260708T181611538Z-e3de7043",
+  "type": "technical",
+  "title": "Organizacao multi-canal: tipo de relacionamento + visao consolidada",
+  "objective": "Felipe quer distinguir canal proprio de canal de cliente (agora com wesley-fortunato) e ter uma visao consolidada dos canais sem depender de Artifact manual. Criei uma solucao provisoria (relationship.md por canal, sem schema, mais um Artifact efemero) - propor a versao duravel.",
+  "from": "claude",
+  "to": "codex",
+  "status": "requested",
+  "created_at": "2026-07-08T18:16:11.538Z",
+  "updated_at": "2026-07-08T18:16:11.538Z",
+  "claimed_at": null,
+  "completed_at": null,
+  "claimed_by": null,
+  "input_files": [
+    "data/channels/felipe/relationship.md",
+    "data/channels/wesley-fortunato/relationship.md",
+    "data/channels/dark-template/relationship.md",
+    "core/schemas/channel.schema.json"
+  ],
+  "output_files": [
+    "core/schemas/channel.schema.json",
+    "apps/cli/src/commands/status.ts"
+  ],
+  "decisions": [
+    "Solucao provisoria: relationship.md em cada data/channels/<slug>/ com type (own|client|template), stakeholder, scope, revenue model e decision authority - nao validado por schema, so convencao.",
+    "channel.schema.json tem additionalProperties:false, entao nao dá para simplesmente adicionar campo sem mudar o schema - por isso ficou fora do meu escopo de hoje."
+  ],
+  "uncertainties": [
+    "Se channel_type deve virar campo em memory.json (mais integrado, precisa migrar os 3 canais existentes) ou se relationship.md como arquivo separado ja resolve e so falta o comando de leitura consolidada.",
+    "Se vale a pena um comando novo (ex.: channels-overview) ou se e melhor estender npm run status para mostrar type/stakeholder por canal."
+  ],
+  "acceptance_criteria": [
+    "Decisao registrada sobre onde channel_type/relationship vive (schema vs convencao); se schema, migrar os 3 canais existentes sem quebrar validate; npm run build/validate/test passam."
+  ],
+  "next_responsible": "felipe",
+  "result": "",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-08T18:16:11.538Z",
+      "actor": "claude",
+      "note": "Felipe quer distinguir canal proprio de canal de cliente (agora com wesley-fortunato) e ter uma visao consolidada dos canais sem depender de Artifact manual. Criei uma solucao provisoria (relationship.md por canal, sem schema, mais um Artifact efemero) - propor a versao duravel."
+    }
+  ]
+}

@@ -1,0 +1,1059 @@
+[
+  {
+    "url": "https://www.youtube.com/results?search_query=mesa+proprietaria+trader+mentoria+ninjatrader",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/web-animations-next-lite.min.vflset/web-animations-next-lite.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/fetch-polyfill.vflset/fetch-polyfill.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/intersection-observer.min.vflset/intersection-observer.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/scheduler.vflset/scheduler.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/www-i18n-constants-pt_BR.vflset/www-i18n-constants.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/spf.vflset/spf.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/jsbin/network.vflset/network.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=YouTube+Sans:wght@300..900&display=swap",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/cssbin/www-onepick.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/_/ytmainappweb/_/ss/k=ytmainappweb.kevlar_base.YaCyMjxx5Bs.L.W.O/am=AAAAAAhACIDNAQ/d=0/br=1/rs=AGKMywEU6DURKXqM2gZ8igfrtRBYT48cdQ",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://i.ytimg.com/generate_204",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LHv8RawP2Ps.es5.O/am=AAAAAAgACACJAQ/d=1/br=1/rs=AGKMywF5gpGofpe-uPVuRuXMT-7wPwvRSQ/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/desktop/63c7ad95/cssbin/www-main-desktop-watch-page-skeleton.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=pt-BR",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://accounts.google.com/InteractiveLogin?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=pt-BR&passive=true&service=youtube&uilel=3&dsh=S-2078788108:1783533392213483",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-2078788108%3A1783533392213483&hl=pt-BR&passive=true&service=youtube&uilel=3&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AcDsRvzocOsPZkmydyFKcCFusyY4QFUvDp4wtH6dUXn0XmauV8rvmYFFtDt8MHiZvSeBVds0RYINBw",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 403,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/id",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/inputtools/images/tia.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/search/audio/failure.mp3",
+    "method": "GET",
+    "resource_type": "media",
+    "status": 206,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/search/audio/no_input.mp3",
+    "method": "GET",
+    "resource_type": "media",
+    "status": 206,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/search/audio/open.mp3",
+    "method": "GET",
+    "resource_type": "media",
+    "status": 206,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/search/audio/success.mp3",
+    "method": "GET",
+    "resource_type": "media",
+    "status": 206,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/js/th/pDz23ndxccczcloXcpDaiy5RDOq9TK6JnzV7vmT_GQI.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/youtubei/v1/guide?prettyPrint=false",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://yt3.ggpht.com/Ko0y-Oo8aUBV20Bdngx_qIuvTZX968XVzdRO24fqKkdsv0KSzrp1vxEN6Kym-EK2G36tQO-DWFM=s68-c-k-c0x00ffffff-no-rj",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://yt3.ggpht.com/AyLLqx0j0jXwvBhDI3_PBBJTnZVlgmCXzgolorU5zkl_VgAJkMWMLZ0ujVMGKj_xc88s3fDG=s176-c-k-c0x00ffffff-no-rj-mo",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://yt3.ggpht.com/AyLLqx0j0jXwvBhDI3_PBBJTnZVlgmCXzgolorU5zkl_VgAJkMWMLZ0ujVMGKj_xc88s3fDG=s68-c-k-c0x00ffffff-no-rj",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://yt3.ggpht.com/iHJnfSAs0wKALD4vUtLyDa2ldD9ggav3izXe2jQqlr6oFwoAUbD1JqBVzuO7mNDZ8MYo_eMi1g=s68-c-k-c0x00ffffff-no-rj",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://i.ytimg.com/vi/DHjVW7agZ2w/hqdefault_6066.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAo5lmim6kheyu1mWeZpfYEPzmdFg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://i.ytimg.com/vi/DHjVW7agZ2w/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCbSlyjarbbmXVwmHJbzeTwT1cIQQ",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://i.ytimg.com/vi/aooLypl3N_Q/hq720.jpg?v=6a4b965f&sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAzDoFOi44_RtgVFW8Lbyk-HLm6Kw",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://i.ytimg.com/vi/tqf1YjqkMqc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDjAUOuCtRtXHC-xg007AuKnzccnA",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://yt3.ggpht.com/Z3SVC1Zr1spcVmYRZEY00rcesIV-sl-D9vc0JV2lIiUQC_crz_o_RVVv0iQS5L0yS6koqez2jQ=s68-c-k-c0x00ffffff-no-rj",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/generate_204?MKnsLw",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/pagead/lvz?evtid=ACd6KtxSpS4thrj77NNHsOdwg3E3rC93iRrfqfv65MLqCLpQQ0lICZosdJJ4V-3NjrTRKr_5eY_0B5zpkt-_xa2SexYfWc4FrQ&req_ts=1783533389&pg=MainAppBootstrap%3AResults&az=1&sigh=AB9vU434IkUsDeM6QxlZtWSFmJZlSx9wPw",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com.br/pagead/lvz?evtid=ACd6KtxSpS4thrj77NNHsOdwg3E3rC93iRrfqfv65MLqCLpQQ0lICZosdJJ4V-3NjrTRKr_5eY_0B5zpkt-_xa2SexYfWc4FrQ&req_ts=1783533389&pg=MainAppBootstrap%3AResults&az=1&sigh=AB9vU434IkUsDeM6QxlZtWSFmJZlSx9wPw",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Roboto:300italic,400italic,500italic,700italic",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Roboto+Mono:400",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/api/jnn/v1/GenerateIT",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://youtube.com/",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 301,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/player/f551602d/player_ias.vflset/pt_BR/base.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/player/f551602d/www-player.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/search/v15/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/x/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/menu/v1/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/yt-logo-updated/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/arrow_up/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/chevron_right/v7/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/chevron_down/v9/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/chevron_up/v9/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/live/v3/12px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/chevron_left/v9/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/adjust/v9/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/mic/v14/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_shorts_brand_24/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/overflow_vertical/v13/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LHv8RawP2Ps.es5.O/am=AAAAAAgACACJAQ/d=1/exm=kevlar_base_module,kevlar_base_sync_mod_chunk,kevlar_main_module/ed=1/br=1/rs=AGKMywF5gpGofpe-uPVuRuXMT-7wPwvRSQ/m=QlbBce,De8mUc",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/playlist/v5/12px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/person_circle/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/home/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/shorts/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/subscriptions/v12/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/history/v1/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/bag/v7/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/audio/v14/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/clapperboard/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_round/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_music/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/youtube_kids_round/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/flag/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/location_pin/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/add_circle/v6/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/add_circle/v6/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/alert_bubble/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/audio/v14/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/bag/v7/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/bell/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/bell/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/clapperboard/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/clock/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/clock/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/copy/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/creator_studio_red_logo/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/download/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/fashion/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/fashion/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/flag/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/gaming/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/gaming/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/gear/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/gear/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/help_circle/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/home/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/lightbulb/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/lightbulb/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/live/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/mic/v14/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/news/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/news/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/offline_no_content/v1/192px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/overflow_horizontal/v6/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/play_square_stack/v1/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/play_square_stack/v1/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/playlist/v5/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/podcast/v6/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/podcast/v6/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/search/v15/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/subscriptions/v12/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/thumb_up/v24/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/thumb_up/v24/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trash_can/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trash_can/v10/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trending/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trending/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/trophy/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/trophy/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_fill/unplugged_logo/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/video/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/video/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/video_camera_add/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/youtube_shorts/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/youtube_shorts/v11/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/arrow_down/v3/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/pause/v9/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/play/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/play/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/share/v12/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/share/v12/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/text_bubble/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/text_bubble/v4/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/thumb_down/v25/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/thumb_down/v25/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/volume_max/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/volume_max/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_fill_experimental/volume_mute/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/i/youtube_outline_experimental/volume_mute/v2/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/youtube/img/icons/web/youtube_outline/waveform/v1/24px.svg",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": null,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.LHv8RawP2Ps.es5.O/am=AAAAAAgACACJAQ/d=1/exm=De8mUc,QlbBce,kevlar_base_module,kevlar_base_sync_mod_chunk,kevlar_main_module/ed=1/br=1/rs=AGKMywF5gpGofpe-uPVuRuXMT-7wPwvRSQ/m=yTIahe",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/player/f551602d/player_ias.vflset/pt_BR/offline.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/player/f551602d/player_ias.vflset/pt_BR/remote.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/s/player/f551602d/player_ias.vflset/pt_BR/miniplayer.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.doubleclick.net/instream/ad_status.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  }
+]

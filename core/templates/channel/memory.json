@@ -1,0 +1,16 @@
+{
+  "channel_slug": "{channelSlug}",
+  "mode": "undecided",
+  "created_at": "{createdAt}",
+  "updated_at": "{createdAt}",
+  "winning_patterns": [],
+  "losing_patterns": [],
+  "title_patterns": [],
+  "thumbnail_patterns": [],
+  "hook_patterns": [],
+  "retention_notes": [],
+  "audience_comments": [],
+  "experiments": [],
+  "strategic_decisions": [],
+  "production_notes": []
+}

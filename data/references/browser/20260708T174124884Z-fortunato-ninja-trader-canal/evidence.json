@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-08T17:41:24.884Z",
+  "requested_url": "https://www.youtube.com/@FORTUNATONINJATRADER",
+  "final_url": "https://www.youtube.com/@FORTUNATONINJATRADER",
+  "status_code": 200,
+  "title": "FORTUNATO - YouTube",
+  "description": "🚨 VOCÊ AINDA OPERA COM SEU PRÓPRIO DINHEIRO?Pois é. Enquanto você arrisca seu capital, tem gente operandoNasdaq e S&P com $200.000 de capital DAS MESAS — se...",
+  "language": "pt-BR",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 60,
+    "console_entries": 3,
+    "network_entries": 171,
+    "text_characters": 2960
+  },
+  "content_sha256": "1e710bbffcfdc425edd432e4a62220c309ae8607e01dc5fe0cc989195f20fab4",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada.",
+    "A página não atingiu networkidle em 5 segundos; a captura continuou."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T01:55:10.138Z",
+  "requested_url": "https://github.com/paperclipai/paperclip",
+  "final_url": "https://github.com/paperclipai/paperclip",
+  "status_code": 200,
+  "title": "GitHub - paperclipai/paperclip: The open-source app everyone uses to manage agents at work · GitHub",
+  "description": "The open-source app everyone uses to manage agents at work - paperclipai/paperclip",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 252,
+    "console_entries": 1,
+    "network_entries": 195,
+    "text_characters": 18988
+  },
+  "content_sha256": "dacda6711063594c9e7f17203f10f2a362d04937a65da28478dc0d01d2fdfb13",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

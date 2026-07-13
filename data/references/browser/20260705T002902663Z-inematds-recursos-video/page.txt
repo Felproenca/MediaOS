@@ -1,0 +1,115 @@
+Skip to content
+Navigation Menu
+Platform
+Solutions
+Resources
+Open Source
+Enterprise
+Pricing
+Search or jump to...
+Sign in
+Sign up
+inematds
+/
+recursos-video
+Public
+Notifications
+Fork 0
+ Star 0
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+inematds/recursos-video
+ main
+1 Branch
+0 Tags
+Code
+Folders and files
+Name	Last commit message	Last commit date
+
+Latest commit
+inematds
+and
+claude
+site: catálogo-guia dos recursos de geração de vídeo (ecossistema INEMA)
+f35a428
+ · 
+History
+1 Commit
+
+.nojekyll
+
+site: catálogo-guia dos recursos de geração de vídeo (ecossistema INEMA)
+
+README.md
+
+site: catálogo-guia dos recursos de geração de vídeo (ecossistema INEMA)
+
+index.html
+
+site: catálogo-guia dos recursos de geração de vídeo (ecossistema INEMA)
+
+Repository files navigation
+README
+🎬 Recursos de Vídeo — ecossistema INEMA
+
+Catálogo-guia de todos os projetos do ecossistema INEMA que geram ou processam vídeo, organizado por categoria, com o que cada um faz, como rodar e o link do repo.
+
+Página única self-contained (index.html, padrão INEMA dark/âmbar) — abre em file:// ou publica direto no GitHub Pages.
+
+Categorias
+A · Render determinístico — pixflow, inemaref, HyperFrames, Remotion, mcp-video
+B · Geração por IA — VideosDGX2 (Wan 2.2), HuMo, skyreelsv3, Open-Generative-AI, seedance2
+C · Direção, plano & prompt — mdd, diretor-animacao, video-plan-editor, promptprof, fontefilm
+D · Orquestradores ponta-a-ponta — skill-videoprodutor, video-explicativo, video-demonstrativo, videos-cursos-inema, mkivideos, timesmkt3
+E · Suporte (voz & imagem) — inemavox, inemavox2, chatterbox, inemaimg, Kokoro
+F · Dublagem & pós — dublar5, video-use, upscayl
+Ver
+
+Abra index.html no navegador, ou publique no GitHub Pages (serve da raiz da main).
+
+About
+
+Catálogo-guia dos ~30 projetos do ecossistema INEMA para gerar e processar vídeo
+
+Resources
+ Readme
+ Activity
+Stars
+ 0 stars
+Watchers
+ 0 watching
+Forks
+ 0 forks
+Report repository
+
+Releases
+No releases published
+
+Packages
+No packages published
+
+Contributors
+2
+claude Claude
+inematds
+
+Languages
+HTML
+100.0%
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information

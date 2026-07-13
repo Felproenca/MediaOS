@@ -1,0 +1,70 @@
+{
+  "capturedAt": "2026-07-03T00:00:00-03:00",
+  "source": "user-provided",
+  "repositories": [
+    {
+      "id": "agricidaniel-claude-youtube",
+      "url": "https://github.com/AgriciDaniel/claude-youtube",
+      "defaultBranch": "main",
+      "license": "MIT",
+      "primaryLanguage": "Python",
+      "status": "accepted-for-analysis"
+    },
+    {
+      "id": "lovell-sharp",
+      "url": "https://github.com/lovell/sharp",
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "primaryLanguage": "JavaScript",
+      "status": "candidate-dependency"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "defaultBranch": "main",
+      "license": "MIT",
+      "primaryLanguage": "Python",
+      "status": "accepted-for-analysis"
+    },
+    {
+      "id": "monet-ai-editor-monet",
+      "url": "https://github.com/Monet-AI-Editor/Monet",
+      "defaultBranch": "main",
+      "license": "MIT",
+      "primaryLanguage": "TypeScript",
+      "status": "accepted-for-analysis"
+    },
+    {
+      "id": "filipedeschamps-video-maker",
+      "url": "https://github.com/filipedeschamps/video-maker",
+      "defaultBranch": "master",
+      "license": "MIT",
+      "primaryLanguage": "JavaScript",
+      "status": "accepted-for-analysis"
+    },
+    {
+      "id": "mazsola2k-ai-video-editor",
+      "url": "https://github.com/mazsola2k/ai-video-editor",
+      "defaultBranch": "main",
+      "license": "MIT",
+      "primaryLanguage": "Python",
+      "status": "accepted-for-analysis"
+    },
+    {
+      "id": "heygen-com-hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "primaryLanguage": "TypeScript",
+      "status": "candidate-dependency"
+    },
+    {
+      "id": "remotion-dev-remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "defaultBranch": "main",
+      "license": "Remotion License (custom)",
+      "primaryLanguage": "TypeScript",
+      "status": "candidate-dependency"
+    }
+  ]
+}

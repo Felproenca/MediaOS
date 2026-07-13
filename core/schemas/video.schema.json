@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/video.schema.json",
+  "title": "Smart Video Direction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "purpose",
+    "responsible_agent",
+    "required_inputs",
+    "required_outputs",
+    "quality_checklist",
+    "approval_status",
+    "next_step",
+    "stop_conditions",
+    "video_slug",
+    "channel_slug",
+    "status",
+    "scenes",
+    "visual_style",
+    "editing_rhythm",
+    "broll_needs",
+    "graphics",
+    "on_screen_text",
+    "sound_design",
+    "pattern_interrupts",
+    "thumbnail_assets_needed",
+    "production_notes"
+  ],
+  "properties": {
+    "purpose": { "type": "string", "minLength": 1 },
+    "responsible_agent": { "const": "Creative Director" },
+    "required_inputs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "required_outputs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "quality_checklist": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "approval_status": {
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "next_step": { "type": "string", "minLength": 1 },
+    "stop_conditions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "video_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "channel_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": ["draft", "ready_for_approval", "approved", "rejected"]
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "visual_style": { "type": "string" },
+    "editing_rhythm": { "type": "string" },
+    "broll_needs": { "type": "array", "items": {} },
+    "graphics": { "type": "array", "items": {} },
+    "on_screen_text": { "type": "array", "items": {} },
+    "sound_design": { "type": "array", "items": {} },
+    "pattern_interrupts": { "type": "array", "items": {} },
+    "thumbnail_assets_needed": { "type": "array", "items": {} },
+    "production_notes": { "type": "array", "items": {} }
+  }
+}

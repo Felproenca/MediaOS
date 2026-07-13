@@ -1,0 +1,148 @@
+{
+  "repos": [
+    {
+      "id": "inematds-claude-video",
+      "name": "inematds-claude-video",
+      "url": "https://github.com/inematds/claude-video",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "claude-video",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.918Z",
+      "updated_at": "2026-07-05T00:26:20.876Z",
+      "status": "evaluated",
+      "classification": "tool_candidate",
+      "priority": "high",
+      "tags": [
+        "video",
+        "transcription",
+        "youtube",
+        "agent"
+      ],
+      "notes": "Fork de bradautomates/claude-video (MIT). Agent Skill /watch: yt-dlp + ffmpeg + Whisper pago para dar a um agente a capacidade de assistir vídeo (frames + transcrição). Recomendação: extract_pattern, manter Whisper local em vez do fallback pago.",
+      "evaluation_file": "external-repos/evaluations/inematds-claude-video.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "low",
+      "source": "manual_batch"
+    },
+    {
+      "id": "inematds-skill-video-explicativo",
+      "name": "inematds-skill-video-explicativo",
+      "url": "https://github.com/inematds/skill-video-explicativo",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "skill-video-explicativo",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.921Z",
+      "updated_at": "2026-07-05T00:26:26.756Z",
+      "status": "evaluated",
+      "classification": "architecture_reference",
+      "priority": "high",
+      "tags": [
+        "video",
+        "rendering",
+        "workflow",
+        "reference"
+      ],
+      "notes": "Projeto proprio de Felipe (INEMA.CLUB). Implementacao real do caminho HyperFrames (HTML->MP4) citado em docs/08. Recomendacao: future_review, revisitar quando o MediaOS abrir a fase de renderizacao.",
+      "evaluation_file": "external-repos/evaluations/inematds-skill-video-explicativo.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "low",
+      "source": "manual_batch"
+    },
+    {
+      "id": "inematds-videos-edit",
+      "name": "inematds-videos-edit",
+      "url": "https://github.com/inematds/videos-edit",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "videos-edit",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.921Z",
+      "updated_at": "2026-07-05T00:26:32.448Z",
+      "status": "evaluated",
+      "classification": "pattern_source",
+      "priority": "normal",
+      "tags": [
+        "video",
+        "editing",
+        "workflow"
+      ],
+      "notes": "Projeto proprio de Felipe (Forja Reel). Meta-skill que gera um editor de reels a partir de uma entrevista. Avaliacao rasa: conteudo relevante esta empacotado em .skill, nao inspecionado a fundo. Recomendacao: extract_pattern.",
+      "evaluation_file": "external-repos/evaluations/inematds-videos-edit.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "low",
+      "source": "manual_batch"
+    },
+    {
+      "id": "inematds-videosavatar",
+      "name": "inematds-videosavatar",
+      "url": "https://github.com/inematds/videosavatar",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "videosavatar",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.921Z",
+      "updated_at": "2026-07-05T00:26:37.747Z",
+      "status": "evaluated",
+      "classification": "reference_only",
+      "priority": "low",
+      "tags": [
+        "video",
+        "ai",
+        "reference"
+      ],
+      "notes": "Projeto proprio de Felipe. Avatar falante via HeyGen (API paga de terceiro), fora do escopo atual (docs/01 exclui provedores de IA pagos da fundacao). Recomendacao: do_not_integrate por ora.",
+      "evaluation_file": "external-repos/evaluations/inematds-videosavatar.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "medium",
+      "source": "manual_batch"
+    },
+    {
+      "id": "inematds-recursos-video",
+      "name": "inematds-recursos-video",
+      "url": "https://github.com/inematds/recursos-video",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "recursos-video",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.921Z",
+      "updated_at": "2026-07-05T00:26:43.540Z",
+      "status": "evaluated",
+      "classification": "reference_only",
+      "priority": "high",
+      "tags": [
+        "reference"
+      ],
+      "notes": "Catalogo-guia proprio de Felipe com ~30 projetos do ecossistema INEMA de video, em 6 categorias (A-F). Nao e ferramenta; usar como fonte de futuras rodadas de repo-intake-file.",
+      "evaluation_file": "external-repos/evaluations/inematds-recursos-video.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "low",
+      "source": "manual_batch"
+    },
+    {
+      "id": "inematds-inemaref",
+      "name": "inematds-inemaref",
+      "url": "https://github.com/inematds/inemaref",
+      "provider": "github",
+      "owner": "inematds",
+      "repo": "inemaref",
+      "local_path": null,
+      "added_at": "2026-07-05T00:22:07.921Z",
+      "updated_at": "2026-07-05T00:26:49.152Z",
+      "status": "evaluated",
+      "classification": "architecture_reference",
+      "priority": "normal",
+      "tags": [
+        "video",
+        "reference",
+        "workflow"
+      ],
+      "notes": "Projeto proprio de Felipe, o mais maduro dos 6 (95 commits). Fabrica de conteudo a partir de referencia de pessoa real (foto+historia -> personagem -> quadrinho -> serie -> filme). Levanta questao de consentimento de imagem sem politica escrita ainda. Recomendacao: future_review.",
+      "evaluation_file": "external-repos/evaluations/inematds-inemaref.evaluation.md",
+      "integration_decision": "not_evaluated",
+      "risk_level": "medium",
+      "source": "manual_batch"
+    }
+  ]
+}

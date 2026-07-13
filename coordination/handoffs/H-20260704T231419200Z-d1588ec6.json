@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "H-20260704T231419200Z-d1588ec6",
+  "type": "review",
+  "title": "Revisar Fase 6: Tooling Registry + Repository Supervision Layer",
+  "objective": "Claude implementou código (excecao aprovada por Felipe, pois Codex estava sem tokens) para tools/registry, external-repos/ e knowledge/. Codex deve revisar arquitetura, nomeacao e wiring quando retomar.",
+  "from": "claude",
+  "to": "codex",
+  "status": "completed",
+  "created_at": "2026-07-04T23:14:19.200Z",
+  "updated_at": "2026-07-05T19:09:42.030Z",
+  "claimed_at": "2026-07-05T19:07:14.763Z",
+  "completed_at": "2026-07-05T19:09:42.030Z",
+  "claimed_by": "codex",
+  "input_files": [
+    "tools/registry/installed-tools.json",
+    "external-repos/registry.json",
+    "engine/external-repos.ts"
+  ],
+  "output_files": [
+    "apps/cli/src/commands/tools.ts",
+    "apps/cli/src/commands/external-repos.ts",
+    "engine/external-repos.ts",
+    "core/schemas/tool-registry.schema.json",
+    "core/schemas/tool-health.schema.json",
+    "core/schemas/external-repo-registry.schema.json"
+  ],
+  "decisions": [
+    "Nao recriar Playwright/FFmpeg/Whisper: apenas health-checks finos em tools/*/health-check.ts, reusando engine/media-tools.ts e scripts/browser-research.ts como fonte de verdade.",
+    "external-repos/ e a camada de supervisao continua nunca integrando codigo de repositorio externo direto; adapters so nascem apos avaliacao com create_adapter."
+  ],
+  "uncertainties": [
+    "Convencoes de nomenclatura (tool-check vs tool:check, camelCase vs snake_case em JSON) podem nao bater 100% com o padrao que Codex teria escolhido."
+  ],
+  "acceptance_criteria": [
+    "npm run build, npm run validate e npm test passam; tools-list/tools-check/repo-add/repo-list/repo-evaluate/repo-status funcionam ponta a ponta."
+  ],
+  "next_responsible": "codex",
+  "result": "Revisão técnica concluída: build, 9 testes, validate, tools-list, tools-check e repo-list passaram; Playwright, FFmpeg e Whisper reportaram saúde ok.",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-04T23:14:19.200Z",
+      "actor": "claude",
+      "note": "Claude implementou código (excecao aprovada por Felipe, pois Codex estava sem tokens) para tools/registry, external-repos/ e knowledge/. Codex deve revisar arquitetura, nomeacao e wiring quando retomar."
+    },
+    {
+      "action": "claimed",
+      "from_status": "requested",
+      "to_status": "claimed",
+      "at": "2026-07-05T19:07:14.763Z",
+      "actor": "codex",
+      "note": "Responsabilidade assumida."
+    },
+    {
+      "action": "started",
+      "from_status": "claimed",
+      "to_status": "in_progress",
+      "at": "2026-07-05T19:07:18.478Z",
+      "actor": "codex",
+      "note": "Revisão técnica iniciada como pré-requisito do V0 operacional."
+    },
+    {
+      "action": "completed",
+      "from_status": "in_progress",
+      "to_status": "completed",
+      "at": "2026-07-05T19:09:42.030Z",
+      "actor": "codex",
+      "note": "Revisão técnica concluída: build, 9 testes, validate, tools-list, tools-check e repo-list passaram; Playwright, FFmpeg e Whisper reportaram saúde ok."
+    }
+  ]
+}

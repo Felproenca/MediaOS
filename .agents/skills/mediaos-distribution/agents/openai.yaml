@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Distribution"
+  short_description: "Prepare distribuição multiplataforma manual"
+  default_prompt: "Use $mediaos-distribution para preparar o pacote de distribuição de um vídeo aprovado."

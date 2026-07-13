@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-04T21:48:25.358Z",
+  "requested_url": "https://playwright.dev/docs/test-snapshots",
+  "final_url": "https://playwright.dev/docs/test-snapshots",
+  "status_code": 200,
+  "title": "Visual comparisons | Playwright",
+  "description": "Introduction",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 97,
+    "console_entries": 0,
+    "network_entries": 46,
+    "text_characters": 6397
+  },
+  "content_sha256": "86d84c83ed7d0eb53482f28cca6b5a4ac96eee876f278760f65ba9c7d64d829d",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Creative Director"
+  short_description: "Planeje direção audiovisual executável"
+  default_prompt: "Use $mediaos-creative-director para transformar um roteiro auditado em direção e plano de produção."

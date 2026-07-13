@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/
+tools/whisper/.venv/
+tools/whisper/models/
+data/channels/*/production/audio-normalized/
+
+# Artefatos de mídia potencialmente grandes
+data/assets/renders/*
+!data/assets/renders/.gitkeep

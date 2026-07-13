@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "video_id": "felipe-001",
+  "channel_slug": "felipe",
+  "video_slug": "primeiro-video-teste",
+  "status": "research_pending",
+  "created_at": "2026-07-03T18:55:59.691Z",
+  "updated_at": "2026-07-04T00:00:00.000-03:00",
+  "blocked_reasons": [],
+  "history": [
+    {
+      "from": null,
+      "to": "research_pending",
+      "action": "initialized",
+      "at": "2026-07-04T00:00:00.000-03:00",
+      "actor": "phase-4-migration",
+      "note": "Estado inicial conservador; aprovações anteriores não foram inferidas."
+    }
+  ]
+}

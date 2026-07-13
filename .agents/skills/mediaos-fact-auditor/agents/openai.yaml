@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Fact Auditor"
+  short_description: "Audite fatos, direitos e originalidade"
+  default_prompt: "Use $mediaos-fact-auditor para auditar fatos, direitos, promessa e originalidade do roteiro."

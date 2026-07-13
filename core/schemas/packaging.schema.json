@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/packaging.schema.json",
+  "title": "Smart Video Packaging",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "purpose",
+    "responsible_agent",
+    "required_inputs",
+    "required_outputs",
+    "quality_checklist",
+    "next_step",
+    "stop_conditions",
+    "video_slug",
+    "channel_slug",
+    "mode",
+    "status",
+    "approval_status",
+    "target_viewer",
+    "viewer_pain",
+    "viewer_desire",
+    "core_promise",
+    "main_tension",
+    "click_trigger",
+    "title_main",
+    "title_variations",
+    "thumbnail_text",
+    "thumbnail_prompt",
+    "thumbnail_variations",
+    "ctr_hypothesis",
+    "clickbait_risk",
+    "originality_notes",
+    "approved_by",
+    "approved_at"
+  ],
+  "properties": {
+    "purpose": { "type": "string", "minLength": 1 },
+    "responsible_agent": { "const": "Packaging Agent" },
+    "required_inputs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "required_outputs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "quality_checklist": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "next_step": { "type": "string", "minLength": 1 },
+    "stop_conditions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "video_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "channel_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "mode": {
+      "enum": ["creator_or_dark", "creator", "dark"]
+    },
+    "status": {
+      "enum": ["draft", "ready_for_approval", "approved", "rejected"]
+    },
+    "approval_status": {
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "target_viewer": { "type": "string" },
+    "viewer_pain": { "type": "string" },
+    "viewer_desire": { "type": "string" },
+    "core_promise": { "type": "string" },
+    "main_tension": { "type": "string" },
+    "click_trigger": { "type": "string" },
+    "title_main": { "type": "string" },
+    "title_variations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "thumbnail_text": { "type": "string" },
+    "thumbnail_prompt": { "type": "string" },
+    "thumbnail_variations": {
+      "type": "array",
+      "items": {}
+    },
+    "ctr_hypothesis": { "type": "string" },
+    "clickbait_risk": { "type": "string" },
+    "originality_notes": { "type": "string" },
+    "approved_by": { "type": "string" },
+    "approved_at": {
+      "type": "string",
+      "anyOf": [
+        { "type": "string", "format": "date-time" },
+        { "type": "string", "maxLength": 0 }
+      ]
+    }
+  }
+}

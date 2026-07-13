@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:07:16.589Z",
+  "requested_url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
+  "final_url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
+  "status_code": 403,
+  "title": "Um momento…",
+  "description": "",
+  "language": "en-US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 2,
+    "console_entries": 41,
+    "network_entries": 15,
+    "text_characters": 293
+  },
+  "content_sha256": "149f8611409a2e4b112f76d5252eaf5d826c4a73e1a32f2e6728f0a9bbc07ced",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada.",
+    "A página não atingiu networkidle em 5 segundos; a captura continuou."
+  ]
+}

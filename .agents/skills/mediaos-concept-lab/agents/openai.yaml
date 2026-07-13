@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Concept Lab"
+  short_description: "Crie conceitos autorais para canais"
+  default_prompt: "Use $mediaos-concept-lab para transformar padrões aprovados em um conceito original."

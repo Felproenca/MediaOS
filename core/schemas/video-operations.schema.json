@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/video-operations.schema.json",
+  "title": "MediaOS Video Operations",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "video_id",
+    "channel_slug",
+    "production",
+    "artifacts",
+    "economics",
+    "metrics",
+    "pattern_links",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "video_id": { "type": "string", "minLength": 1 },
+    "channel_slug": { "type": "string", "minLength": 1 },
+    "production": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "master_file", "history"],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_started",
+            "assets_pending",
+            "capture_pending",
+            "editing_pending",
+            "review_pending",
+            "final_qc",
+            "master_approved"
+          ]
+        },
+        "master_file": { "type": "string" },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["from", "to", "actor", "note", "at"],
+            "properties": {
+              "from": { "type": ["string", "null"] },
+              "to": { "type": "string", "minLength": 1 },
+              "actor": { "type": "string", "minLength": 1 },
+              "note": { "type": "string" },
+              "at": { "type": "string", "format": "date-time" }
+            }
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "revision",
+          "sha256",
+          "status",
+          "actor",
+          "note",
+          "created_at",
+          "approved_by",
+          "approved_at"
+        ],
+        "properties": {
+          "file": { "type": "string", "minLength": 1 },
+          "revision": { "type": "integer", "minimum": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "status": { "enum": ["snapshot", "approved", "superseded"] },
+          "actor": { "type": "string", "minLength": 1 },
+          "note": { "type": "string" },
+          "created_at": { "type": "string", "format": "date-time" },
+          "approved_by": { "type": "string" },
+          "approved_at": {
+            "type": "string",
+            "anyOf": [{ "format": "date-time" }, { "maxLength": 0 }]
+          }
+        }
+      }
+    },
+    "economics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "estimated_cost", "actual_cost", "estimated_hours", "actual_hours"],
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "estimated_cost": { "type": "number", "minimum": 0 },
+        "actual_cost": { "type": "number", "minimum": 0 },
+        "estimated_hours": { "type": "number", "minimum": 0 },
+        "actual_hours": { "type": "number", "minimum": 0 }
+      }
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["window", "recorded_at", "views", "ctr", "average_percentage_viewed", "leads", "revenue"],
+        "properties": {
+          "window": { "type": "string", "minLength": 1 },
+          "recorded_at": { "type": "string", "format": "date-time" },
+          "views": { "type": "integer", "minimum": 0 },
+          "ctr": { "type": "number", "minimum": 0, "maximum": 100 },
+          "average_percentage_viewed": { "type": "number", "minimum": 0, "maximum": 100 },
+          "leads": { "type": "integer", "minimum": 0 },
+          "revenue": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "pattern_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["pattern_id", "hypothesis", "result", "confidence"],
+        "properties": {
+          "pattern_id": { "type": "string", "minLength": 1 },
+          "hypothesis": { "type": "string", "minLength": 1 },
+          "result": { "type": "string" },
+          "confidence": { "enum": ["unknown", "low", "medium", "high"] }
+        }
+      }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

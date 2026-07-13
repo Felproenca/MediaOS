@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/repository-catalog.schema.json",
+  "title": "External Repository Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["capturedAt", "source", "repositories"],
+  "properties": {
+    "capturedAt": { "type": "string", "format": "date-time" },
+    "source": { "type": "string", "minLength": 1 },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "url",
+          "defaultBranch",
+          "license",
+          "primaryLanguage",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://github\\.com/"
+          },
+          "defaultBranch": { "type": "string", "minLength": 1 },
+          "license": { "type": "string", "minLength": 1 },
+          "primaryLanguage": { "type": "string", "minLength": 1 },
+          "status": {
+            "enum": [
+              "accepted-for-analysis",
+              "candidate-dependency",
+              "quarantined",
+              "rejected"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

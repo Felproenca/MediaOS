@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 403,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittraderhelp.zendesk.com/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a18c0c278853aec2",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://takeprofittraderhelp.zendesk.com/2f30994c-e8bf-4d5b-b32e-62aad4570d67",
+    "method": "GET",
+    "resource_type": "script",
+    "status": null,
+    "failure": null
+  },
+  {
+    "url": "https://challenges.cloudflare.com/turnstile/v0/b/80a697ecdece/api.js?onload=zzCI2&render=explicit",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittraderhelp.zendesk.com/cdn-cgi/challenge-platform/h/b/fo/2920245870:1783645825:LWF_ZSq9hZdTYi5eQPgx-GnlwxnhEGOXDDAOjm91uPk/a18c0c278853aec2/uu5fo0FSnoja8P4Y7AngIFrQo0591D9IoziQ.vtv17c-1783649588-1.2.1.1-cqhe4SjHsN4Awvr3Bu1t80TJv87WuqNZG6Y8iExRF0TJaMYrLli3OXaFkvuVBvbd",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://takeprofittraderhelp.zendesk.com/a0d3ca24-0e78-4a97-8090-3baba682fe34",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/cmg/1",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/a2760ed4-7e95-4608-b0c5-2852e1188d53",
+    "method": "GET",
+    "resource_type": "script",
+    "status": null,
+    "failure": null
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/820086204:1783645827:oMLt1CgSZyzIU0jH9KyBxYBj2VTYv67SbJt6qp4n2Tc/a18c0c2e2881e4d8/l6kJHUbp5bl6mCmVI44etHwzTKc44TvRtTq86w5shT8-1783649589-1.2.1.1-2vpyBq7Zrpg81aXF7G_HKsx4RV_uD7N56Nj3q.4s4MYVR7XCnF63Vy7dKl8biI5s",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/6a8c854a-c61b-44dd-8e89-73a13541d02f",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a18c0c2e2881e4d8/1783649590116/41a3fafe5cfa5850a500072508dfc5e6362cc44c085ab623cdbad120d638c798/9FeWZ4IxDE_QRG6",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 401,
+    "failure": null
+  },
+  {
+    "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/i/a18c0c2e2881e4d8/l6kJHUbp5bl6mCmVI44etHwzTKc44TvRtTq86w5shT8-1783649589-1.2.1.1-2vpyBq7Zrpg81aXF7G_HKsx4RV_uD7N56Nj3q.4s4MYVR7XCnF63Vy7dKl8biI5s",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": null,
+    "failure": "net::ERR_NAME_NOT_RESOLVED"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a18c0c2e2881e4d8/1783649590118/Gw0hJVqaLr7sJvP",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/de655fd0-5554-4d14-bbda-63796cfa5ca5",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  }
+]

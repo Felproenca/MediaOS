@@ -1,0 +1,15 @@
+{
+  "last_checked_at": "2026-07-05T19:09:29.179Z",
+  "playwright": {
+    "available": true,
+    "version": "149.0.7827.55"
+  },
+  "ffmpeg": {
+    "available": true,
+    "version": "ffmpeg version 8.1.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "whisper": {
+    "available": true,
+    "version": "openai-whisper=20250625 torch=2.12.1+cpu cuda=False"
+  }
+}

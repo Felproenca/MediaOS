@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-10T02:05:41.465Z",
+  "requested_url": "https://takeprofittrader.com/faqs/",
+  "final_url": "https://takeprofittrader.com/faqs",
+  "status_code": 404,
+  "title": "The Best Payout Policy Prop Firm For Funded Futures Traders",
+  "description": "TakeProfitTrader funds disciplined futures traders. Pass your test, trade simulated capital, and withdraw profits when it’s convenient for you.",
+  "language": "en-US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 13,
+    "console_entries": 8,
+    "network_entries": 138,
+    "text_characters": 3592
+  },
+  "content_sha256": "3581a3bd62ad7817d89c6066ba69b6244441f122324cccf7dfc7f0126005d652",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada.",
+    "A página não atingiu networkidle em 5 segundos; a captura continuou."
+  ]
+}

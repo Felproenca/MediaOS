@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "H-20260706T020742861Z-fc92410b",
+  "type": "editorial",
+  "title": "Modelar padrões da pesquisa de marketing digital",
+  "objective": "Transformar o dossiê multilíngue de marketing digital em mecanismos editoriais transferíveis, sem criar pautas, packaging ou roteiro.",
+  "from": "codex",
+  "to": "claude",
+  "status": "completed",
+  "created_at": "2026-07-06T02:07:42.861Z",
+  "updated_at": "2026-07-07T02:18:43.684Z",
+  "claimed_at": "2026-07-07T02:13:14.098Z",
+  "completed_at": "2026-07-07T02:18:43.684Z",
+  "claimed_by": "claude",
+  "input_files": [
+    "data/references/raw/2026-07-05-marketing-digital-para-conteudo.md"
+  ],
+  "output_files": [
+    "data/references/analyzed/2026-07-05-marketing-digital-para-conteudo.pattern-analysis.md"
+  ],
+  "decisions": [
+    "Pesquisa cobre Brasil, EUA/global, Espanha/LatAm, França e Japão em cinco idiomas e segue somente para Pattern Intelligence."
+  ],
+  "uncertainties": [
+    "DNA, audiência e pilares do canal felipe ainda estão incompletos; não priorizar conceitos antes dessa definição."
+  ],
+  "acceptance_criteria": [
+    "Cada padrão descreve mecanismo, evidência, contexto, transferibilidade, risco e rejeições; nenhuma pauta ou cópia de referência é produzida."
+  ],
+  "next_responsible": "felipe",
+  "result": "8 mecanismos extraidos e documentados em data/references/analyzed/2026-07-05-marketing-digital-para-conteudo.pattern-analysis.md (originalidade verificavel, pessoa/experiencia como confianca, descoberta fragmentada, video como tatica nao estrategia, objetivo=comportamento seguinte, IA como multiplicador nao identidade, packaging como hipotese testavel, comunidade como pesquisa nao prova). Status bloqueado para conceito/pauta: channel-dna/audience/content-pillars do canal felipe continuam incompletos, mesma lacuna ja registrada no dossie de origem. Nenhuma pauta, titulo ou roteiro foi proposto.",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-06T02:07:42.861Z",
+      "actor": "codex",
+      "note": "Transformar o dossiê multilíngue de marketing digital em mecanismos editoriais transferíveis, sem criar pautas, packaging ou roteiro."
+    },
+    {
+      "action": "claimed",
+      "from_status": "requested",
+      "to_status": "claimed",
+      "at": "2026-07-07T02:13:14.098Z",
+      "actor": "claude",
+      "note": "Responsabilidade assumida."
+    },
+    {
+      "action": "started",
+      "from_status": "claimed",
+      "to_status": "in_progress",
+      "at": "2026-07-07T02:13:36.231Z",
+      "actor": "claude",
+      "note": "Lendo o dossie multilingue antes de modelar padroes"
+    },
+    {
+      "action": "completed",
+      "from_status": "in_progress",
+      "to_status": "completed",
+      "at": "2026-07-07T02:18:43.684Z",
+      "actor": "claude",
+      "note": "8 mecanismos extraidos e documentados em data/references/analyzed/2026-07-05-marketing-digital-para-conteudo.pattern-analysis.md (originalidade verificavel, pessoa/experiencia como confianca, descoberta fragmentada, video como tatica nao estrategia, objetivo=comportamento seguinte, IA como multiplicador nao identidade, packaging como hipotese testavel, comunidade como pesquisa nao prova). Status bloqueado para conceito/pauta: channel-dna/audience/content-pillars do canal felipe continuam incompletos, mesma lacuna ja registrada no dossie de origem. Nenhuma pauta, titulo ou roteiro foi proposto."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/transcript.schema.json",
+  "title": "MediaOS Local Transcript",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "transcript_id",
+    "created_at",
+    "source",
+    "engine",
+    "artifacts",
+    "text",
+    "segments"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "transcript_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "size_bytes",
+        "duration_seconds",
+        "format",
+        "audio_codec",
+        "sample_rate",
+        "channels"
+      ],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "size_bytes": { "type": "integer", "minimum": 1 },
+        "duration_seconds": { "type": ["number", "null"], "minimum": 0 },
+        "format": { "type": "string" },
+        "audio_codec": { "type": "string" },
+        "sample_rate": { "type": ["integer", "null"], "minimum": 1 },
+        "channels": { "type": ["integer", "null"], "minimum": 1 }
+      }
+    },
+    "engine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version",
+        "model",
+        "device",
+        "task",
+        "language_requested",
+        "language_detected",
+        "word_timestamps"
+      ],
+      "properties": {
+        "name": { "const": "openai-whisper" },
+        "version": { "type": "string", "minLength": 1 },
+        "model": {
+          "enum": [
+            "tiny",
+            "base",
+            "small",
+            "medium",
+            "large",
+            "large-v1",
+            "large-v2",
+            "large-v3",
+            "turbo"
+          ]
+        },
+        "device": { "type": "string", "minLength": 1 },
+        "task": { "enum": ["transcribe", "translate"] },
+        "language_requested": { "type": ["string", "null"] },
+        "language_detected": { "type": "string" },
+        "word_timestamps": { "const": true }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "srt", "normalized_audio_cache"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "srt": { "type": "string", "minLength": 1 },
+        "normalized_audio_cache": { "type": "string", "minLength": 1 }
+      }
+    },
+    "text": { "type": "string" },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "start",
+          "end",
+          "text",
+          "no_speech_probability",
+          "average_log_probability",
+          "words"
+        ],
+        "properties": {
+          "id": { "type": "integer", "minimum": 0 },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "text": { "type": "string" },
+          "no_speech_probability": {
+            "type": ["number", "null"],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "average_log_probability": { "type": ["number", "null"] },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["word", "start", "end", "probability"],
+              "properties": {
+                "word": { "type": "string" },
+                "start": { "type": "number", "minimum": 0 },
+                "end": { "type": "number", "minimum": 0 },
+                "probability": {
+                  "type": ["number", "null"],
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

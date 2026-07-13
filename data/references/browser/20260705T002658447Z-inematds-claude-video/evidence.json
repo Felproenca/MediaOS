@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T00:26:58.447Z",
+  "requested_url": "https://github.com/inematds/claude-video",
+  "final_url": "https://github.com/inematds/claude-video",
+  "status_code": 200,
+  "title": "GitHub - inematds/claude-video: Agent Skill /watch — gives an agent a video input (yt-dlp + ffmpeg + Whisper) · GitHub",
+  "description": "Agent Skill /watch — gives an agent a video input (yt-dlp + ffmpeg + Whisper) - inematds/claude-video",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 152,
+    "console_entries": 0,
+    "network_entries": 164,
+    "text_characters": 19133
+  },
+  "content_sha256": "47be51413f5fd4279330ee2da9c6c0227816295f96b12a7f9bff56d329e1d17b",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}

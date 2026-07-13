@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/external-repo-registry.schema.json",
+  "title": "External Repository Supervision Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["repos"],
+  "properties": {
+    "repos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "url",
+          "provider",
+          "owner",
+          "repo",
+          "local_path",
+          "added_at",
+          "updated_at",
+          "status",
+          "classification",
+          "priority",
+          "tags",
+          "notes",
+          "evaluation_file",
+          "integration_decision",
+          "risk_level",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" },
+          "provider": { "enum": ["github", "other"] },
+          "owner": { "type": ["string", "null"] },
+          "repo": { "type": ["string", "null"] },
+          "local_path": { "type": ["string", "null"] },
+          "added_at": { "type": "string", "format": "date-time" },
+          "updated_at": { "type": "string", "format": "date-time" },
+          "status": {
+            "enum": [
+              "intake_pending",
+              "supervised",
+              "evaluated",
+              "approved_for_adapter",
+              "reference_only",
+              "rejected",
+              "archived"
+            ]
+          },
+          "classification": {
+            "enum": [
+              "unclassified",
+              "reference_only",
+              "tool_candidate",
+              "adapter_candidate",
+              "pattern_source",
+              "architecture_reference",
+              "deprecated",
+              "rejected"
+            ]
+          },
+          "priority": { "enum": ["low", "normal", "high", "critical"] },
+          "tags": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "notes": { "type": "string" },
+          "evaluation_file": { "type": ["string", "null"] },
+          "integration_decision": {
+            "enum": [
+              "not_evaluated",
+              "do_not_integrate",
+              "reference_only",
+              "create_adapter",
+              "extract_pattern",
+              "create_skill",
+              "future_review"
+            ]
+          },
+          "risk_level": { "enum": ["unknown", "low", "medium", "high"] },
+          "source": {
+            "enum": ["manual_registration", "manual_link", "manual_batch"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Script Strategist"
+  short_description: "Escreva roteiros após aprovação do pacote"
+  default_prompt: "Use $mediaos-script-strategist para escrever um roteiro com packaging aprovado."

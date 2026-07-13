@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "video_id": "wesley-fortunato-001",
+  "channel_slug": "wesley-fortunato",
+  "video_slug": "as-3-regras-que-reprovam-90-de-quem-tenta-a-avaliacao",
+  "status": "pattern_pending",
+  "created_at": "2026-07-09T02:04:06.769Z",
+  "updated_at": "2026-07-10T02:14:38.591Z",
+  "blocked_reasons": [],
+  "history": [
+    {
+      "from": null,
+      "to": "research_pending",
+      "action": "initialized",
+      "at": "2026-07-09T02:04:06.769Z",
+      "actor": "mediaos-cli",
+      "note": "Workflow criado com o projeto de vídeo."
+    },
+    {
+      "from": "research_pending",
+      "to": "research_pending",
+      "action": "task_generated",
+      "event": "task_generated",
+      "stage": "research",
+      "task_file": "data/channels/wesley-fortunato/videos/001-as-3-regras-que-reprovam-90-de-quem-tenta-a-avaliacao/_tasks/research.task.md",
+      "created_at": "2026-07-09T02:04:21.728Z",
+      "at": "2026-07-09T02:04:21.728Z",
+      "actor": "felipe",
+      "note": "Ordem de serviço gerada para research."
+    },
+    {
+      "from": "research_pending",
+      "to": "pattern_pending",
+      "action": "advanced",
+      "at": "2026-07-10T02:14:24.523Z",
+      "actor": "felipe",
+      "note": "Etapa operacional concluída: research."
+    },
+    {
+      "from": "pattern_pending",
+      "to": "pattern_pending",
+      "action": "task_generated",
+      "event": "task_generated",
+      "stage": "pattern_analysis",
+      "task_file": "data/channels/wesley-fortunato/videos/001-as-3-regras-que-reprovam-90-de-quem-tenta-a-avaliacao/_tasks/pattern_analysis.task.md",
+      "created_at": "2026-07-10T02:14:38.591Z",
+      "at": "2026-07-10T02:14:38.591Z",
+      "actor": "felipe",
+      "note": "Ordem de serviço gerada para pattern_analysis."
+    }
+  ]
+}

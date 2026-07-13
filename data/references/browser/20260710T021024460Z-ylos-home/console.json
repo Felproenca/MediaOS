@@ -1,0 +1,11 @@
+[
+  {
+    "type": "warning",
+    "text": "[Meta Pixel] - Invalid parameter format for value. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications.",
+    "location": {
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "lineNumber": 187,
+      "columnNumber": 527
+    }
+  }
+]

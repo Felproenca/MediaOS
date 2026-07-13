@@ -1,0 +1,762 @@
+[
+  {
+    "text": "Skip to content",
+    "href": "https://github.com/inematds/claude-video#start-of-content",
+    "external": false
+  },
+  {
+    "text": "Homepage",
+    "href": "https://github.com/",
+    "external": false
+  },
+  {
+    "text": "Sign in",
+    "href": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Finematds%2Fclaude-video",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/ai/github-app",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/mcp",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/actions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/codespaces",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/issues",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/code-review",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/code-security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/security/advanced-security/secret-protection",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/why-github",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://docs.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.blog/changelog",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/marketplace",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/team",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/enterprise/startups",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/nonprofits",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/app-modernization",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devsecops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case/ci-cd",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/use-case",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/healthcare",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/financial-services",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/manufacturing",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry/government",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/industry",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=ai",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=software-development",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=devops",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles?topic=security",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/articles",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/customer-stories",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/events",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources/whitepapers",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/solutions/executive-insights",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://skills.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://support.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/orgs/community/discussions",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trust-center",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/partners",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/resources",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/sponsors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://securitylab.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://maintainers.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/accelerator",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://stars.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://archiveprogram.github.com/",
+    "external": true
+  },
+  {
+    "text": "",
+    "href": "https://github.com/topics",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/trending",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/collections",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/features/copilot/copilot-business",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/premium-support",
+    "external": false
+  },
+  {
+    "text": "Pricing",
+    "href": "https://github.com/pricing",
+    "external": false
+  },
+  {
+    "text": "Search syntax tips",
+    "href": "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+    "external": true
+  },
+  {
+    "text": "Sign up",
+    "href": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=inematds%2Fclaude-video",
+    "external": false
+  },
+  {
+    "text": "Reload",
+    "href": "https://github.com/inematds/claude-video",
+    "external": false
+  },
+  {
+    "text": "inematds",
+    "href": "https://github.com/inematds",
+    "external": false
+  },
+  {
+    "text": "Notifications",
+    "href": "https://github.com/login?return_to=%2Finematds%2Fclaude-video",
+    "external": false
+  },
+  {
+    "text": "Issues",
+    "href": "https://github.com/inematds/claude-video/issues",
+    "external": false
+  },
+  {
+    "text": "Pull requests",
+    "href": "https://github.com/inematds/claude-video/pulls",
+    "external": false
+  },
+  {
+    "text": "Actions",
+    "href": "https://github.com/inematds/claude-video/actions",
+    "external": false
+  },
+  {
+    "text": "Projects",
+    "href": "https://github.com/inematds/claude-video/projects",
+    "external": false
+  },
+  {
+    "text": "Security and quality",
+    "href": "https://github.com/inematds/claude-video/security",
+    "external": false
+  },
+  {
+    "text": "Insights",
+    "href": "https://github.com/inematds/claude-video/pulse",
+    "external": false
+  },
+  {
+    "text": "1 Branch",
+    "href": "https://github.com/inematds/claude-video/branches",
+    "external": false
+  },
+  {
+    "text": "0 Tags",
+    "href": "https://github.com/inematds/claude-video/tags",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/inemapro",
+    "external": false
+  },
+  {
+    "text": "inemapro",
+    "href": "https://github.com/inematds/claude-video/commits?author=inemapro",
+    "external": false
+  },
+  {
+    "text": "site: landing + guia (GitHub Pages via Actions)",
+    "href": "https://github.com/inematds/claude-video/commit/76e0bdedcad38aaa1a063fe3b5ed22e6e4d50f4a",
+    "external": false
+  },
+  {
+    "text": "12 Commits",
+    "href": "https://github.com/inematds/claude-video/commits/main/",
+    "external": false
+  },
+  {
+    "text": ".agents/plugins",
+    "href": "https://github.com/inematds/claude-video/tree/main/.agents/plugins",
+    "external": false
+  },
+  {
+    "text": "Restructure as a self-contained Agent Skills package (fix Codex install)",
+    "href": "https://github.com/inematds/claude-video/commit/cb2647ada433d4b043b287e2563862b1bfe6a3ee",
+    "external": false
+  },
+  {
+    "text": ".claude-plugin",
+    "href": "https://github.com/inematds/claude-video/tree/main/.claude-plugin",
+    "external": false
+  },
+  {
+    "text": "Bump version to 0.2.0",
+    "href": "https://github.com/inematds/claude-video/commit/1c3dd26085aafd4530d2a33cb4fd75afbd964ba3",
+    "external": false
+  },
+  {
+    "text": ".codex-plugin",
+    "href": "https://github.com/inematds/claude-video/tree/main/.codex-plugin",
+    "external": false
+  },
+  {
+    "text": "guia",
+    "href": "https://github.com/inematds/claude-video/tree/main/guia",
+    "external": false
+  },
+  {
+    "text": "hooks",
+    "href": "https://github.com/inematds/claude-video/tree/main/hooks",
+    "external": false
+  },
+  {
+    "text": "skills/watch",
+    "href": "https://github.com/inematds/claude-video/tree/main/skills/watch",
+    "external": false
+  },
+  {
+    "text": "Fix WATCH_DETAIL silently falling back to default",
+    "href": "https://github.com/inematds/claude-video/commit/db5bec528ccc16749893fe2ca3e274eea93e3a2c",
+    "external": false
+  },
+  {
+    "text": "tests",
+    "href": "https://github.com/inematds/claude-video/tree/main/tests",
+    "external": false
+  },
+  {
+    "text": "Add frame dedup and Whisper auto-chunking",
+    "href": "https://github.com/inematds/claude-video/commit/77b66f87f378961df3ca3e37e8ce6f5ec3f37725",
+    "external": false
+  },
+  {
+    "text": ".gitattributes",
+    "href": "https://github.com/inematds/claude-video/blob/main/.gitattributes",
+    "external": false
+  },
+  {
+    "text": ".gitignore",
+    "href": "https://github.com/inematds/claude-video/blob/main/.gitignore",
+    "external": false
+  },
+  {
+    "text": "Initial commit: /watch skill v0.1.0",
+    "href": "https://github.com/inematds/claude-video/commit/c198d5bc5437158dcf4a9ae9e0400aa577abef82",
+    "external": false
+  },
+  {
+    "text": ".nojekyll",
+    "href": "https://github.com/inematds/claude-video/blob/main/.nojekyll",
+    "external": false
+  },
+  {
+    "text": ".skillignore",
+    "href": "https://github.com/inematds/claude-video/blob/main/.skillignore",
+    "external": false
+  },
+  {
+    "text": "AGENTS.md",
+    "href": "https://github.com/inematds/claude-video/blob/main/AGENTS.md",
+    "external": false
+  },
+  {
+    "text": "CHANGELOG.md",
+    "href": "https://github.com/inematds/claude-video/blob/main/CHANGELOG.md",
+    "external": false
+  },
+  {
+    "text": "Document 0.2.0 and tighten README",
+    "href": "https://github.com/inematds/claude-video/commit/ac97e9e09ce97089cdce8bc67fbaf459c704be85",
+    "external": false
+  },
+  {
+    "text": "CLAUDE.md",
+    "href": "https://github.com/inematds/claude-video/blob/main/CLAUDE.md",
+    "external": false
+  },
+  {
+    "text": "LICENSE",
+    "href": "https://github.com/inematds/claude-video/blob/main/LICENSE",
+    "external": false
+  },
+  {
+    "text": "README.md",
+    "href": "https://github.com/inematds/claude-video/blob/main/README.md",
+    "external": false
+  },
+  {
+    "text": "dev-sync.sh",
+    "href": "https://github.com/inematds/claude-video/blob/main/dev-sync.sh",
+    "external": false
+  },
+  {
+    "text": "README",
+    "href": "https://github.com/inematds/claude-video#",
+    "external": false
+  },
+  {
+    "text": "Permalink: /watch",
+    "href": "https://github.com/inematds/claude-video#watch",
+    "external": false
+  },
+  {
+    "text": "Agent Skills",
+    "href": "https://agentskills.io/",
+    "external": true
+  },
+  {
+    "text": "Install",
+    "href": "https://github.com/inematds/claude-video#install",
+    "external": false
+  },
+  {
+    "text": "Permalink: What people actually use it for",
+    "href": "https://github.com/inematds/claude-video#what-people-actually-use-it-for",
+    "external": false
+  },
+  {
+    "text": "Permalink: How it works",
+    "href": "https://github.com/inematds/claude-video#how-it-works",
+    "external": false
+  },
+  {
+    "text": "Permalink: Frame budget — why it matters",
+    "href": "https://github.com/inematds/claude-video#frame-budget--why-it-matters",
+    "external": false
+  },
+  {
+    "text": "Permalink: Frame deduplication",
+    "href": "https://github.com/inematds/claude-video#frame-deduplication",
+    "external": false
+  },
+  {
+    "text": "Permalink: Detail modes — measured",
+    "href": "https://github.com/inematds/claude-video#detail-modes--measured",
+    "external": false
+  },
+  {
+    "text": "Download watch.skill",
+    "href": "https://github.com/bradautomates/claude-video/releases/latest",
+    "external": false
+  },
+  {
+    "text": "Permalink: Claude Code",
+    "href": "https://github.com/inematds/claude-video#claude-code",
+    "external": false
+  },
+  {
+    "text": "Permalink: Codex, Cursor, Copilot, Gemini CLI, and 50+ other hosts",
+    "href": "https://github.com/inematds/claude-video#codex-cursor-copilot-gemini-cli-and-50-other-hosts",
+    "external": false
+  },
+  {
+    "text": "Permalink: claude.ai (web)",
+    "href": "https://github.com/inematds/claude-video#claudeai-web",
+    "external": false
+  },
+  {
+    "text": "Permalink: Manual (developer)",
+    "href": "https://github.com/inematds/claude-video#manual-developer",
+    "external": false
+  },
+  {
+    "text": "Permalink: First run",
+    "href": "https://github.com/inematds/claude-video#first-run",
+    "external": false
+  },
+  {
+    "text": "Permalink: Bring your own keys",
+    "href": "https://github.com/inematds/claude-video#bring-your-own-keys",
+    "external": false
+  },
+  {
+    "text": "Groq API key",
+    "href": "https://console.groq.com/keys",
+    "external": true
+  },
+  {
+    "text": "OpenAI API key",
+    "href": "https://platform.openai.com/api-keys",
+    "external": true
+  },
+  {
+    "text": "Permalink: Usage",
+    "href": "https://github.com/inematds/claude-video#usage",
+    "external": false
+  },
+  {
+    "text": "Permalink: Limits",
+    "href": "https://github.com/inematds/claude-video#limits",
+    "external": false
+  },
+  {
+    "text": "Permalink: Structure",
+    "href": "https://github.com/inematds/claude-video#structure",
+    "external": false
+  },
+  {
+    "text": "Permalink: Develop",
+    "href": "https://github.com/inematds/claude-video#develop",
+    "external": false
+  },
+  {
+    "text": "Permalink: Open source",
+    "href": "https://github.com/inematds/claude-video#open-source",
+    "external": false
+  },
+  {
+    "text": "Groq",
+    "href": "https://groq.com/",
+    "external": true
+  },
+  {
+    "text": "OpenAI",
+    "href": "https://openai.com/",
+    "external": true
+  },
+  {
+    "text": "YouTube (@bradbonanno)",
+    "href": "https://www.youtube.com/@bradbonanno",
+    "external": true
+  },
+  {
+    "text": "Solaris Automation",
+    "href": "https://www.solarisautomation.io/",
+    "external": true
+  },
+  {
+    "text": "Permalink: Star History",
+    "href": "https://github.com/inematds/claude-video#star-history",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://www.star-history.com/?repos=bradautomates%2Fclaude-video&type=date&legend=top-left",
+    "external": true
+  },
+  {
+    "text": "github.com/bradautomates/claude-video",
+    "href": "https://github.com/bradautomates/claude-video",
+    "external": false
+  },
+  {
+    "text": "Readme",
+    "href": "https://github.com/inematds/claude-video#readme-ov-file",
+    "external": false
+  },
+  {
+    "text": "MIT license",
+    "href": "https://github.com/inematds/claude-video#MIT-1-ov-file",
+    "external": false
+  },
+  {
+    "text": "Activity",
+    "href": "https://github.com/inematds/claude-video/activity",
+    "external": false
+  },
+  {
+    "text": "0 stars",
+    "href": "https://github.com/inematds/claude-video/stargazers",
+    "external": false
+  },
+  {
+    "text": "0 watching",
+    "href": "https://github.com/inematds/claude-video/watchers",
+    "external": false
+  },
+  {
+    "text": "0 forks",
+    "href": "https://github.com/inematds/claude-video/forks",
+    "external": false
+  },
+  {
+    "text": "Report repository",
+    "href": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Finematds%2Fclaude-video&report=inematds+%28user%29",
+    "external": false
+  },
+  {
+    "text": "Releases",
+    "href": "https://github.com/inematds/claude-video/releases",
+    "external": false
+  },
+  {
+    "text": "Packages",
+    "href": "https://github.com/users/inematds/packages?repo_name=claude-video",
+    "external": false
+  },
+  {
+    "text": "Contributors 3",
+    "href": "https://github.com/inematds/claude-video/graphs/contributors",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/claude",
+    "external": false
+  },
+  {
+    "text": "",
+    "href": "https://github.com/bradautomates",
+    "external": false
+  },
+  {
+    "text": "Python 80.2%",
+    "href": "https://github.com/inematds/claude-video/search?l=python",
+    "external": false
+  },
+  {
+    "text": "HTML 15.5%",
+    "href": "https://github.com/inematds/claude-video/search?l=html",
+    "external": false
+  },
+  {
+    "text": "Shell 4.3%",
+    "href": "https://github.com/inematds/claude-video/search?l=shell",
+    "external": false
+  },
+  {
+    "text": "Terms",
+    "href": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "external": true
+  },
+  {
+    "text": "Privacy",
+    "href": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "external": true
+  },
+  {
+    "text": "Security",
+    "href": "https://github.com/security",
+    "external": false
+  },
+  {
+    "text": "Status",
+    "href": "https://www.githubstatus.com/",
+    "external": true
+  },
+  {
+    "text": "Community",
+    "href": "https://github.community/",
+    "external": true
+  },
+  {
+    "text": "Contact",
+    "href": "https://support.github.com/?tags=dotcom-footer",
+    "external": true
+  }
+]

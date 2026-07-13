@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "H-20260705T012732060Z-a51200ba",
+  "type": "technical",
+  "title": "5 ideias de integracao entre sistemas ja existentes no MediaOS",
+  "objective": "Felipe pediu ideias nao-obvias do que fazer com o que ja existe (Fase 6 tooling+repo supervision, patterns, workflow-runner, team-coordination). Levantei 5 cruzamentos entre sistemas que hoje nao se falam. Codex deve avaliar viabilidade, desenhar e priorizar antes de implementar - nenhuma foi aprovada como decisao de produto ainda.",
+  "from": "claude",
+  "to": "codex",
+  "status": "completed",
+  "created_at": "2026-07-05T01:27:32.060Z",
+  "updated_at": "2026-07-05T19:21:51.043Z",
+  "claimed_at": "2026-07-05T19:21:04.640Z",
+  "completed_at": "2026-07-05T19:21:51.043Z",
+  "claimed_by": "codex",
+  "input_files": [
+    "core/agents/performance-auditor.agent.md",
+    "data/patterns/retention-patterns.json",
+    "engine/workflow-runner.ts",
+    "tools/registry/tool-health.json",
+    "external-repos/evaluations/inematds-skill-video-explicativo.evaluation.md",
+    "external-repos/evaluations/inematds-videos-edit.evaluation.md",
+    "external-repos/evaluations/inematds-inemaref.evaluation.md",
+    "data/references/raw/repositories.json"
+  ],
+  "output_files": [
+    "knowledge/implementation-notes/5-ideias-integracao-fase6.md"
+  ],
+  "decisions": [
+    "Ideia 1 - oferecer o Fact Auditor e o Workflow Runner do MediaOS como camada de governanca PARA a producao do ecossistema INEMA (fluxo inverso do que fizemos ate agora - aprender com INEMA).",
+    "Ideia 2 - fechar o loop postmortem -> padrao: postmortem cita o id do padrao aplicado em data/patterns/, e o campo evidence deixa de ser texto estatico e passa a acumular resultado real por video.",
+    "Ideia 3 - tool-health.json como pre-condicao de gate do workflow-runner (ex.: nao permitir avancar audit_pending se o Whisper estiver indisponivel em tool-health.json).",
+    "Ideia 4 - Claude ja pode gerar isso sozinho como Artifact efemero/privado (nao e mudanca de codigo do produto); nao precisa do Codex.",
+    "Ideia 5 - usar a taxonomia A-F do catalogo inematds/recursos-video como rascunho de novas categorias em pattern.schema.json (hoje so cobre hook/retention/visual/editing/thumbnail), quando a fase de producao abrir."
+  ],
+  "uncertainties": [
+    "Nenhuma das 5 ideias foi aprovada como prioridade de roadmap - Felipe so pediu para registrar o handoff, nao para implementar imediatamente.",
+    "Ideia 3 pode exigir decidir QUAIS estados do workflow dependem de quais ferramentas - mapeamento ainda nao existe.",
+    "Ideia 5 depende de o roadmap abrir producao (Fase 6/7 real) - pode ser cedo demais, ver docs/06-roadmap.md."
+  ],
+  "acceptance_criteria": [
+    "Codex retorna com uma avaliacao de viabilidade e prioridade para as ideias 1, 2, 3 e 5 (a 4 fica com Claude); se aprovar alguma, abre uma demanda tecnica separada por ideia antes de implementar."
+  ],
+  "next_responsible": "felipe",
+  "result": "Avaliação registrada sem implementação: Ideia 2 priorizada P1; Ideia 3 recomendada como preflight contextual P2; Ideia 1 P3; Ideia 5 aguardará fase de produção; Ideia 4 permanece com Claude.",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-05T01:27:32.060Z",
+      "actor": "claude",
+      "note": "Felipe pediu ideias nao-obvias do que fazer com o que ja existe (Fase 6 tooling+repo supervision, patterns, workflow-runner, team-coordination). Levantei 5 cruzamentos entre sistemas que hoje nao se falam. Codex deve avaliar viabilidade, desenhar e priorizar antes de implementar - nenhuma foi aprovada como decisao de produto ainda."
+    },
+    {
+      "action": "claimed",
+      "from_status": "requested",
+      "to_status": "claimed",
+      "at": "2026-07-05T19:21:04.640Z",
+      "actor": "codex",
+      "note": "Responsabilidade assumida."
+    },
+    {
+      "action": "started",
+      "from_status": "claimed",
+      "to_status": "in_progress",
+      "at": "2026-07-05T19:21:08.649Z",
+      "actor": "codex",
+      "note": "Avaliação de viabilidade e prioridade iniciada; nenhuma ideia será implementada sem decisão separada."
+    },
+    {
+      "action": "completed",
+      "from_status": "in_progress",
+      "to_status": "completed",
+      "at": "2026-07-05T19:21:51.043Z",
+      "actor": "codex",
+      "note": "Avaliação registrada sem implementação: Ideia 2 priorizada P1; Ideia 3 recomendada como preflight contextual P2; Ideia 1 P3; Ideia 5 aguardará fase de produção; Ideia 4 permanece com Claude."
+    }
+  ]
+}

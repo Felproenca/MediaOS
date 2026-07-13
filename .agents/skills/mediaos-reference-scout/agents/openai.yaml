@@ -1,0 +1,4 @@
+interface:
+  display_name: "MediaOS Reference Scout"
+  short_description: "Pesquise referências globais rastreáveis"
+  default_prompt: "Use $mediaos-reference-scout para pesquisar um nicho em vários mercados e idiomas."

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/channel.schema.json",
+  "title": "Channel Memory",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "channel_slug",
+    "mode",
+    "created_at",
+    "updated_at",
+    "winning_patterns",
+    "losing_patterns",
+    "title_patterns",
+    "thumbnail_patterns",
+    "hook_patterns",
+    "retention_notes",
+    "audience_comments",
+    "experiments",
+    "strategic_decisions",
+    "production_notes"
+  ],
+  "properties": {
+    "channel_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "mode": {
+      "enum": ["creator", "dark", "undecided"]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "winning_patterns": {
+      "type": "array",
+      "items": {}
+    },
+    "losing_patterns": {
+      "type": "array",
+      "items": {}
+    },
+    "title_patterns": {
+      "type": "array",
+      "items": {}
+    },
+    "thumbnail_patterns": {
+      "type": "array",
+      "items": {}
+    },
+    "hook_patterns": {
+      "type": "array",
+      "items": {}
+    },
+    "retention_notes": {
+      "type": "array",
+      "items": {}
+    },
+    "audience_comments": {
+      "type": "array",
+      "items": {}
+    },
+    "experiments": {
+      "type": "array",
+      "items": {}
+    },
+    "strategic_decisions": {
+      "type": "array",
+      "items": {}
+    },
+    "production_notes": {
+      "type": "array",
+      "items": {}
+    }
+  }
+}

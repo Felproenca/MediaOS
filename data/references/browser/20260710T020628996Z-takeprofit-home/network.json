@@ -1,0 +1,1213 @@
+[
+  {
+    "url": "https://takeprofittrader.com/",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/styles.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": null,
+    "failure": "net::ERR_ABORTED"
+  },
+  {
+    "url": "https://cdn.safecharge.com/safecharge_resources/v1/websdk/safecharge.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdn.plaid.com/link/v2/stable/link-initialize.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/lines/group-2.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/flags/united-states.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/flags/spain.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/devices_846x665.webp",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/footer/_PFM__New_Badge_200h.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/footer/onlypropfirm.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/third-party-loader.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-ZDQY4W24.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-CDS7ELPC.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-VXPRKEKM.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-QABWGI5S.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-SAKJ32DD.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-OGVQML4K.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-ZE2Q6CCD.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-ZMI362B6.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-GOS2ZJ4O.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-S6ECGDJ4.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/polyfills-JUTM3XWE.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/main-QE64Z2IJ.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/styles-DZNLFSTU.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/group-3-6MWO77Z2.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/group-1-BDL3MQNG.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/hands-YLYXCVTQ.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Group%201480round-arrow-R27MPATY.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/fonts/inter-v3-latin-regular.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/fonts/inter-v3-latin-700.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/fonts/inter-v3-latin-600.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/desktop-logo.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/business-insider.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/phpa_65x32.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/cnbc_44x32.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/yahoo-finance_79x29.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/forbes.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/join-trading/entrepreneur_79x21.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/about-trading/choose.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/about-trading/prove.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/about-trading/earn%20money.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/group-4-IHE6P6LM.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/group-5-E7UQJRNO.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Vector%202-LYYJ2YID.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Vector%203-L4XRN6TD.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Arrow%2021-SWCET5BH.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Arrow%2020-2LVHPESZ.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/wave%206-5T6JX22F.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/newsletter/newsletter_bg.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/about-trading/withdraw.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/about-trading/upgrade.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/info.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-YW4P6XOS.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-WC374EMD.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-GMGLXU5C.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-JVR25IJ3.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-HMP7R2IW.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-OL47EIXK.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-37C7XCAP.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-FSBISK3M.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-5UJBATE3.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-IBT52XPP.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-4RN6VAAP.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-3GNWEHYR.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-3C6HYCKD.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-KRABTGD7.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-QOWWHYMF.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-LGY4IZE6.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-V25HR2SS.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-K6RBN36R.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-WDJWUUGN.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-IS736JVF.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-LYI4CR5P.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-BDOJB7O2.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/releases/rL1ELiQAg1kPezz6_H9hTZ_i/recaptcha__pt_br.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://o4509235904053249.ingest.us.sentry.io/api/4509271227695104/envelope/?sentry_version=7&sentry_key=f4bd696bb24d0e087ebc29dd964f123f&sentry_client=sentry.javascript.angular%2F9.47.1",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/9.47.1/replay.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/9.47.1/replay-canvas.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/identity/accounts/refresh-token",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 400,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-GJLI3OSH.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-SBFUZLTV.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7768686875898484:1783645830:RHnStBktE1jCqOACKloZMZliodaEIcet2FRBlNy-8gE/a18c0affbb49df68",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-O4TTWCVY.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-WV36DZTW.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-2XKEM6AD.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-5NXGOGYA.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-ZYSUWX3Y.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-PW64V4XX.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://takeprofittrader.com/e06af276-5e71-4b69-8854-b767c40b98f4",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "blob:https://takeprofittrader.com/f3a6bb31-9bda-468e-8a33-0d4638e9b249",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-LRMPJNJL.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-VL2VEM7X.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NN95B648",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-D4LYX6GU.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-OTLJATNO.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-UJ6TDP5J.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-EMDOG4PG.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-IZ5TUY7Z.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-UZLSHY4Y.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-IPA3KXXR.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-OPJCWRFC.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-ZA5PEF53.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-T3KROOTZ.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-BFZI2U4E.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-KYXJ756Z.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-AK5ZHQZL.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/chunk-P7VM4L5X.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/accounts/api/subscriptions",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/close-icon.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/index.html?templateId=5419b6ffb0d04a076446a9af&businessunitId=627ab489bdaacc6bc3f7bb65",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdn.cookie-script.com/s/4b085b705957d9794e7f28db4309e68c.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-15DWYKTNT0&cx=c&gtm=4e6781",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://diffuser-cdn.app-us1.com/diffuser/diffuser.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdn.taboola.com/libtrc/unip/1882075/tfa.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://bat.bing.com/bat.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": null,
+    "failure": null
+  },
+  {
+    "url": "https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_j2x0735ik6pe",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.ads-twitter.com/uwt.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": null,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/fonts/nunito-sans-v6-latin-700.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdwxswpAAAAAJqv6mnTM9DSgD6OEU-RykjQ-1J4&co=aHR0cHM6Ly90YWtlcHJvZml0dHJhZGVyLmNvbTo0NDM.&hl=pt-BR&v=rL1ELiQAg1kPezz6_H9hTZ_i&size=normal&anchor-ms=20000&execute-ms=30000&cb=y352xlw6a3nr",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://widget.trustpilot.com/trustboxes/5419b6ffb0d04a076446a9af/main.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://prism.app-us1.com/?a=477894657&u=https%3A%2F%2Ftakeprofittrader.com%2F",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://trc.taboola.com/1882075/trc/3/json?tim=1783649195322&data=%7B%22id%22%3A288%2C%22ii%22%3A%22%2F%22%2C%22it%22%3A%22video%22%2C%22sd%22%3Anull%2C%22ui%22%3Anull%2C%22vi%22%3A1783649195300%2C%22cv%22%3A%2220260706-64-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Ftakeprofittrader.com%2F%22%2C%22e%22%3Anull%2C%22cb%22%3A%22TFASC.trkCallback%22%2C%22qs%22%3A%22%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-tracking%22%2C%22s%22%3A0%2C%22uim%22%3A%22rbox-tracking%3Apub%3Dtaboolaaccount-mitchtakeprofittradercom%3Aabp%3D0%22%2C%22uip%22%3A%22rbox-tracking%22%2C%22orig_uip%22%3A%22rbox-tracking%22%7D%5D%2C%22mpvd%22%3A%7B%22en%22%3A%22page_view%22%2C%22it%22%3A%22GTM%22%2C%22tim%22%3A1783649195320%2C%22ref%22%3Anull%2C%22item-url%22%3A%22https%3A%2F%2Ftakeprofittrader.com%2F%22%2C%22tos%22%3A5%2C%22ssd%22%3A1%2C%22scd%22%3A0%2C%22supv%22%3Atrue%7D%2C%22pa%22%3A%7B%22su%22%3Atrue%7D%2C%22psb%22%3Atrue%7D&pubit=i",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/2157793471053693?v=2.9.349&r=stable&domain=takeprofittrader.com&hme=f29d86973612db0f0627890a64bdc8c47b471189050b33f2680b7d76997afc9a&ex_m=107%2C208%2C158%2C22%2C73%2C74%2C149%2C69%2C68%2C11%2C167%2C93%2C16%2C141%2C130%2C39%2C76%2C81%2C137%2C163%2C169%2C8%2C4%2C5%2C7%2C6%2C3%2C94%2C104%2C170%2C175%2C222%2C30%2C75%2C234%2C233%2C232%2C23%2C33%2C55%2C106%2C61%2C10%2C64%2C100%2C101%2C102%2C108%2C133%2C31%2C29%2C135%2C136%2C132%2C131%2C159%2C77%2C162%2C160%2C161%2C50%2C60%2C126%2C15%2C166%2C45%2C279%2C280%2C278%2C26%2C27%2C28%2C48%2C150%2C78%2C115%2C18%2C20%2C44%2C40%2C42%2C41%2C86%2C95%2C99%2C113%2C148%2C151%2C46%2C114%2C24%2C21%2C122%2C70%2C36%2C153%2C152%2C154%2C145%2C143%2C25%2C35%2C59%2C112%2C165%2C71%2C17%2C156%2C117%2C84%2C67%2C19%2C88%2C89%2C119%2C87%2C139%2C138%2C142%2C164%2C34%2C293%2C309%2C215%2C204%2C62%2C205%2C203%2C312%2C303%2C52%2C216%2C110%2C134%2C83%2C124%2C54%2C47%2C49%2C116%2C123%2C129%2C128%2C58%2C65%2C63%2C155%2C79%2C80%2C118%2C37%2C32%2C53%2C56%2C103%2C168%2C1%2C127%2C14%2C125%2C12%2C2%2C57%2C96%2C66%2C121%2C92%2C91%2C171%2C172%2C97%2C98%2C9%2C105%2C51%2C146%2C90%2C82%2C72%2C120%2C109%2C43%2C147%2C0%2C85%2C140%2C144%2C157%2C38%2C111%2C13%2C173",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/releases/rL1ELiQAg1kPezz6_H9hTZ_i/styles__ltr.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://alb.reddit.com/rp.gif?ts=1783649195429&id=a2_j2x0735ik6pe&event=PageVisit&m.value=&m.transactionId=&m.customEventName=&m.products=&m.conversionId=&uuid=62ad0c60-6abd-4fdb-b947-f6bec8269257&aaid=&external_id=&idfa=&integration=gtm&partner=&partner_version=1.0.4&opt_out=0&sh=1440&sw=900&v=rdt_b6dc0919&dpm=&dpcc=&dprc=&esurl=https%3A%2F%2Ftakeprofittrader.com%2F&db=tsc-0.isc-0.pp-0.fetch-1.mo-1.iframe-0.ww-0.qsa-1.srv_cfg-1.src_pid-1",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://widget.trustpilot.com/trustbox-data/5419b6ffb0d04a076446a9af?businessUnitId=627ab489bdaacc6bc3f7bb65&locale=en-US",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://widget.trustpilot.com/stats/TrustboxImpression?locale=en-US&styleHeight=20px&styleWidth=100%25&theme=dark&url=https%3A%2F%2Ftakeprofittrader.com%2F&referrer=&userAgent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20HeadlessChrome%2F149.0.7827.55%20Safari%2F537.36&language=pt-BR&platform=Win32&nosettings=1&businessUnitId=627ab489bdaacc6bc3f7bb65&widgetId=5419b6ffb0d04a076446a9af",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-15DWYKTNT0&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828&_p=1783649193865&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dMmY1Mm&_eu=AAAAAAAC&are=1&cid=470469842.1783649196&frm=0&pscdl=noapi&rcb=3&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=15.0.0&uaw=0&ul=pt-br&_s=1&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&sid=1783649195&sct=1&seg=0&dl=https%3A%2F%2Ftakeprofittrader.com%2F&dt=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&ep.lp_test=n%2Fa&ep.lp_variant=n%2Fa&ep.lp_hash=n%2Fa&ep.lp_name=n%2Fa&tfd=5491",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=743326324.1783649196&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10849648886/?random=1783649195283&cv=11&fst=1783649195283&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=743326324.1783649196&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&_tu=CA&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&ept=9&rfmt=3&fmt=4",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/10849648886/?random=1783649195283&cv=11&fst=1783649195283&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=743326324.1783649196&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&_tu=CA&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&ept=68&gcp=5",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&auid=743326324.1783649196&dt=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&en=page_view&dl=https%3A%2F%2Ftakeprofittrader.com%2F&scrsrc=www.googletagmanager.com&rnd=138160464.1783649196&navt=n&npa=0&ep.lp_test=n%2Fa&ep.lp_variant=n%2Fa&ep.lp_hash=n%2Fa&ep.lp_name=n%2Fa&did=dMmY1Mm&gdid=dMmY1Mm&_tu=CA&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&apve=1&apvf=f&apvc=1&tids=AW-10849648886&tid=AW-10849648886&tft=1783649195939&tfd=5539&fmt=8",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=pt-BR&v=rL1ELiQAg1kPezz6_H9hTZ_i",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.googleadservices.com/pagead/conversion/10849648886/?random=1783649196002&cv=11&fst=1783649196002&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45je6781v9220719133za20gzb9220711828zd9220711828xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&capi=1&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&npa=0&pscdl=noapi&auid=743326324.1783649196&label=I21gCPTdsKMDEPaBwrUo&hn=www.googleadservices.com&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://trackcmp.net/t_prism_sitemessages.php?trackid=477894657&prismid=58879366-6b8e-447e-9ea1-0a25f3272d7c&url=https%3A%2F%2Ftakeprofittrader.com%2F",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/10849648886/?random=1783649195283&cv=11&fst=1783648800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=743326324.1783649196&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&_tu=CA&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAEQoqgctcDtRvPKsblPiMyK3TeizgDHWl0CgTllus7xTm4MBsvqH6ODtMmBM90HLOgo5guf1DtMi_fIi1Ete4BzqVQu47sMgjRKG1JuBMlrfIb26BpACXoSUTVZWhzEajrSSGRfMg8bmSfCMqqWzWWiF9J6Jxsge2N_k4mTJHAaOp4-gv-QfX4kwdUKN-5B7bO82m-hCXEES7l0qDdwqX70Lw7OhjwiXKH9cUtplm27KUkYuNiUommpGxSDInnxUGv9JM9jwiBVJewBTCGD8pfEu-VA&random=1316865373&rmt_tld=0&ipr=y",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com.br/pagead/1p-user-list/10849648886/?random=1783649195283&cv=11&fst=1783648800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je6781v9220719133z89220711828za20gzb9220711828zd9220711828xec&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=743326324.1783649196&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&_tu=CA&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAEQoqgctcDtRvPKsblPiMyK3TeizgDHWl0CgTllus7xTm4MBsvqH6ODtMmBM90HLOgo5guf1DtMi_fIi1Ete4BzqVQu47sMgjRKG1JuBMlrfIb26BpACXoSUTVZWhzEajrSSGRfMg8bmSfCMqqWzWWiF9J6Jxsge2N_k4mTJHAaOp4-gv-QfX4kwdUKN-5B7bO82m-hCXEES7l0qDdwqX70Lw7OhjwiXKH9cUtplm27KUkYuNiUommpGxSDInnxUGv9JM9jwiBVJewBTCGD8pfEu-VA&random=1316865373&rmt_tld=1&ipr=y",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10849648886/?random=588142584&cv=11&fst=1783649196002&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45je6781v9220719133za20gzb9220711828zd9220711828xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&capi=1&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&npa=0&pscdl=noapi&auid=743326324.1783649196&label=I21gCPTdsKMDEPaBwrUo&hn=www.googleadservices.com&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKK3RyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2U9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgSmp74t&fsk=ChEI8I290gYQ36PN64_b-O2FARIsAGVLW-8Jjwsp3WsPDnS3TId5khh8_Wc3x7UR1ZsEKg7a7H54caDphMnxFWUaAmz_&pscrd=IhMIu6qMrYTHlQMV26qVAh1BcBMMQlhDaEVJOEkyOTBnWVF3LTdPaFlfQXdlYXFBUkl0QUo3TnQzMDFsaXpQV0VzSnV4aVJyVTJGUTJKWHJsVEdoeU5EamVfWmx4S0UzZjVHX2FqWEZYMW5ldkxwegwICWIICAAQABgAIAA",
+    "method": "POST",
+    "resource_type": "fetch",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-conversion/10849648886/?random=588142584&cv=11&fst=1783649196002&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45je6781v9220719133za20gzb9220711828zd9220711828xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&capi=1&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&npa=0&pscdl=noapi&auid=743326324.1783649196&label=I21gCPTdsKMDEPaBwrUo&hn=www.googleadservices.com&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKK3RyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2U9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgSmp74t&fsk=ChEI8I290gYQ36PN64_b-O2FARIsAGVLW-8Jjwsp3WsPDnS3TId5khh8_Wc3x7UR1ZsEKg7a7H54caDphMnxFWUaAmz_&pscrd=IhMIu6qMrYTHlQMV26qVAh1BcBMMQlhDaEVJOEkyOTBnWVF3LTdPaFlfQXdlYXFBUkl0QUo3TnQzMDFsaXpQV0VzSnV4aVJyVTJGUTJKWHJsVEdoeU5EamVfWmx4S0UzZjVHX2FqWEZYMW5ldkxwegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS1AEAEQoqgcDxrWdZKOTqRuBZumVTzX7Wvle2UN_fgoPvjRoUzULWC5XwOnU0DqZ4XehVQriVg-SOTzzxJy84qhlEJoj3EGRqII81UIRrqYSACJORVp30JEDlwR61XqzvtJeoAg001dFLw1enMPRlzePsxDhID5fefuVar8TTpkOri-v8guiBv7jfZ5znD2iDClxzt5l3njOU9tWDlk52cFhFqzYfglgtasVkFGWDUKril5xiM_CQlNFrBsc32fV5uBddu-xZ-PT3lj-blw4R13JmQpFBZQ&random=2464763390",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com.br/pagead/1p-conversion/10849648886/?random=588142584&cv=11&fst=1783649196002&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45je6781v9220719133za20gzb9220711828zd9220711828xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938465~115938468~118826209~118897920~118897930~119027224&u_w=1440&u_h=900&url=https%3A%2F%2Ftakeprofittrader.com%2F&rcb=3&capi=1&frm=0&tiba=The%20Best%20Payout%20Policy%20Prop%20Firm%20For%20Funded%20Futures%20Traders&did=dMmY1Mm&gdid=dMmY1Mm&npa=0&pscdl=noapi&auid=743326324.1783649196&label=I21gCPTdsKMDEPaBwrUo&hn=www.googleadservices.com&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=15.0.0&uaw=0&ec_mode=a&_tu=CA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config%3Blp_test%3Dn%2Fa%3Blp_variant%3Dn%2Fa%3Blp_hash%3Dn%2Fa%3Blp_name%3Dn%2Fa&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQIItMaxAgiT2rECCNvcsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCPTasQIIyeOxAgiX1LECCMnbsQIIzeaxAgix4bECCLPhsQIIpt2xAgiw3rECCIDbsQJKK3RyaWdnZXIsIG5vdC1ldmVudC1zb3VyY2U9bmF2aWdhdGlvbi1zb3VyY2VaAwoBAWIDCgED&cerd=CgSmp74t&fsk=ChEI8I290gYQ36PN64_b-O2FARIsAGVLW-8Jjwsp3WsPDnS3TId5khh8_Wc3x7UR1ZsEKg7a7H54caDphMnxFWUaAmz_&is_vtc=1&cid=CAQS1AEAEQoqgcDxrWdZKOTqRuBZumVTzX7Wvle2UN_fgoPvjRoUzULWC5XwOnU0DqZ4XehVQriVg-SOTzzxJy84qhlEJoj3EGRqII81UIRrqYSACJORVp30JEDlwR61XqzvtJeoAg001dFLw1enMPRlzePsxDhID5fefuVar8TTpkOri-v8guiBv7jfZ5znD2iDClxzt5l3njOU9tWDlk52cFhFqzYfglgtasVkFGWDUKril5xiM_CQlNFrBsc32fV5uBddu-xZ-PT3lj-blw4R13JmQpFBZQ&random=2464763390&ipr=y&pscrd=IhMIu6qMrYTHlQMV26qVAh1BcBMMQlhDaEVJOEkyOTBnWVF3LTdPaFlfQXdlYXFBUkl0QUo3TnQzMDFsaXpQV0VzSnV4aVJyVTJGUTJKWHJsVEdoeU5EamVfWmx4S0UzZjVHX2FqWEZYMW5ldkxwegwICWIICAAQABgAIACCAQVwAYgBAQ",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api2/bframe?hl=pt-BR&v=rL1ELiQAg1kPezz6_H9hTZ_i&k=6LdwxswpAAAAAJqv6mnTM9DSgD6OEU-RykjQ-1J4&bft=0dAFcWeA7XIuR_8oer_ixIJgBUHlrBgESm1ougClAHSEioJlpRkk9fdnuSKNN5TDxaUBTeg9slgMu40aZZHBWg8c0Q_qc-rc-now",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/media/Circles-ADQ3CJKV.svg",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.com/assets/fonts/nunito-sans-v6-latin-800.woff2",
+    "method": "GET",
+    "resource_type": "font",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://tpt.takeprofittrader.com/v1/lst/universal-script?ph=52dcfb457ece118753958bc1095ae9b59abaa7efad2dc23ed25ac839f5205a37&tag=!clicked&ref_url=https%3A%2F%2Ftakeprofittrader.com%2F",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdn.popt.in/pixel.js?id=61baf6806593b",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.ada.support/embed2.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://www.gstatic.com/charts/loader.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://seal-centralflorida.bbb.org/inc/legacy.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://rollout.ada.support/takeprofittrader/client.json?ada_request_origin=embed-loader",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.ada.support/embed-manifest.json",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://display.popt.in/api/display/61baf6806593b",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.ada.support/embed2.ab0ec43.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://tpt.takeprofittrader.com/v1/lst/gusid",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 301,
+    "failure": null
+  },
+  {
+    "url": "https://rollout.ada.support/takeprofittrader/client.json?ada_request_origin=embed",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.ada.support/chat-manifest.json",
+    "method": "GET",
+    "resource_type": "fetch",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://trc-events.taboola.com/1882075/log/3/unip?en=pre_d_eng_tb&tos=4609&scd=0&ssd=1&est=1783649195314&ver=36&isls=true&src=i&invt=4500&msa=9777&rv=1&tim=1783649199924&vi=1783649195300&ri=4d09c250a2d89cb9bf541b0af836e064&sd=v2_b37ef7078e856d03aa40040c36e0ee9c_4008c64c-4b93-4611-a59a-2cf72301ba35-tuct1149da8a_1783649546_1783649546_CNawjgYQ2-9yGKSqm870MyABKAEwHzjb1AdA-YcQSOLY2QNQ6NEEWABgAGjnlM-B-q6Lp-sBcAGAAQCIAQCQAQA&ui=4008c64c-4b93-4611-a59a-2cf72301ba35-tuct1149da8a&ref=null&cv=20260706-64-RELEASE&item-url=https%3A%2F%2Ftakeprofittrader.com%2F&it=GTM",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/x-storage/ab0ec43/index.html",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/button/ab0ec43/index.html",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://tpt.takeprofittrader.com/v1/lst/gusid?r_c_id=HB-ET_9119af396613e56dcd155a9eb577a841a8eb6fae64348483efb73755c93f6181",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/button/ab0ec43/sentry.2fb9a19f3ff9f7cd7a42.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/button/ab0ec43/preact.196e0b6fbd52fd7d5136.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/button/ab0ec43/index.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/x-storage/ab0ec43/sentry.2fb9a19f3ff9f7cd7a42.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://takeprofittrader.ada.support/embed/x-storage/ab0ec43/index.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://lg.hyr.so/v1/lst/session",
+    "method": "GET",
+    "resource_type": "xhr",
+    "status": null,
+    "failure": null
+  }
+]

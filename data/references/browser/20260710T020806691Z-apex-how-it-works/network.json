@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://apextraderfunding.com/how-it-works/",
+    "method": "GET",
+    "resource_type": "document",
+    "status": 403,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/styles/cf.errors.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/images/browser-bar.png?1376755637",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/images/cf-no-screenshot-error.png",
+    "method": "GET",
+    "resource_type": "image",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 302,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/rum?",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 204,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+    "method": "GET",
+    "resource_type": "script",
+    "status": 200,
+    "failure": null
+  },
+  {
+    "url": "https://apextraderfunding.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.7768686875898484:1783645830:RHnStBktE1jCqOACKloZMZliodaEIcet2FRBlNy-8gE/a18c0d6179d50c10",
+    "method": "POST",
+    "resource_type": "xhr",
+    "status": 200,
+    "failure": null
+  }
+]

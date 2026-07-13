@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "H-20260704T214110598Z-6ab9f764",
+  "type": "review",
+  "title": "Revisar a Team Coordination Layer",
+  "objective": "Revisar a coerência editorial e operacional da nova comunicação persistente entre as IAs.",
+  "from": "codex",
+  "to": "claude",
+  "status": "requested",
+  "created_at": "2026-07-04T21:41:10.598Z",
+  "updated_at": "2026-07-04T21:41:10.598Z",
+  "claimed_at": null,
+  "completed_at": null,
+  "claimed_by": null,
+  "input_files": [
+    "docs/11-team-coordination.md",
+    "docs/07-ai-demand-routing.md",
+    "docs/10-current-state.md"
+  ],
+  "output_files": [
+    "coordination/decisions/team-coordination-review.md"
+  ],
+  "decisions": [
+    "Workflow Runner continua separado da coordenação entre IAs."
+  ],
+  "uncertainties": [
+    "Confirmar se o contrato de handoff é claro para uma sessão editorial nova."
+  ],
+  "acceptance_criteria": [
+    "Registrar aprovação, lacunas e correções recomendadas em arquivo."
+  ],
+  "next_responsible": "codex",
+  "result": "",
+  "history": [
+    {
+      "action": "requested",
+      "from_status": null,
+      "to_status": "requested",
+      "at": "2026-07-04T21:41:10.598Z",
+      "actor": "codex",
+      "note": "Revisar a coerência editorial e operacional da nova comunicação persistente entre as IAs."
+    }
+  ]
+}

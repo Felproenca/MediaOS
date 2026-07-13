@@ -1,0 +1,83 @@
+[
+  {
+    "type": "error",
+    "text": "Refused to apply style from 'https://takeprofittrader.com/styles.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+    "location": {
+      "url": "https://takeprofittrader.com/",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 400 ()",
+    "location": {
+      "url": "https://takeprofittrader.com/identity/accounts/refresh-token",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 ()",
+    "location": {
+      "url": "https://o4509235904053249.ingest.us.sentry.io/api/4509271227695104/envelope/?sentry_version=7&sentry_key=f4bd696bb24d0e087ebc29dd964f123f&sentry_client=sentry.javascript.angular%2F9.47.1",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "requestStorageAccess: Permission denied.",
+    "location": {
+      "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdwxswpAAAAAJqv6mnTM9DSgD6OEU-RykjQ-1J4&co=aHR0cHM6Ly90YWtlcHJvZml0dHJhZGVyLmNvbTo0NDM.&hl=pt-BR&v=rL1ELiQAg1kPezz6_H9hTZ_i&size=normal&anchor-ms=20000&execute-ms=30000&cb=y352xlw6a3nr",
+      "lineNumber": 258,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "log",
+    "text": "runPoptinNow",
+    "location": {
+      "url": "https://takeprofittrader.com/chunk-OGVQML4K.js",
+      "lineNumber": 26,
+      "columnNumber": 2000
+    }
+  },
+  {
+    "type": "log",
+    "text": "poptinInit loading",
+    "location": {
+      "url": "https://takeprofittrader.com/chunk-OGVQML4K.js",
+      "lineNumber": 26,
+      "columnNumber": 2000
+    }
+  },
+  {
+    "type": "log",
+    "text": "initiatePullPoptinsRequest()",
+    "location": {
+      "url": "https://takeprofittrader.com/chunk-OGVQML4K.js",
+      "lineNumber": 26,
+      "columnNumber": 2000
+    }
+  },
+  {
+    "type": "warning",
+    "text": "Failed to execute 'write' on 'Document': It isn't possible to write into a document from an asynchronously-loaded external script unless it is explicitly opened.",
+    "location": {
+      "url": "https://seal-centralflorida.bbb.org/inc/legacy.js",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "log",
+    "text": "%c [UTS] [gusid]: HB-ET_9119af396613e56dcd155a9eb577a841a8eb6fae64348483efb73755c93f6181 color: green;",
+    "location": {
+      "url": "https://takeprofittrader.com/chunk-OGVQML4K.js",
+      "lineNumber": 26,
+      "columnNumber": 2000
+    }
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 403 ()",
+    "location": {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "warning",
+    "text": "No available adapters.",
+    "location": {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 403 ()",
+    "location": {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/favicon.ico",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "warning",
+    "text": "No available adapters.",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "startGroupCollapsed",
+    "text": "Request for the Private Access Token challenge.",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "The next request for the Private Access Token challenge may return a 401 and show a warning in console.",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 ()",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a18c0c2e2881e4d8/1783649590116/41a3fafe5cfa5850a500072508dfc5e6362cc44c085ab623cdbad120d638c798/9FeWZ4IxDE_QRG6",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "endGroup",
+    "text": "console.groupEnd",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195108
+    }
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "location": {
+      "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/i/a18c0c2e2881e4d8/l6kJHUbp5bl6mCmVI44etHwzTKc44TvRtTq86w5shT8-1783649589-1.2.1.1-2vpyBq7Zrpg81aXF7G_HKsx4RV_uD7N56Nj3q.4s4MYVR7XCnF63Vy7dKl8biI5s",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "warning",
+    "text": "[.WebGL-0x555c02487000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "warning",
+    "text": "[.WebGL-0x555c02487000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "type": "startGroupCollapsed",
+    "text": "",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "debug",
+    "text": "Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "/.*.*=.*/",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "/.*.*=.*/",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "function () { [native code] }",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "function () { [native code] }",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "JSHandle@node",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "log",
+    "text": "JSHandle@node",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195263
+    }
+  },
+  {
+    "type": "count",
+    "text": "\u0000: 1",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 147838
+    }
+  },
+  {
+    "type": "count",
+    "text": "\u0000: 1",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 147838
+    }
+  },
+  {
+    "type": "debug",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "debug",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "dir",
+    "text": " Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 147838
+    }
+  },
+  {
+    "type": "dir",
+    "text": " Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 147838
+    }
+  },
+  {
+    "type": "dirxml",
+    "text": "%c%d font-size:0;color:transparent Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "dirxml",
+    "text": "%c%d font-size:0;color:transparent Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "error",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "error",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "info",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "info",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "log",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "log",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "table",
+    "text": "%c%d font-size:0;color:transparent Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "table",
+    "text": "%c%d font-size:0;color:transparent Error",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "trace",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "trace",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "warning",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "warning",
+    "text": "%c%d font-size:0;color:transparent NaN",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 148562
+    }
+  },
+  {
+    "type": "endGroup",
+    "text": "console.groupEnd",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 195108
+    }
+  },
+  {
+    "type": "warning",
+    "text": "The resource https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/cmg/1 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "location": {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4tmpz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mediaos.local/schemas/browser-evidence.schema.json",
+  "title": "Browser Research Evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "captured_at",
+    "requested_url",
+    "final_url",
+    "status_code",
+    "title",
+    "description",
+    "language",
+    "viewport",
+    "artifacts",
+    "counts",
+    "content_sha256",
+    "navigation_error",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "requested_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "final_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "status_code": {
+      "type": ["integer", "null"],
+      "minimum": 100,
+      "maximum": 599
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "viewport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 320 },
+        "height": { "type": "integer", "minimum": 320 }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "screenshot",
+        "trace",
+        "html",
+        "text",
+        "links",
+        "console",
+        "network"
+      ],
+      "properties": {
+        "screenshot": { "const": "screenshot.png" },
+        "trace": { "const": "trace.zip" },
+        "html": { "const": "page.html" },
+        "text": { "const": "page.txt" },
+        "links": { "const": "links.json" },
+        "console": { "const": "console.json" },
+        "network": { "const": "network.json" }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "links",
+        "console_entries",
+        "network_entries",
+        "text_characters"
+      ],
+      "properties": {
+        "links": { "type": "integer", "minimum": 0 },
+        "console_entries": { "type": "integer", "minimum": 0 },
+        "network_entries": { "type": "integer", "minimum": 0 },
+        "text_characters": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "navigation_error": {
+      "type": ["string", "null"]
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

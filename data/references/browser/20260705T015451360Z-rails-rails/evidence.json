@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-05T01:54:51.360Z",
+  "requested_url": "https://github.com/rails/rails",
+  "final_url": "https://github.com/rails/rails",
+  "status_code": 200,
+  "title": "GitHub - rails/rails: Ruby on Rails · GitHub",
+  "description": "Ruby on Rails. Contribute to rails/rails development by creating an account on GitHub.",
+  "language": "en",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "artifacts": {
+    "screenshot": "screenshot.png",
+    "trace": "trace.zip",
+    "html": "page.html",
+    "text": "page.txt",
+    "links": "links.json",
+    "console": "console.json",
+    "network": "network.json"
+  },
+  "counts": {
+    "links": 247,
+    "console_entries": 1,
+    "network_entries": 181,
+    "text_characters": 7848
+  },
+  "content_sha256": "5fda708c000fc2abcb1ecbaadc1e7c41ed91880ed2dab4980a3cec6b125ec998",
+  "navigation_error": null,
+  "warnings": [
+    "Captura automatizada é fonte bruta e deve passar por Pattern Intelligence.",
+    "Trace pode conter URLs e conteúdo público carregado pela página; não usar em sessão autenticada."
+  ]
+}
